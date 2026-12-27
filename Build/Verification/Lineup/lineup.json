@@ -1,0 +1,72 @@
+{
+  "Marshal": {
+    "source": "0b7331463ba57bf224f3a7a3c31fc576453162730f4f97cb53df64ff4ab59a33",
+    "albedo": "d91319e639e08858f8fc80dad231f06c575a1c0d5d5dd5c93ebfcb92ab601d6b",
+    "height": 1.95,
+    "faces": 21293,
+    "yaw": 12,
+    "stage_pitch": 0.0,
+    "xyz": [
+      0.578614,
+      0.224121,
+      0.999512
+    ],
+    "x": -2.577643632888794
+  },
+  "Blade": {
+    "source": "bf518714b25de9c28fff2ec0d46364e465e37f2e6cf001b778a10ad68f277a95",
+    "albedo": "ff78e7412b73a6da789ae7026e6ff2e8d68755cd653ff379008059d79c5c7939",
+    "height": 1.83,
+    "faces": 19819,
+    "yaw": 6,
+    "stage_pitch": 0.0,
+    "xyz": [
+      0.474121,
+      0.20459,
+      0.999512
+    ],
+    "x": -1.43063485622406
+  },
+  "Pike": {
+    "source": "7a00cb73aa2b40a71f03d2d0e101e0174bfaaee6531ea1694d72e11837f8192c",
+    "albedo": "f09740f6706e9a06f4e72e64bb862238fbe32ad492a0e43b41ef0e1dc8c01c2b",
+    "height": 1.86,
+    "faces": 21756,
+    "yaw": -7,
+    "stage_pitch": 0.0,
+    "xyz": [
+      0.512207,
+      0.221193,
+      0.999512
+    ],
+    "x": -0.3580796420574188
+  },
+  "Bow": {
+    "source": "429364a44ed154db7f48b85258c7682aee274d4b18dff0b8503bdfa5061eebf9",
+    "albedo": "f0a98891e77fd3264b0118e113f9d5e292d4c0fdefd55f1dc089f3dec5b404c8",
+    "height": 1.73,
+    "faces": 19680,
+    "yaw": -16,
+    "stage_pitch": 0.0,
+    "xyz": [
+      0.475098,
+      0.192867,
+      0.999513
+    ],
+    "x": 0.6966168880462646
+  },
+  "Warhorse": {
+    "source": "943ddffbf6c38a72577ad96508da8ac54633f87634943e0a6527761150cdb3ed",
+    "albedo": "add41686d3fbc649fd9a7fe6e832153dcbbe92adcc0da79bf1a6d3dff6dc9fa9",
+    "height": 2.389402,
+    "faces": 20497,
+    "yaw": -50,
+    "stage_pitch": -1.6685413798891873,
+    "xyz": [
+      0.780904,
+      2.389402,
+      2.389401
+    ],
+    "x": 2.1919567584991455
+  }
+}

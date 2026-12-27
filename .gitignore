@@ -41,8 +41,25 @@ coverage/
 !/Build/Windows/
 !/Build/start-dev.sh
 !/Build/start-dev.bat
+# These seven inputs are required by Tools/Charpipe/verify-roster.py.
+!/Build/Verification/
+/Build/Verification/*
+!/Build/Verification/Workflow/
+!/Build/Verification/Lineup/
+!/Build/Verification/Blade_v01/
+!/Build/Verification/Bow_v01/
+!/Build/Verification/Marshal_v01/
+!/Build/Verification/Pike_v01/
+/Build/Verification/*/*
+!/Build/Verification/Workflow/marshal-plan.txt
+!/Build/Verification/Workflow/views.json
+!/Build/Verification/Lineup/lineup.json
+!/Build/Verification/Blade_v01/Refined.glb
+!/Build/Verification/Bow_v01/Refined.glb
+!/Build/Verification/Marshal_v01/Refined.glb
+!/Build/Verification/Pike_v01/Refined.glb
 *.log
-# Signed mesh inspection reports are inputs to the roster checks.
+# Mesh inspection reports are checked against the production receipts.
 !/AssetsSource/Models/Characters/*_*_v*/source-check.log
 /AssetsSource/Audio/*.dat
 /AssetsSource/Sound/Gate/GateSession.dat
