@@ -1,0 +1,73 @@
+# Finder and local editors
+.DS_Store
+._*
+Thumbs.db
+.idea/
+.vs/
+.vscode/
+*.user
+*.suo
+~$*
+*.blend[0-9]*
+
+# Unity regenerates these folders and project files
+/Game/[Ll]ibrary/
+/Game/[Tt]emp/
+/Game/[Ll]ogs/
+/Game/[Uu]ser[Ss]ettings/
+/Game/[Mm]emoryCaptures/
+/Game/[Rr]ecordings/
+/Game/[Bb]uild/
+/Game/[Bb]uilds/
+/Game/*.csproj
+/Game/*.sln
+/Game/*.slnx
+
+# Dependency and compiler output
+node_modules/
+dist/
+bin/
+obj/
+__pycache__/
+*.py[cod]
+.venv/
+*.tsbuildinfo
+TestResults/
+coverage/
+
+# Keep build scripts, leave applications, captures and local evidence on the machine
+/Build/*
+!/Build/macOS/
+!/Build/Windows/
+!/Build/start-dev.sh
+!/Build/start-dev.bat
+*.log
+# Signed mesh inspection reports are inputs to the roster checks.
+!/AssetsSource/Models/Characters/*_*_v*/source-check.log
+/AssetsSource/Audio/*.dat
+/AssetsSource/Sound/Gate/GateSession.dat
+
+# Private configuration, signing material, local matches and backups
+.env
+.env.*
+!.env.example
+.envrc
+*.pem
+*.p12
+*.pfx
+*.key
+*.keystore
+*.mobileprovision
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.bak
+*.local.json
+/Docs/客户交付
+/Docs/四境烽火客户演示包.zip
+/Docs/**/*.lnk
+/Docs/**/*.alias
+/Docs/**/*.webloc

@@ -1,0 +1,130 @@
+[
+  {
+    "source": "front",
+    "input": {
+      "w": 1024,
+      "h": 1024,
+      "top": 8,
+      "bottom": 1015,
+      "height": 1008
+    },
+    "scale": 1,
+    "metric": {
+      "w": 1024,
+      "h": 1024,
+      "top": 8,
+      "bottom": 1015,
+      "height": 1008
+    },
+    "pad": {
+      "left": 136,
+      "right": 136,
+      "top": 44,
+      "bottom": 36,
+      "background": "#fff"
+    },
+    "out": {
+      "w": 1296,
+      "h": 1104,
+      "top": 52,
+      "bottom": 1059,
+      "height": 1008
+    }
+  },
+  {
+    "source": "left",
+    "input": {
+      "w": 1024,
+      "h": 1024,
+      "top": 7,
+      "bottom": 1022,
+      "height": 1016
+    },
+    "scale": 0.9921259842519685,
+    "metric": {
+      "w": 1016,
+      "h": 1016,
+      "top": 7,
+      "bottom": 1014,
+      "height": 1008
+    },
+    "pad": {
+      "left": 140,
+      "right": 140,
+      "top": 45,
+      "bottom": 43,
+      "background": "#fff"
+    },
+    "out": {
+      "w": 1296,
+      "h": 1104,
+      "top": 52,
+      "bottom": 1059,
+      "height": 1008
+    }
+  },
+  {
+    "source": "back",
+    "input": {
+      "w": 1024,
+      "h": 1024,
+      "top": 5,
+      "bottom": 1017,
+      "height": 1013
+    },
+    "scale": 0.9950641658440277,
+    "metric": {
+      "w": 1019,
+      "h": 1019,
+      "top": 5,
+      "bottom": 1012,
+      "height": 1008
+    },
+    "pad": {
+      "left": 138,
+      "right": 139,
+      "top": 47,
+      "bottom": 38,
+      "background": "#fff"
+    },
+    "out": {
+      "w": 1296,
+      "h": 1104,
+      "top": 52,
+      "bottom": 1059,
+      "height": 1008
+    }
+  },
+  {
+    "source": "right",
+    "input": {
+      "w": 1254,
+      "h": 1254,
+      "top": 42,
+      "bottom": 1234,
+      "height": 1193
+    },
+    "scale": 0.8449287510477788,
+    "metric": {
+      "w": 1060,
+      "h": 1060,
+      "top": 35,
+      "bottom": 1043,
+      "height": 1009
+    },
+    "pad": {
+      "left": 118,
+      "right": 118,
+      "top": 16,
+      "bottom": 28,
+      "background": "#fff"
+    },
+    "out": {
+      "w": 1296,
+      "h": 1104,
+      "top": 51,
+      "bottom": 1059,
+      "height": 1009
+    }
+  }
+]

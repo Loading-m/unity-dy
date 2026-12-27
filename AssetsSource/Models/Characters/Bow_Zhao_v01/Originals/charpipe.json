@@ -1,0 +1,15 @@
+{
+  "file": "Bow_Source.glb",
+  "sha256": "30bb66d1101aed4ea5e3cfad342cdb8a04980acb3af4f01935d9026c05fa7cb3",
+  "meshes": 1,
+  "bones": 65,
+  "mixamorig_prefix": true,
+  "main_bones_missing": [],
+  "triangles": 20892,
+  "max_triangles": 22000,
+  "baseColorTexture": true,
+  "normalTexture": false,
+  "animations": 0,
+  "images": 1,
+  "pass": true
+}

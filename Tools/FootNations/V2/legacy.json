@@ -1,0 +1,26 @@
+{
+  "Blade": {
+    "source": "166903024d169ea1e8c4a435cb096ade573593fa62526490e7ae3feb882cb9ac",
+    "positions": "f1fbc84200f4027bc84226cf3e5fa7a26324d5e62d15a004c701660612f3f900",
+    "color": "e4a513d558da3d37137440611b3fc142d21440d76026fc31642f8e1ad1f92363",
+    "mesh": "tripo_node_01a2b693-25fe-7871-9592-441f3abd78ca"
+  },
+  "Pike": {
+    "source": "736ccf7af35c524706b8cd7941f0e5b84b330a7affdbd7336225ff2a04520c0e",
+    "positions": "cd299faa01c80da6e5bc3f20d4661f26be581b1217496c22e30e8b412f8c926c",
+    "color": "474bc0544063f6e93ef2625f8fe120cc9eb568ea6a0b7633eb8f02d35aefca52",
+    "mesh": "tripo_node_01a2b694-314c-77f5-aca3-13c0791f9d2e"
+  },
+  "Bow": {
+    "source": "da4722cca57b8fae9b4ea8120000f65cafc8e300018860a26e99c785947fb287",
+    "positions": "d4c5c12f79ba198194e0ee43dc0ad80bf5596726797e6c6d45af35388e9f0f27",
+    "color": "de7f0a0fa0f6101440f67683476dadee505cd91b8ca52b01f70a0c0cdb181d1e",
+    "mesh": "tripo_node_01a2b696-1c18-7a79-a24f-8e5479164b52"
+  },
+  "Marshal": {
+    "source": "da85ea93cc2fc25e7058777a68cedd091ccd9355ec51ce677b3dc4543d90e295",
+    "positions": "f2742d4ff1bba786e3851a1ebab3eb3a7c27b5ce011fe307f76ee9933bb2e7cb",
+    "color": "dd7ddbe18753a6786ec772ed4e2fe746b41557082283666f82b45c874c9ca72b",
+    "mesh": "tripo_node_01a2b68c-65bb-7ad1-9d72-9efe2f0a02fd"
+  }
+}

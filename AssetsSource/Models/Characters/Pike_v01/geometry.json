@@ -1,0 +1,378 @@
+{
+  "mesh": "tripo_node_01a2b694-314c-77f5-aca3-13c0791f9d2e",
+  "tris": 21756,
+  "verts": 13398,
+  "bones": 71,
+  "image": [
+    4096,
+    4096
+  ],
+  "feet": -5.450802973427926e-07,
+  "top": 0.9995115995407104,
+  "joints": {
+    "mixamorig:Hips": [
+      0.005857,
+      -0.005857,
+      0.513421
+    ],
+    "mixamorig:LeftUpLeg": [
+      0.060517,
+      0.001952,
+      0.478282
+    ],
+    "mixamorig:LeftLeg": [
+      0.08394,
+      -0.001952,
+      0.255735
+    ],
+    "mixamorig:LeftFoot": [
+      0.103459,
+      0.017569,
+      0.060517
+    ],
+    "mixamorig:LeftToeBase": [
+      0.122979,
+      -0.056613,
+      0.017569
+    ],
+    "mixamorig:LeftToe_End": [
+      0.136086,
+      -0.106427,
+      0.017569
+    ],
+    "mixamorig:RightUpLeg": [
+      -0.052709,
+      0.001952,
+      0.478282
+    ],
+    "mixamorig:RightLeg": [
+      -0.076132,
+      -0.001952,
+      0.255735
+    ],
+    "mixamorig:RightFoot": [
+      -0.09565,
+      0.017569,
+      0.060518
+    ],
+    "mixamorig:RightToeBase": [
+      -0.11517,
+      -0.056614,
+      0.01757
+    ],
+    "mixamorig:RightToe_End": [
+      -0.128278,
+      -0.106428,
+      0.01757
+    ],
+    "mixamorig:Spine": [
+      0.005857,
+      -0.005856,
+      0.552465
+    ],
+    "mixamorig:Spine1": [
+      0.005857,
+      -0.005856,
+      0.595412
+    ],
+    "mixamorig:Spine2": [
+      0.005857,
+      -0.005856,
+      0.642264
+    ],
+    "mixamorig:LeftShoulder": [
+      0.040995,
+      0.01757,
+      0.763299
+    ],
+    "mixamorig:LeftArm": [
+      0.095656,
+      0.01757,
+      0.743777
+    ],
+    "mixamorig:LeftForeArm": [
+      0.169839,
+      0.025378,
+      0.622743
+    ],
+    "mixamorig:LeftHand": [
+      0.223804,
+      -0.001461,
+      0.516033
+    ],
+    "mixamorig:LeftHandIndex1": [
+      0.243992,
+      -0.029125,
+      0.476406
+    ],
+    "mixamorig:LeftHandIndex2": [
+      0.235019,
+      -0.031368,
+      0.462574
+    ],
+    "mixamorig:LeftHandIndex3": [
+      0.221187,
+      -0.029873,
+      0.462574
+    ],
+    "mixamorig:LeftHandIndex4": [
+      0.20772,
+      -0.028417,
+      0.462574
+    ],
+    "mixamorig:LeftHandMiddle1": [
+      0.245487,
+      -0.017536,
+      0.471546
+    ],
+    "mixamorig:LeftHandMiddle2": [
+      0.233524,
+      -0.01791,
+      0.458088
+    ],
+    "mixamorig:LeftHandMiddle3": [
+      0.221187,
+      -0.017162,
+      0.458836
+    ],
+    "mixamorig:LeftHandMiddle4": [
+      0.208839,
+      -0.016414,
+      0.459584
+    ],
+    "mixamorig:LeftHandPinky1": [
+      0.241375,
+      0.009007,
+      0.472294
+    ],
+    "mixamorig:LeftHandPinky2": [
+      0.233524,
+      0.00639,
+      0.460331
+    ],
+    "mixamorig:LeftHandPinky3": [
+      0.223057,
+      0.004894,
+      0.461453
+    ],
+    "mixamorig:LeftHandPinky4": [
+      0.212462,
+      0.003381,
+      0.462588
+    ],
+    "mixamorig:LeftHandRing1": [
+      0.244739,
+      -0.003704,
+      0.468555
+    ],
+    "mixamorig:LeftHandRing2": [
+      0.233524,
+      -0.004825,
+      0.457714
+    ],
+    "mixamorig:LeftHandRing3": [
+      0.222309,
+      -0.005573,
+      0.458836
+    ],
+    "mixamorig:LeftHandRing4": [
+      0.212256,
+      -0.006243,
+      0.459841
+    ],
+    "mixamorig:LeftHandThumb1": [
+      0.218571,
+      -0.015667,
+      0.502949
+    ],
+    "mixamorig:LeftHandThumb2": [
+      0.215206,
+      -0.026882,
+      0.485752
+    ],
+    "mixamorig:LeftHandThumb3": [
+      0.214085,
+      -0.03062,
+      0.469303
+    ],
+    "mixamorig:LeftHandThumb4": [
+      0.213238,
+      -0.033443,
+      0.456886
+    ],
+    "socket_hand_L": [
+      0.23112,
+      0.0025,
+      0.50243
+    ],
+    "socket_shoulder_L": [
+      0.095656,
+      0.01757,
+      0.765103
+    ],
+    "mixamorig:Neck": [
+      0.005856,
+      0.013665,
+      0.743777
+    ],
+    "mixamorig:Head": [
+      0.005856,
+      0.001952,
+      0.815964
+    ],
+    "mixamorig:HeadTop_End": [
+      0.005856,
+      -0.025972,
+      1.000532
+    ],
+    "socket_head": [
+      0.005856,
+      0.001952,
+      0.815964
+    ],
+    "mixamorig:RightShoulder": [
+      -0.033187,
+      0.01757,
+      0.763298
+    ],
+    "mixamorig:RightArm": [
+      -0.087848,
+      0.01757,
+      0.743777
+    ],
+    "mixamorig:RightForeArm": [
+      -0.16203,
+      0.025378,
+      0.622742
+    ],
+    "mixamorig:RightHand": [
+      -0.222683,
+      -0.001461,
+      0.516033
+    ],
+    "mixamorig:RightHandIndex1": [
+      -0.243618,
+      -0.029125,
+      0.47865
+    ],
+    "mixamorig:RightHandIndex2": [
+      -0.234645,
+      -0.031742,
+      0.462574
+    ],
+    "mixamorig:RightHandIndex3": [
+      -0.220813,
+      -0.030247,
+      0.461826
+    ],
+    "mixamorig:RightHandIndex4": [
+      -0.207359,
+      -0.028792,
+      0.461099
+    ],
+    "mixamorig:RightHandMiddle1": [
+      -0.249225,
+      -0.016788,
+      0.477902
+    ],
+    "mixamorig:RightHandMiddle2": [
+      -0.236141,
+      -0.018284,
+      0.459584
+    ],
+    "mixamorig:RightHandMiddle3": [
+      -0.221187,
+      -0.017536,
+      0.456219
+    ],
+    "mixamorig:RightHandMiddle4": [
+      -0.206251,
+      -0.016789,
+      0.452859
+    ],
+    "mixamorig:RightHandPinky1": [
+      -0.242122,
+      0.009754,
+      0.475285
+    ],
+    "mixamorig:RightHandPinky2": [
+      -0.234271,
+      0.007137,
+      0.460705
+    ],
+    "mixamorig:RightHandPinky3": [
+      -0.223056,
+      0.005268,
+      0.461079
+    ],
+    "mixamorig:RightHandPinky4": [
+      -0.211757,
+      0.003385,
+      0.461455
+    ],
+    "mixamorig:RightHandRing1": [
+      -0.248851,
+      -0.002956,
+      0.475659
+    ],
+    "mixamorig:RightHandRing2": [
+      -0.236141,
+      -0.004078,
+      0.458836
+    ],
+    "mixamorig:RightHandRing3": [
+      -0.222683,
+      -0.005573,
+      0.458089
+    ],
+    "mixamorig:RightHandRing4": [
+      -0.210393,
+      -0.006939,
+      0.457406
+    ],
+    "mixamorig:RightHandThumb1": [
+      -0.216701,
+      -0.016041,
+      0.504818
+    ],
+    "mixamorig:RightHandThumb2": [
+      -0.214084,
+      -0.02763,
+      0.486126
+    ],
+    "mixamorig:RightHandThumb3": [
+      -0.213337,
+      -0.031742,
+      0.47192
+    ],
+    "mixamorig:RightHandThumb4": [
+      -0.212773,
+      -0.034842,
+      0.461213
+    ],
+    "socket_hand_R": [
+      -0.230141,
+      0.002476,
+      0.503613
+    ],
+    "socket_shoulder_R": [
+      -0.087848,
+      0.01757,
+      0.765103
+    ],
+    "socket_back": [
+      0.006442,
+      0.037105,
+      0.689752
+    ]
+  },
+  "maps": [
+    [
+      "Fenghuo_Pike_v01_basecolor",
+      [
+        4096,
+        4096
+      ]
+    ]
+  ]
+}

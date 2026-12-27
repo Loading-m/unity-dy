@@ -1,0 +1,297 @@
+{
+  "RiverMarch": {
+    "caption": {
+      "description": "Original instrumental underscore for a grand ancient Chinese armies campaign game, 96 BPM in 4/4, D-centered minor pentatonic. Steady low-hide Chinese war drum pattern in the middle distance and brass army signal horns sounding across a broad open valley, a noble spare low erhu motif answered by small dry plucked pipa figures. Rolling cellos and soft bass occupy the middle-low register with the drums. The sound of a determined column marching in formation. The pace is present constantly with breathing spaces between the drum strokes. A beautiful, patient, dramatic and tense acoustic East Asian orchestral score to sit under a live broadcaster and game effects for long periods. No modern drum kit, vocals, voices, fighting effects or spoken words. Smooth consistent mix, audible on a phone speaker, a changing middle, no trailer cuts, no cymbal crashes, no finale, no silence. Start in motion and return to the opening low percussive movement, continuous with no ending cadence, for looping.",
+      "genres": [
+        "instrumental cinematic Chinese orchestral",
+        "game music"
+      ],
+      "instruments": [
+        "tanggu",
+        "Chinese signal horn",
+        "pipa",
+        "erhu",
+        "low strings"
+      ]
+    },
+    "seconds": 102.5,
+    "sections": [
+      {
+        "start": 0,
+        "end": 20,
+        "description": "A distant resonant horn breath over deep pitched hides and a syncopated double step at a purposeful marching tempo. Already in progress."
+      },
+      {
+        "start": 20,
+        "end": 60,
+        "description": "A solemn low bowed melody speaks briefly then retreats, close plucked figures weaving around it. Quiet power, room between notes, constant deep marching pulse."
+      },
+      {
+        "start": 60,
+        "end": 90,
+        "description": "Gather momentum, restrained horn replies, rolling drum fills, great breadth and depth."
+      },
+      {
+        "start": 90,
+        "end": 102.5,
+        "description": "Return seamlessly to the moving drum and low string pattern of the first measures at the same intensity. No fadeout."
+      }
+    ]
+  },
+  "FarRanks": {
+    "caption": {
+      "description": "An original continuous environmental sound bed for a vast ancient Chinese battle in a distant valley, from the perspective of a spectator standing halfway up the hillside. Deep stereo air, dry wind passing cloth and flags, diffuse massed footfalls and innumerable soft horse hoofbeats moving from left to right far away, a swelling broad crowd roar with occasional distant wordless calls, hundreds of soldiers moving together then retreating. At the centre the breeze, with the army either side. All human sounds are very distant and non-verbal. There is no intelligible speech, singing, close metal fighting, sharp isolated foreground sound, screaming or music. Natural open-air cinematic field recording. Fairly even in volume. Already moving at the start, no silence or final fade, the same distant texture in the last and first 5 seconds for a transparent loop."
+    },
+    "seconds": 58
+  },
+  "SiegeDrums": {
+    "caption": {
+      "description": "An original ancient Chinese military campaign game background score, orchestral instrumental. A grounded, martial but restrained Chinese percussion section, deep Chinese tanggu war drums alternating two different pitches in a syncopated siege pattern at 96 BPM in four, accompanied by low Chinese bowed strings, a rasping ancient natural horn, sparse bass pipa plucks, pentatonic D minor. Powerful disciplined siege engines advancing in steady waves, instant sense of weight. A recurring pulse with clear dynamic drum strokes and spaces between them, audible on phone speakers. Sparse midrange leaves space for speaking and real game foley. Never peaky or tiring. Start already underway and continue with breathing room, small variations every eight bars. No vocals, no modern rock sounds, choirs or cinematic crashes, no voices, battle sound effects, pauses, silences or fade-out. High-quality natural live ensemble, broad stereo, immediately loopable.",
+      "instruments": [
+        "war drums",
+        "Chinese paigu",
+        "pipa",
+        "natural horn",
+        "low strings"
+      ]
+    },
+    "seconds": 82.5,
+    "sections": [
+      {
+        "start": 0,
+        "end": 17.5,
+        "description": "Tight, deep paired marching skin drums and sustained low string playing with clear rests for the percussion."
+      },
+      {
+        "start": 17.5,
+        "end": 60,
+        "description": "Alternating low horn answers and low rolling eighth-note bowed strings. Pipa adds texture between rounded drumbeats. Intense and steadfast."
+      },
+      {
+        "start": 60,
+        "end": 72.5,
+        "description": "Quicken the inner pulse with rolling drum figures, breaths of antique brass behind them."
+      },
+      {
+        "start": 72.5,
+        "end": 82.5,
+        "description": "Resolve to identical doubled drums with low bowed accompaniment, ending on a moving beat matching the start, no ending cadence."
+      }
+    ]
+  },
+  "LastBanner": {
+    "caption": {
+      "description": "Original cinematic Chinese martial game score for the desperate final defence of the palace. Grit and grandeur, courage and determination in the final stand of two armies. Orchestral instrumental underscore in D minor pentatonic, 96 BPM, 4/4. Strong wide drums and restrained rolling timpani, rhythmic low bow ostinato, earthy Chinese low brass signal horns answered by a lyrical erhu line and darting pipa ornaments, a rising yet bittersweet new theme. Lively inner subdivision and a driving heartbeat, steady enough for a loop. A powerful yet disciplined listening mix to sit under live stream commentary with important foley. Leaves the middle available to human speech. Controlled lower bass, rich middle-lows, smooth airy top end. No choir, speech, sound effects, modern kit or synth, no trailer stabs. Music begins and ends directly on the driving plucked string and drum pattern, mid phrase, no silence, seamless looping.",
+      "instruments": [
+        "taiko-sized Chinese war drums",
+        "pipa",
+        "erhu",
+        "low strings",
+        "horns"
+      ]
+    },
+    "seconds": 92.5,
+    "sections": [
+      {
+        "start": 0,
+        "end": 20,
+        "description": "Insistent bowed eighths under the big regular drum, bold breath of the signal horn and pipa."
+      },
+      {
+        "start": 20,
+        "end": 52.5,
+        "description": "A sombre soaring erhu replies over sustained ensemble, gathers resolve as the drums settle into double strokes."
+      },
+      {
+        "start": 52.5,
+        "end": 80,
+        "description": "The full ensemble plays an urgent and broad anthem, restrained rolling drum, ornamented small string plucks."
+      },
+      {
+        "start": 80,
+        "end": 92.5,
+        "description": "The melody releases to the repeating introductory drum and string figure, no fade out, no end cadence."
+      }
+    ]
+  },
+  "CommandCalls": {
+    "caption": {
+      "description": "A professional sound designer’s reel of four isolated powerful Chinese historical battlefield game sound effects for military signals, no music bed or dialogue. Each distinct cue enters from silence with a very clear attack and naturally disappears completely before the next separate cue. Short tight reverberation as if outdoors between earthen walls, full and weighty while clear on small speakers. High quality film foley detail, no synth risers. Exactly four effects, not a continuous piece."
+    },
+    "seconds": 16,
+    "sections": [
+      {
+        "start": 0,
+        "end": 4,
+        "description": "A huge low Chinese war drum is struck twice in quick succession followed by a single proud bright attack call from a real Chinese bronze war horn, ringing with weight and authority. Decays to silence at 3 seconds."
+      },
+      {
+        "start": 4,
+        "end": 8,
+        "description": "A short emphatic horse snort into a proud rearing neigh, heavy hooves stamping earth, a crisp bridle jingle. Brief silence."
+      },
+      {
+        "start": 8,
+        "end": 12,
+        "description": "A disciplined host, a single short explosive distant unison nonverbal battle shout and hundreds of spear butts landing together with a resonant whump. No intelligible words or speech. Silence follows."
+      },
+      {
+        "start": 12,
+        "end": 16,
+        "description": "Two broad deep drumbeats ending with a resonant Chinese bronze gong struck once, its warm middle and low harmonics fading gently."
+      }
+    ]
+  },
+  "Vanguard": {
+    "caption": {
+      "description": "Cinematic historical battlefield military signal foley reel with four separated one-shot events heard clearly from the front of an ancient Chinese army. Outdoor air, dramatic, moving and intimidating but natural. Especially powerful low brass. Clean master, no dialogue, no words, no music bed, no unrelated sound. Four isolated signals on an otherwise silent background."
+    },
+    "seconds": 18,
+    "sections": [
+      {
+        "start": 0,
+        "end": 4.5,
+        "description": "One immense long low resonant battle horn blast summoning a general to the frontline. Animal horn, breathy rasp with overtones, strong and proud, the note swells and decays into quiet over 3 seconds."
+      },
+      {
+        "start": 4.5,
+        "end": 9,
+        "description": "Two firm answering calls from an ancient low military horn. Shorter, lower and bolder. Complete decay."
+      },
+      {
+        "start": 9,
+        "end": 13.5,
+        "description": "Large rolling war drum pattern, five strongly accented strokes then a fast ascending roll into a final double beat. Clean tail."
+      },
+      {
+        "start": 13.5,
+        "end": 18,
+        "description": "The rising roar of hundreds of distant soldiers cheering in unison as a great commander rides past, nonverbal wordless crowd roar, naturally echoing and fading out. No words."
+      }
+    ]
+  },
+  "FallFoley": {
+    "caption": {
+      "description": "Professional game foley sound pack with five individual dry outdoor medieval soldier movement and fall effects. A calm open-air space around each single impact. Leather armour, wood shield, heavy felt sleeves, interlocking small iron plates, earth and boots. Warm tactile transients and full low thumps. No music, voices, dialogue, gore or metallic whine. Five sharply separated samples which decay to completely quiet room tone between events."
+    },
+    "seconds": 15,
+    "sections": [
+      {
+        "start": 0,
+        "end": 3,
+        "description": "At half a second a leather clad foot soldier collapses on dusty ground, a very short cloth rush and a muted double body thud. Then silence."
+      },
+      {
+        "start": 3,
+        "end": 6,
+        "description": "A sharp clatter of a wood shield and iron sword slipping from hands to dense mud after a soft armour slump. Silent tail."
+      },
+      {
+        "start": 6,
+        "end": 9,
+        "description": "A heavy armoured officer staggers a step, folds into the ground with a pronounced bass thud, beautiful articulated lamellar metal plates rippling and settling to silence."
+      },
+      {
+        "start": 9,
+        "end": 12,
+        "description": "Heavy horse slipping and falling on earth, short scuffing double hoof noise and a very weighty broad low thump and saddle buckle chatter. No animal calls."
+      },
+      {
+        "start": 12,
+        "end": 15,
+        "description": "Sharp hiss and flutter of a heavy thick silk standard being ripped free, pole clack hitting the ground and loose cloth settles."
+      }
+    ]
+  },
+  "FieldSignals": {
+    "caption": {
+      "description": "Six clear isolated game interface impact cues for a grand ancient Chinese army, very tactile and close. Brass seals, short blade rings, taut hide and thick fabric. No background, music, voices or narration. Each sound is one short event with silence between the six different events. Real compact soft outdoor air behind them. Strong transients and warm medium range, never shrill. Each event is under one second, separated by silence."
+    },
+    "seconds": 13.2,
+    "sections": [
+      {
+        "start": 0,
+        "end": 2.2,
+        "description": "One strong chopped dry strike of a carved commander seal on a wooden table, medium resonance and little jingle."
+      },
+      {
+        "start": 2.2,
+        "end": 4.4,
+        "description": "One bright clear and noble bronze chime hanging on a leather strap."
+      },
+      {
+        "start": 4.4,
+        "end": 6.6,
+        "description": "Three fast sharp sword swishes, increasing brightness and speed."
+      },
+      {
+        "start": 6.6,
+        "end": 8.8,
+        "description": "A short substantial metal-on-metal parry, a little deeper than expected, side grunt of the blade. Decays completely."
+      },
+      {
+        "start": 8.8,
+        "end": 11,
+        "description": "A thick bamboo arrow drawn taut and snapped forward with a satisfying crisp, woody and whistling twang."
+      },
+      {
+        "start": 11,
+        "end": 13.2,
+        "description": "Two heavy grinding rock boulders crash together in dirt, a few pebbles skitter away then silence."
+      }
+    ]
+  },
+  "GateFoley": {
+    "caption": {
+      "description": "Distinct film sound design effects from an ancient fortress siege, isolated transients, substantial natural weight with full midrange, some outdoor space and individual natural trails to silence. No score, voices or words. High fidelity, no synthetic blasts, no sharp piercing sound. Three independent events separated by long quiet gaps so each can be cut by a picture editor."
+    },
+    "seconds": 12,
+    "sections": [
+      {
+        "start": 0,
+        "end": 4,
+        "description": "A large stone boulder tumbles and strikes hard dirt, stone cracking then loose pebbles scatter and settle. Silence."
+      },
+      {
+        "start": 4,
+        "end": 8,
+        "description": "A massive round timber log rolls down on a dirt road, two bouncing thumps, wooden dragging as it comes to rest in dust. A second of silence."
+      },
+      {
+        "start": 8,
+        "end": 12,
+        "description": "A heavy double wooden palace door unlatches with an iron knock and swings open on creaking hinges. A second of quiet air."
+      }
+    ]
+  },
+  "HorseBreath": {
+    "caption": {
+      "description": "A real powerful low-voiced mature stallion in a quiet rural courtyard. Field recorded cinematic animal foley, two metres from a very large horse. Deep breathy nasal, immediately identifiable equine brrr snort with flapping lips, a hoof pawing hard ground in the middle, then one short natural downward whicker at chest level and a brass bridle jingle that dies away. Low and robust. Isolated realistic horse, no human voices, no dramatic high screams, soundtrack or other animals. Capture the air and texture in close detail with no large reverb."
+    },
+    "seconds": 5.8
+  },
+  "RiverOutpost": {
+    "caption": {
+      "description": "Ambience only, a historical field recording at a river crossing outside an old Chinese fortress. No music at all, no melodic notes or pitched instruments. Already in progress. A light breeze moving across a very wide, open, dusty riverbank. Soft river current in the distance under dry wind through tall reeds. At the edges occasional creak of heavy timber on a wooden pontoon bridge and a heavy cloth army standard flaps. Far behind the listener some horses shift their weight and one snorts, muffled steps on wood, a few leather harness creaks. No intelligible speech, whistles, horns, cries or birds. Inviting stillness before battle, lots of negative space, not an effect reel. Deep stereo distance, natural transients, no starts, stops or fades. Similar quiet wind and river at the first and last six seconds for looping."
+    },
+    "seconds": 64
+  },
+  "DustAndRanks": {
+    "caption": {
+      "description": "Distant live-action battle ambience, late Han China. Diegetic sound effects only. Listening from a walled city to two large pre-modern armies clashing far away. Deep, low, diffuse weight of hundreds of boots and passing ranks of cavalry on dry earth. A restrained, rolling human swell of distant, wordless massed men exerting themselves at a distance, occasionally a scattered hint of iron blades meeting wood and shields in the air, flags flapping, horses. Airy outdoor perspective with gaps. The whole scene far away, quiet, wide stereo, ebb and flow. Nothing up close, no hurt cries, no single audible words, no modern weaponry. No music, no rhythmic pulse, no pitched chord or melody, no flutes, no strings. Already in progress with similar soft movement at each end for seamless looping, avoid big spikes."
+    },
+    "seconds": 78
+  },
+  "CommandDrum": {
+    "caption": {
+      "description": "Foley library recording of distant command signals in a historical Chinese city siege. No music. Several separated military signals made by one deep, large leather army command drum (Chinese jian gu) beaten with wood. Dull heavy woody leather impacts with a low hollow earthy tone in the open air, not ringing, no band or groove. Around 1 second: two measured calls. Around 7 seconds: a cluster of three summons and a second even more distant answer. Around 14 seconds: a quick brief advance signal followed by one isolated low boom. Around 20 seconds: a single muffled bronze military zheng heard far away. A quiet, dry, open air perspective and substantial quiet space between each cue. No pitched melody, strings, flute, vocals, chanting, speech, synth or close impacts. Genuine sounds of objects in a dusty Han Chinese fortress courtyard."
+    },
+    "seconds": 25
+  },
+  "BronzeFront": {
+    "caption": {
+      "description": "DENSE medieval melee, a crowd of many hundreds fighting swords against wooden shields. Sound effects ambience only. The two armies are already in combat. From a Chinese ancient gate high above the field, there is a busy distant, continuous layered wall of iron swords clanging, shield thuds, groups of men yelling wordless battle calls, horses galloping and snorting, a mass of running footfalls. The thick, distant clangs merge with wind and the rumble of shuffling troops. Close-up rhythmic impacts never overpower the continuous roar. Several scattered swells of men surging and receding. Realistic natural stereo sound recording for a historical war drama. No music whatsoever, no percussive beat, no identifiable language, speech or individual voice or suffering, no modern sounds. Consistent intensity and distance throughout."
+    },
+    "seconds": 51
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "files": {
+    "Pike.blend": "98cc732e8f98b5bf3238ada233fd7a577c84a11c0bbd06673e44d0311016cb1f",
+    "Pike.fbx": "724d38e11d91e31f14f672444db6d704b21f7c3a7c1b8893b2928789565deb24",
+    "Albedo.png": "7f569df54ed0a51cbcefe19f5a974dd2277ffbdb2b182bfee44249ed174a6b8b",
+    "geometry.json": "b15500c7d8c1341dc68046c38bec0f570f4eb4afaaf5208c123f96e3a2029932",
+    "face-mask.json": "256a878ae9e39290953e05b113fc76d462d22225d62ecf83fbb10892094d7c47"
+  },
+  "scripts": {
+    "verify.py": "2a86e3a5729949ca4f3740c2ef2b48371e5e6a8a34b111056510352cd3b706cd",
+    "continuity.py": "7071e181b5c8631f6fe64a99da15dd240f9cbc8a60c75fc270920b0f5d60c7f1"
+  },
+  "batch": "Pike_Chu_v01",
+  "baseline": "cab0e5b908db580edc40c13e0e291b5d5278b500f15ade9032e296a77b02b446",
+  "baselineReceipt": "c4d023c2f77bc2cb44c08e442cfbbe9e247ccd56a1dd7bee310ff406a11ba3f8",
+  "source": "b110b08aa6a408c7c6244e8a4784c7a493840a35908cbd62de75289cbe1386a0",
+  "normalMask": "256a878ae9e39290953e05b113fc76d462d22225d62ecf83fbb10892094d7c47",
+  "changed": 2233,
+  "exactOthers": 55739,
+  "geometryIdentical": true,
+  "weightsIdentical": true,
+  "baseColorIdentical": true,
+  "uvIdentical": true,
+  "faceOrderIdentical": true,
+  "fbx": {
+    "max_position_delta": 2.6323046298135045e-07,
+    "max_bind_pose_delta": 7.7619537774379e-07,
+    "max_influences": 4,
+    "uv_corners_compared": 57972,
+    "tack_markers": 0,
+    "hand_sockets": 2
+  }
+}

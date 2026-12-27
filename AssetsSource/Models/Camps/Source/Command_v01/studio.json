@@ -1,0 +1,122 @@
+{
+  "recipe": "Command_v01",
+  "concept_sha256": "da308acc7f4b9c16161ac3ad070f0991f73b3cbff80ab8c119469009de4cfa3f",
+  "tasks": {
+    "views": {
+      "idempotency_key": "fenghuo-camps-Command_v01-views-7940b19dfa4ca3387935ac71781f85e2",
+      "tool": "generate_multiview_images",
+      "params": {},
+      "status": "success",
+      "time": "2026-12-27T22:19:41.420060+08:00",
+      "create_time": "2026-12-27T14:19:42.34Z",
+      "image_ids": [
+        "01a2b7df-880f-7955-9917-58259fc85f43",
+        "01a2b7df-8810-753e-a901-58e439ab03a7",
+        "01a2b7df-8810-7f23-bb55-a678d9404c76",
+        "01a2b7df-8811-7c7e-834c-c7c79e577e81"
+      ],
+      "task_id": "01a2b7df-1b94-72c4-8798-849bf741672d",
+      "task_type": "generate_multiview_images",
+      "update_time": "2026-12-27T14:20:09.619Z",
+      "finish_time": "2026-12-27T14:20:09.619Z"
+    },
+    "generate": {
+      "idempotency_key": "fenghuo-camps-Command_v01-generate-aa9a974bfeb75a4ff720c9d2711e11d9",
+      "tool": "multiview_to_model",
+      "params": {
+        "family": "smart_mesh",
+        "model_version": "Nexus-v2.0-20260801",
+        "face_limit": 30000,
+        "quad": false,
+        "texture": true,
+        "texture_quality": "detailed",
+        "pbr": true
+      },
+      "status": "success",
+      "time": "2026-12-27T22:24:57.593792+08:00",
+      "create_time": "2026-12-27T14:24:59.673Z",
+      "model_family": "smart_mesh",
+      "model_ids": [
+        "01a2b7e5-32dc-7d9f-b54d-2a36bcf15e48"
+      ],
+      "model_version": "Nexus-v2.0-20260801",
+      "task_id": "01a2b7e3-ef04-76c3-8629-18ba70f38021",
+      "task_type": "multiview_to_model",
+      "update_time": "2026-12-27T14:26:21.021Z",
+      "finish_time": "2026-12-27T14:26:21.021Z"
+    },
+    "export": {
+      "idempotency_key": "fenghuo-camps-Command_v01-export-6887cdf97092207dda7e25f59233031b",
+      "tool": "export_model",
+      "params": {
+        "source_model_id": "01a2b7e5-32dc-7d9f-b54d-2a36bcf15e48",
+        "format": "glb",
+        "texture_size": 4096,
+        "name": "Fenghuo_Command_v01"
+      },
+      "status": "success",
+      "time": "2026-12-27T22:26:41.029990+08:00",
+      "create_time": "2026-12-27T14:26:41.418Z",
+      "model_family": "smart_mesh",
+      "model_ids": [],
+      "model_version": "default",
+      "task_id": "01a2b7e5-8242-706f-8ed0-acd1de4b380f",
+      "task_type": "export_model",
+      "update_time": "2026-12-27T14:26:48.079Z",
+      "export_id": "01a2b7e5-9c8f-7043-bc73-0ceb504e6707",
+      "finish_time": "2026-12-27T14:26:48.079Z"
+    }
+  },
+  "discarded_raw_views": {
+    "front": {
+      "file": "front.jpg",
+      "image_id": "01a2b7df-880f-7955-9917-58259fc85f43",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "4da3a9c842272d252e419ef30f87d7ba7ed21090d5a6795880fd541c090ad543"
+    },
+    "left": {
+      "file": "left.jpg",
+      "image_id": "01a2b7df-8810-753e-a901-58e439ab03a7",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "afb1c180778907ee3d8d62e532d8f1dbf00db6b8f8c42d23e0f77b6b23b10cfb"
+    },
+    "back": {
+      "file": "back.jpg",
+      "image_id": "01a2b7df-8810-7f23-bb55-a678d9404c76",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "9a27b3331d2d46ed76b977146b467233650dd8871b9f43ae4b1ac210e3c54275"
+    },
+    "right": {
+      "file": "right.jpg",
+      "image_id": "01a2b7df-8811-7c7e-834c-c7c79e577e81",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "cd8a987edb619cc22b50ab9c9df5d141b51e68ea4fba3f18e1e0b68d28b84ed0"
+    }
+  },
+  "reason": "Studio 试转侧面均偏向同一侧。只保留对照，不参与建模。",
+  "views": {
+    "front": {
+      "file": "front.png",
+      "sha256": "d280f4a3b35f4617a639d4adc2d883d058c7e72474382fc22c79258869795ec4"
+    },
+    "left": {
+      "file": "left.png",
+      "sha256": "ba8bbdaf9f9ae85c62221ce0b7f5e923b2765bd032edc4b67e5ab1ae2a6ef373"
+    },
+    "back": {
+      "file": "back.png",
+      "sha256": "642abafc4a379efbbce5dfa06b741d06ae2353775fa6b12a01e48295bdcdf712"
+    },
+    "right": {
+      "file": "right.png",
+      "sha256": "fa7e874864d0dd9500636158d948af83d554273ad075f3da60b77d2ab0ee1fdd"
+    }
+  },
+  "studio_points_before": 2995,
+  "input_revision": 1,
+  "model_sha256": "e67d85cc855ba09e0a65aa74f662f270e84adfedc8423fe608a0edcdd6312e15"
+}

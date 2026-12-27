@@ -1,0 +1,4 @@
+interface:
+  display_name: "四境烽火 · 开发与验收"
+  short_description: "按千甲者新版流程制作和验收四境烽火的角色、战斗、音效与演武录像"
+  default_prompt: "用 $fenghuo-production 检查当前角色素材，先验证一个兵种并列出能复现的验收结果。"

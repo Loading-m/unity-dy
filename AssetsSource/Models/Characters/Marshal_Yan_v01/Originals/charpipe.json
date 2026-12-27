@@ -1,0 +1,15 @@
+{
+  "file": "Marshal_Source.glb",
+  "sha256": "f1a4bb5a1788738154ede7f6eab12a88fbfed90aaaaae216fee78208438fd8bd",
+  "meshes": 1,
+  "bones": 65,
+  "mixamorig_prefix": true,
+  "main_bones_missing": [],
+  "triangles": 20981,
+  "max_triangles": 22000,
+  "baseColorTexture": true,
+  "normalTexture": false,
+  "animations": 0,
+  "images": 1,
+  "pass": true
+}

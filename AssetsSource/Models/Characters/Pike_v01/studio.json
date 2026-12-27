@@ -1,0 +1,79 @@
+{
+  "views": {
+    "front": "532417dea627ad39fcb6ad7fde0d83ba53c1d216039a7e3a6f4ce230c7770618",
+    "left": "991196e94e26e3db9cae762b5b60f64e25c070c0f1e7cdcdcb7b6c4904403e04",
+    "back": "ff2bca36f87a988b21bb1b16d977e00b5be7b8618d32328d3d0d11414f3ebce6",
+    "right": "d058c34393606ca2a1ef009089d8f538328a3c818a625e927bbb533a551d247b"
+  },
+  "recipe": "Pike_v01",
+  "estimate": 140,
+  "tasks": {
+    "generate": {
+      "idempotency_key": "pike-v01-generate-c1116c28564e28b6c637650359dbbc8a47e9307a",
+      "tool": "multiview_to_model",
+      "params": {
+        "family": "smart_mesh",
+        "model_version": "Nexus-v2.0-20260801",
+        "quad": false,
+        "face_limit": 20000,
+        "texture": true,
+        "texture_quality": "detailed"
+      },
+      "status": "success",
+      "time": "2026-12-27T16:16:57.429180+08:00",
+      "create_time": "2026-12-27T08:16:58.697Z",
+      "model_family": "smart_mesh",
+      "model_ids": [
+        "01a2b693-be71-78a0-a33a-cb9ffe873b5e"
+      ],
+      "model_version": "Nexus-v2.0-20260801",
+      "task_id": "01a2b693-0373-7b6d-822e-96e5414eb762",
+      "task_type": "multiview_to_model",
+      "update_time": "2026-12-27T08:17:45.585Z",
+      "finish_time": "2026-12-27T08:17:45.585Z"
+    },
+    "rig": {
+      "idempotency_key": "pike-v01-rig-57bcb61b803843635c6ab60899c5e566698f0d24",
+      "tool": "rig_model",
+      "params": {
+        "source_model_id": "01a2b693-be71-78a0-a33a-cb9ffe873b5e",
+        "topology": "biped",
+        "spec": "mixamo"
+      },
+      "status": "success",
+      "time": "2026-12-27T16:17:54.927155+08:00",
+      "create_time": "2026-12-27T08:17:55.651Z",
+      "model_family": "smart_mesh",
+      "model_ids": [
+        "01a2b694-0788-7d2f-86bd-e5962eaa6db8"
+      ],
+      "model_version": "v3.0-20260909",
+      "task_id": "01a2b693-e577-718a-b8c7-2306f683d425",
+      "task_type": "rig_model",
+      "update_time": "2026-12-27T08:18:04.297Z",
+      "finish_time": "2026-12-27T08:18:04.297Z"
+    },
+    "export": {
+      "idempotency_key": "pike-v01-export-f325eff05d4368061c48534133a12ec3d2226023",
+      "tool": "export_model",
+      "params": {
+        "source_model_id": "01a2b694-0788-7d2f-86bd-e5962eaa6db8",
+        "format": "glb",
+        "texture_size": 4096,
+        "name": "Fenghuo_Pike_v01"
+      },
+      "status": "success",
+      "time": "2026-12-27T16:18:14.751190+08:00",
+      "create_time": "2026-12-27T08:18:15.055Z",
+      "model_family": "smart_mesh",
+      "model_ids": [],
+      "model_version": "default",
+      "task_id": "01a2b694-314c-77f5-aca3-13c0791f9d2e",
+      "task_type": "export_model",
+      "update_time": "2026-12-27T08:18:19.626Z",
+      "export_id": "01a2b694-4369-7b0d-8a7c-58bc9a39c4e7",
+      "finish_time": "2026-12-27T08:18:19.626Z"
+    }
+  },
+  "source_sha256": "736ccf7af35c524706b8cd7941f0e5b84b330a7affdbd7336225ff2a04520c0e"
+}

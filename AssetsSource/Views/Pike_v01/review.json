@@ -1,0 +1,55 @@
+{
+  "item": "Pike_v01",
+  "stage": "concept",
+  "reason": "建立可与大将、刀盾兵区分的蓝缨银甲长枪兵，单独持枪，双手留握孔。",
+  "captured": "2026-12-27T08:15:03.453453+00:00",
+  "sha256": {
+    "AssetsSource/Views/Pike_v01/back.png": "ff2bca36f87a988b21bb1b16d977e00b5be7b8618d32328d3d0d11414f3ebce6",
+    "AssetsSource/Views/Pike_v01/front.png": "532417dea627ad39fcb6ad7fde0d83ba53c1d216039a7e3a6f4ce230c7770618",
+    "AssetsSource/Views/Pike_v01/left.png": "991196e94e26e3db9cae762b5b60f64e25c070c0f1e7cdcdcb7b6c4904403e04",
+    "AssetsSource/Views/Pike_v01/plan.txt": "fdf91387f6e8efc91dd207a3bd6ebc197455a5f9385bd81021fa366d41f65f6e",
+    "AssetsSource/Views/Pike_v01/prompt.txt": "9772d9e2f589365e769a4a09458e595b2a8b65bb899c7c890f6f7bc564ffcb6e",
+    "AssetsSource/Views/Pike_v01/right.png": "d058c34393606ca2a1ef009089d8f538328a3c818a625e927bbb533a551d247b",
+    "AssetsSource/Views/Pike_v01/turnaround.png": "418aac85b090d58fdf7ee60103e3d08350f8848a77c38ddd2691d47fd7fc5187",
+    "AssetsSource/Views/Pike_v01/views.json": "8f81dae57ff95cabf8118ad86465af65928cb0623eaa6cce8e939ff69424ffd0"
+  },
+  "tools": {
+    "design": "内置 imagegen",
+    "extraction": "ffmpeg 按原像素提取 500×778，正、左、背、右的 x 起点分别为 32、516、1016、1511，y 均为 0。无缩放、翻转或补画。",
+    "validation": "Tools/Charpipe 31d424b，views 和 plan 离线验证"
+  },
+  "parameters": {
+    "prompt": "Use case: stylized-concept. Create ONE exquisite high-resolution orthographic 3D game character TURNAROUND SHEET for a human pikeman in an original ancient Chinese fantasy war game. Super-wide horizontal 2.6:1 format. Exactly FOUR views of ONE identical realistic, lean athletic adult Chinese man in his late 30s wearing the exact same fully clad infantry equipment, each shown completely from plume through soles. Each view centered in an invisible equal-width vertical cell, centers at 12.5%, 37.5%, 62.5%, 87.5% of canvas width. Top of plume and bottoms of boots perfectly aligned in all four views. White margins around all four silhouettes. Left-to-right order strictly: FRONT perfectly straight on looking at viewer, perfect 90 degree profile facing LEFT edge of image, straight BACK view with back of helmet, rear armor and back belt, perfect 90 degree profile facing RIGHT edge. Orthographic without any perspective or foreshortening. Same neutral A-pose every view, both arms extended down and out at 29 degrees from vertical, clear open white space between arms and body, straight wrists level with mid-thigh, natural bare hands loosely curled into spear-gripping hollow fists with clear visible open empty tunnel through each fist from front and back. Correct finger anatomy, knuckles on back of each fist, thumb by index finger. Absolutely nothing in hands. Feet straight forward at shoulder width. No weapon, spear, strap across hand, shield, bow, cape, flag, lettering, logo, image borders or extra people.\nOriginal Chinese Three Kingdoms-era veteran rank-and-file infantryman, rugged handsome angular human face with defined cheekbones, warm slightly tanned complexion, dark brows, piercing charcoal eyes, natural small neat black mustache and trimmed short black chin beard. Eight head tall realistic proportions, sinewy build. A practical hammered silvery iron domed helmet with layered brow guard, small bronze central stud, short cobalt blue upright crest tuft on top, articulated short nape lames, face fully exposed. Deep saturated cobalt indigo cross-collared padded silk tunic visible at neckline, biceps, elbows and split upper thigh skirt, broad clear blue dye areas for team color. Lightweight rows of distinct silver-gray overlapping fish-scale steel lamellae fitted on dark leather chest and back with neat rivets, 3 small matching articulated shoulder lames with thin worn brass edges, soft gathered cobalt sleeves and completely flexible elbow joints, short plated iron wrist bracers with brown leather straps ending before wrists. Broad dark brown leather waist belt with iron buckle, short side lamellar tassets over split blue tunic ending well above knees. Dark slate loose trousers gathered into strapped charcoal iron shin guards with rounded knee caps and brown leather field boots. Understated practical equipment of a soldier, not a general, no gold ornament. Same colors, materials, garment cuts and fittings in all four directions. Detailed premium semi-realistic Chinese MMORPG production sculpture render, crisp physically lit surfaces, subtle wear, realistic skin, precise sober textile folds. Seamless pure white studio background, soft even lighting, minimal ambient occlusion, NO shadows on ground, no floor, no gradients or environment, no letters, no text.",
+    "tripo_plan": "仅计划。smart_mesh / Nexus-v2.0-20260801 / 20000 / quad=false / detailed / biped, mixamo"
+  },
+  "source_rights": [
+    "本次使用内置生图创作。比例与服装分层延续项目大将美术，未取用外部示例资产。"
+  ],
+  "tasks": [],
+  "cost": {
+    "estimate": 140,
+    "actual": 0,
+    "authorized_limit": null,
+    "scope": "仅完成本地四视图和预检，未向 Tripo 发单，未扣 Tripo 积分。140 为建模、贴图、绑骨的参考值，不含可选材质和重做。"
+  },
+  "technical": {
+    "status": "local-preflight-passed",
+    "results": [
+      "四张同一人物独立 PNG 为 500×778。按背景差异测得主体高度 767 至 768 像素，脚底高度相差 1 像素，无边缘接触和脚本警告。",
+      "已人工对照正、左、背、右四张成图。左右侧视方向各朝对应画缘，背面为盔后护片和腰带背，服装层级相同。正背面均能看见握孔，左右侧面可见指节。前后视图手腕与身体分离，未持武器。",
+      "胸甲、护裙、护颈和护腕为灰银色片甲。蓝缨、交领、袖、开衩袍摆用作换色区域，需实测四国着色覆盖和可读性。",
+      "三维导入后还需复核后颈甲是否随头穿肩、裙摆是否妨碍进步、左右指关节握枪、滑移时接触、枪尖扫掠和动作过渡。"
+    ],
+    "failed_attempts": []
+  },
+  "decision": {
+    "status": "delegated-concept",
+    "alternatives": [],
+    "recommendation": "长枪兵候选用蓝缨银鳞轻甲与短须老兵脸，保持与主将金甲、刀卫红缨不同的远景轮廓。",
+    "owner": "AI 按用户委托完成本地设定和预检",
+    "scope": "仅本地原画和预检，角色三维及带装实测未执行。",
+    "basis": "用户要求小兵有多种造型，并遵循项目角色与独立武器规范。",
+    "date": "2026-12-27"
+  },
+  "next_step": "待主将带装实机首验和本批生成条件确认后，由主控合并四张独立 PNG 发一件模型。枪身、枪头、缨结在独立长枪资产中制作。"
+}

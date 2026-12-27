@@ -1,0 +1,143 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2032c683c8664ab1aa20bcdfa00475d, type: 3}
+  m_Name: BattleSettings
+  m_EditorClassIdentifier: 
+  orbitSpeed: 1
+  wheelSpeed: 1
+  windowWidth: 1080
+  fps: 60
+  fov: 54
+  broadcastZoom: 1.18
+  ferryView: {x: 8.65, y: 15.7, z: -19.8}
+  royalView: {x: 4, y: 17, z: -18}
+  bridgeView: {x: 2.5, y: 14, z: -21}
+  courtView: {x: 2, y: 21, z: -13}
+  campView: {x: 2.15, y: 15.4, z: -21.65}
+  campLead: 4.26
+  heroView: {x: 9.5, y: 7, z: 9.7}
+  chargeView: {x: 3.67, y: 8.13, z: -13.31}
+  zoom: 0.78
+  shake: 0.68
+  sway: 0.62
+  baseSoldiers: 64
+  maxSoldiers: 168
+  perViewer: 4
+  replacementsPerField: 1
+  reinforcementLimit: 24
+  reinforcementMarkTime: 5
+  replacementInterval: 2.15
+  soldierScale: 0.89
+  marchSpeed: 3.62
+  rampartDefense: 1
+  wallInterval: 3.45
+  wallWarning: 1.12
+  wallPower: 1
+  speed: 3.95
+  separation: 8.2
+  obstaclePadding: 0.56
+  routeInterval: 0.32
+  bladeRange: 0.95
+  pikeRange: 1.47
+  bowRange: 9.4
+  bowReachExtra: 7.65
+  bowFileSpacing: 1.59
+  bowVolleyInterval: 1.81
+  bowDamage: 2.06
+  bowMeleeExposure: 2.64
+  bowSafety: 4.3
+  bowDodgeSeconds: 1.55
+  pursuitSpeed: 3.52
+  marchInterval: 0.38
+  moraleAttack: 0.1
+  moraleRecovery: 0.18
+  endurance: 1
+  swingSeconds: 1.13
+  clashSparks: 1
+  armourChips: 1
+  flinchWeight: 1
+  hoofDust: 1
+  skillFlame: 1
+  artIntensity: 1
+  weakPointRadius: 0.067
+  guardChance: 0.46
+  drawSeconds: 0.88
+  arrowSpeed: 12.5
+  downTime: 4.2
+  commanderHP: 16
+  palaceGeneralHP: 32
+  palaceResolve: 9
+  palaceInterval: 0.63
+  commanderGuard: 6
+  guardReduction: 0.5
+  marshalHorseHP: 4.8
+  escortHorseHP: 3.2
+  fallDamageFraction: 0.18
+  dismountAfter: 5.4
+  getUpTime: 1.38
+  marshalFootSpeed: 3.45
+  barScale: 1
+  mountedMelee: 6.8
+  duelSpacing: 2.68
+  fallenAvoidance: 1
+  mountedRetarget: 0.48
+  horseGap: 1.46
+  chargeSpeed: 7.8
+  riderTrim: 1
+  horseHeave: 1
+  wedge: 1.32
+  chargeTime: 4.55
+  marshalTime: 5.45
+  arrows: 1
+  titleScale: 1
+  titleY: 191
+  shine: 1
+  demoSpeed: 1
+  marshalCloth: 1
+  cloakWind: 0.18
+  cloakIterations: 5
+  externalModels: {fileID: 11400000, guid: d8a2f66d580ad44c796ee91e26b58c53, type: 2}
+  ramMesh: {fileID: 4300000, guid: 50c933a550bf84612bd344d624ea3a44, type: 2}
+  ramPeriod: 2.66
+  convoy: {fileID: 4300000, guid: b91d6595e4daf4e0d99a694b9930ac55, type: 2}
+  marshalLance: {fileID: 4300000, guid: 8d082621279cd4ef59414592ca66908e, type: 2}
+  marshalLanceMaterial: {fileID: 2100000, guid: 9a0edbce1fcee470f8c32ec18bebd2d3, type: 2}
+  pennon: {fileID: 4300000, guid: 7e38e382b8e824fee924efd3efd0799f, type: 2}
+  armor: {fileID: 2100000, guid: e4f48e4ebb94f4f75a00d7cdee199caf, type: 2}
+  qi: {r: 0.021, g: 0.54, b: 0.47, a: 1}
+  chu: {r: 0.81, g: 0.095, b: 0.061, a: 1}
+  yan: {r: 0.087, g: 0.311, b: 0.68, a: 1}
+  zhao: {r: 0.92, g: 0.488, b: 0.023, a: 1}
+  bed: 0.108
+  volume: 0.58
+  heroSound: 1
+  skirmishSound: 1
+  campAmbience: {fileID: 8300000, guid: bb8bdd255c5646fea79904d9acd904d7, type: 3}
+  riverMusic: {fileID: 8300000, guid: ab6a0c1b19444bd4a22eda1a093b1760, type: 3}
+  siegeMusic: {fileID: 8300000, guid: 90152d2bcfae43c0bf2a5aef5dd17658, type: 3}
+  palaceMusic: {fileID: 8300000, guid: e0f6fe8067ab40aeb44d3173fe9da714, type: 3}
+  redRide: {fileID: 8300000, guid: c2c594f115e2490daaffabcd5bcf0b18, type: 3}
+  whiteRide: {fileID: 8300000, guid: f2560654e44d4434bfcdd611c12c189b, type: 3}
+  courtArmy: {fileID: 8300000, guid: 7fc981afcf2a42e28de50f4663974ad8, type: 3}
+  marshalDown: {fileID: 8300000, guid: f66af318bf1e4701a57d89cf50de3de4, type: 3}
+  standFast: {fileID: 8300000, guid: 559e8af69ec14d249095bbac5c3befee, type: 3}
+  clashGap: 3.9
+  ram: {fileID: 8300000, guid: 4979294e510d345c18b99074c35dd958, type: 3}
+  battle: {fileID: 8300000, guid: 7bbbe61d7eca74f7b8e47fae6adc2b02, type: 3}
+  gallop: {fileID: 8300000, guid: e50abb7a52de941ffb4fa5ee930baccf, type: 3}
+  whinny: {fileID: 8300000, guid: b24f04bb53cca4206bf1f3f729adb9bb, type: 3}
+  banner: {fileID: 8300000, guid: d0d406b505517447ab91d0f93962b72e, type: 3}
+  clash: {fileID: 8300000, guid: 4cbcd31645b62490ea29c4a6c25e7fba, type: 3}
+  volley: {fileID: 8300000, guid: e141a583cb6b84e198447a87de2d1ac0, type: 3}
+  marshal: {fileID: 8300000, guid: 6b4b304d8757c412ea96ed7717fe7ed9, type: 3}
+  ward: {fileID: 8300000, guid: 912ef64c735d14d788b0187db84a58fe, type: 3}
+  breach: {fileID: 8300000, guid: f9a010d1ea526404a868fd9ba132b564, type: 3}

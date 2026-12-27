@@ -1,0 +1,33 @@
+{
+  "files": {
+    "Blade.blend": "7280be528bcd9264235f6ce8b314240f9a0e829d351f88ecb8cf8cb0883d03de",
+    "Blade.fbx": "25ae71a74917def48a5a0a058edbe5a3726fbeab192c85f4a3836c25d88ee277",
+    "Albedo.png": "0fed82d585c181edb1e55c9c358acb82efc5661170a587114dc7db91e8a5384e",
+    "geometry.json": "cb74af094c7d57299c4504e704161b867296b53973532e818feb46bd0af19637",
+    "face-mask.json": "e557f57d6cbff43bbc9caa2f4d7a48770f2c608451b70a0709cae218fc34d537"
+  },
+  "scripts": {
+    "verify.py": "2a86e3a5729949ca4f3740c2ef2b48371e5e6a8a34b111056510352cd3b706cd",
+    "continuity.py": "7071e181b5c8631f6fe64a99da15dd240f9cbc8a60c75fc270920b0f5d60c7f1"
+  },
+  "batch": "Blade_Zhao_v01",
+  "baseline": "bd4ff229e5487b6be5c011a48e459d8f05ddc0964ddcba05e91a9210c73ff344",
+  "baselineReceipt": "d9e61d5951bf7b82c66f0883327e92e4c8e3be060820482bf1b6c592110ffa13",
+  "source": "79966ef0b4e2106364dadbca8f3b2d49a774163c6fe00a7d19ee05b893f8291e",
+  "normalMask": "e557f57d6cbff43bbc9caa2f4d7a48770f2c608451b70a0709cae218fc34d537",
+  "changed": 1654,
+  "exactOthers": 56426,
+  "geometryIdentical": true,
+  "weightsIdentical": true,
+  "baseColorIdentical": true,
+  "uvIdentical": true,
+  "faceOrderIdentical": true,
+  "fbx": {
+    "max_position_delta": 9.63133894588689e-07,
+    "max_bind_pose_delta": 7.76737501454291e-07,
+    "max_influences": 4,
+    "uv_corners_compared": 58080,
+    "tack_markers": 0,
+    "hand_sockets": 2
+  }
+}

@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6ab35a4169564e6eb7c866c57628dac, type: 3}
+  m_Name: MountedPikes
+  m_EditorClassIdentifier: 
+  qi: {fileID: 6533659760973491743, guid: 4c5578ba6807e439c833b671e3cd8034, type: 3}
+  chu: {fileID: 3588804928718910221, guid: 1d6287491cf6a4b4cb163294f4663800, type: 3}
+  yan: {fileID: 2934003165819445901, guid: c15be29e419ee40219a66323de887e47, type: 3}
+  zhao: {fileID: 1511107548458158402, guid: 1caf772a0d76743ce9e4f788073f8c5b, type: 3}

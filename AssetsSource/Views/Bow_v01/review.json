@@ -1,0 +1,55 @@
+{
+  "item": "Bow_v01",
+  "stage": "四视图",
+  "reason": "弓手需独立骨骼本体，原有前视素材无法单独满足同人四方向需要。",
+  "captured": "2026-12-27T08:15:18.640560+00:00",
+  "sha256": {
+    "AssetsSource/Views/Bow_v01/README.md": "b3d4bf36b3696271a9b636c2295fa422728a9f2b0e791b884eb8a3d767a9a099",
+    "AssetsSource/Views/Bow_v01/back.png": "37c5da61c94318e097fce1b7e0da72e0f4eafb1f731060e6c53e491212658e41",
+    "AssetsSource/Views/Bow_v01/extract.cjs": "074439e1c9ddc594440457ee190d09d402972b4fa693aefcc70c69c4467c37aa",
+    "AssetsSource/Views/Bow_v01/front.png": "8665c80adc15623df1f7f5fc015792d86886d4a0ad3e2f63aa569a7fd1abd2dc",
+    "AssetsSource/Views/Bow_v01/left.png": "5dea3f1037f6e5b6d7ba38ae7042b020a00f44d72f3048e38dbc7198c6a14ed8",
+    "AssetsSource/Views/Bow_v01/plan.txt": "e5d9e7d5077bbe97c65a59b465cea40665473676f296f7eb2cfe2e45d905e53d",
+    "AssetsSource/Views/Bow_v01/right.png": "614d064858c67a1a950c7e90cf9b4571e7f70a95e75e305708070f6ed05935ab",
+    "AssetsSource/Views/Bow_v01/turnaround.png": "b0b71ff82e03249a62e5296fa493fcb145a57eec05092d8546763e1fb08d9054",
+    "AssetsSource/Views/Bow_v01/views.json": "9eb59965ab06d700dfd5f998bc4a56fff9190f4196f94ace08457fc7dd42f9fd"
+  },
+  "tools": {
+    "design": "内置 imagegen",
+    "extraction": "Sharp 无损分图，见 extract.cjs",
+    "validation": "Tools/Charpipe 固定版本 31d424b"
+  },
+  "parameters": {
+    "prompt": "Generate one high resolution professional orthographic modeling turnaround sheet, wide 2.55:1 landscape on pure solid white. A single original female archer infantrywoman from a premium realistic Chinese historical fantasy strategy MMORPG, seen FULL LENGTH four times. This is for AI 3D reconstruction of ONE adult character. Technical sheet with EXACTLY 4 full body views in one horizontal row, aligned head heights, shoulder heights, soles on identical baseline, centers at 12.5%, 37.5%, 62.5%, 87.5% of canvas width. Same scale, no visible panels or lines. 1. FRONT facing viewer. 2. LEFT PROFILE with nose pointing to LEFT edge of page. 3. REAR facing completely away. 4. RIGHT PROFILE with nose pointing to RIGHT edge of page. Strict orthographic elevation. Identical costume, physical body, stance and head in each view as if turned on turntable in 90° increments. Full visible boots to hair tips, 3% clean white border at top and bottom, clean separation horizontally.\nWoman, 27, expert agile Han Chinese foot archer, lean athletic 8-head anatomy, toned slender arms, elegant and alert with decisive black brows, slightly upturned dark brown almond eyes, natural warm bronze complexion, refined cheekbones, wide calm lips, realistic subtly weathered skin. Glossy raven-black hair neatly combed up into a high small wrapped topknot, small carved jade green hair clasp, short tied black ponytail falling straight to the top of the upper back ABOVE shoulder blades to leave back and both arms clear. Subtle jade stud earrings. Fully clothed and practical. Ancient Han Chinese military costume, restrained enlisted infantry quality: saturated deep turquoise-green woven silk cross-collar tunic with fitted long sleeves, dark teal edging, narrow pale flax collar inside; over it a fitted sleeveless dark brown leather lamellar chest guard edged in slim antique bronze, fine staggered scale plates and dark leather lacing, light low-profile small curved shoulder caps. Plain unobstructed upper back plate with two slim leather strap loops. Broad auburn leather waist belt, small round pale jade disk in worn brass buckle front and plain leather closure back. Green knee-length divided battle tunic skirt, two split short front fabric panels and a split back center seam with a discreet geometric bronze embroidered hem, side slits; dark slim indigo trousers clearly visible between feet and between skirt panels. Supple worn dark umber knee-high leather boots, modest bronze reinforced shin pieces with straps. Tapered brown leather forearm bracers with thin bronze borders, visible bare fingers. Well defined silhouette, soft elbow cloth folds, elbows and knees flexible, shoes grounded. Atmospheric craftsmanship of high quality hand painted realistic 3D game character, fine fabric and leather grain, skin texture, brushed metal glints; subtle ambient occlusion, bright diffuse shadowless studio lighting, no blown highlights.\nIdentical relaxed A-pose throughout, both arms symmetrically angled down and OUT about 30° from torso, generous pure white negative space between each arm and body; wrists straight, both hands empty, curled in loose hollow cylindrical grips around an invisible bow handle, CLEAR circular hole through the fist seen from front, thumbs naturally over curled fingertips, correct reverse hand anatomy in rear view. Both knees straight, feet hip width apart. Standing still, no action, no perspective or foreshortening. Do not include a bow, arrows, sword, quiver, weapons, props, cape, scarf, flag, tall plumes, long trailing hair, text, logo, numerals, border, floor, ground shadow, reflections, decorative backdrop, facial inset or extra view.",
+    "tripo_plan": "仅离线计划。smart_mesh / Nexus-v2.0-20260801 / 20000 / quad=false / detailed / biped, mixamo"
+  },
+  "source_rights": [
+    "本轮内置图像生成原创设定，无引用第三方人物或项目示例资产。"
+  ],
+  "tasks": [],
+  "cost": {
+    "estimate": 140,
+    "authorized_limit": null,
+    "actual": 0,
+    "scope": "四视图本地预检，未上传、未发单、无 Tripo 支出。估算为建模、4K 贴图和绑骨，其他加工另计。"
+  },
+  "technical": {
+    "status": "local-preflight-passed",
+    "results": [
+      "四图为 500×786 PNG，主体高度 756–757 px，无截边，无重复，无预检警告。",
+      "逐像素验证四张 PNG 与原图对应区一致。正、左、背、右方向，发髻、护腕、衣甲和靴高一致。",
+      "实机待核查握孔贯通、肩肘带甲、右手扣弦与背部箭袋、裙摆分腿、深青换色。"
+    ],
+    "failed_attempts": []
+  },
+  "decision": {
+    "status": "candidate",
+    "alternatives": [],
+    "recommendation": "优先保留空手角色与独立寒星弓、箭和箭袋。",
+    "owner": "AI 代选原画候选",
+    "scope": "本次仅原画与本地预检。",
+    "basis": "用户要求小兵多款且武器独立建模。",
+    "date": "2026-12-27"
+  },
+  "next_step": "主线程确认首件实机表现后按官方 Studio MCP 流程统筹提交。"
+}

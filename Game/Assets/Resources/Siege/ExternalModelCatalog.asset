@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cf323946aada485bad14410c8ea8663, type: 3}
+  m_Name: ExternalModelCatalog
+  m_EditorClassIdentifier: 
+  units: []
+  warhorsePrefab: {fileID: 799203819791479670, guid: 9121190dd774b4e7dbdb5584e6f3e9a8, type: 3}
+  marshalPrefab: {fileID: 5180921457073271796, guid: bc60229697262478ab8bb05e32f6f0d1, type: 3}
+  lancePrefab: {fileID: 0}
+  bowWeaponPrefab: {fileID: 0}
+  saberPrefab: {fileID: 0}
+  shieldPrefab: {fileID: 0}
+  pikeWeaponPrefab: {fileID: 0}
+  riderAnimator: {fileID: 0}
+  horseAnimator: {fileID: 0}
+  upperBowTip: {x: 0, y: 0.62, z: -0.08}
+  lowerBowTip: {x: 0, y: -0.62, z: -0.08}
+  saddleFallbackOffset: {x: 0, y: 1.38, z: -0.08}
+  cavalryScale: 1
+  defaultPbrMaterial: {fileID: 2100000, guid: 0d3635ab9c4e748a0a9b06464434925c, type: 2}

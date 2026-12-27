@@ -1,0 +1,20 @@
+{
+  "subject": "Pike_Chu_v01",
+  "verified_inputs": {
+    "front": "57541428eacf2734c131b8a5b0324e7b2548dd5e420aa152c654db2430f00de0",
+    "left": "8c2d6747211f1251e3d42325a8bc6b170868abfe945be96980b2e46aa7cba9fb",
+    "back": "0a05b7f1248355de63144daf5a900eca2ea732dd4acfeab96309d67f2ec89df6",
+    "right": "83cbf9117e2447136478d5e46877a7a5f23da7b287bef2076ade6e523357a978"
+  },
+  "source": "ImageGen 主视图和 Tripo Studio 同人四视图，接边处用 ImageGen 补全，统一等比对齐脚底后使用登记的 PNG，保留官方原图。",
+  "png_sha256": {
+    "front": "57541428eacf2734c131b8a5b0324e7b2548dd5e420aa152c654db2430f00de0",
+    "left": "8c2d6747211f1251e3d42325a8bc6b170868abfe945be96980b2e46aa7cba9fb",
+    "back": "0a05b7f1248355de63144daf5a900eca2ea732dd4acfeab96309d67f2ec89df6",
+    "right": "83cbf9117e2447136478d5e46877a7a5f23da7b287bef2076ade6e523357a978"
+  },
+  "reviewer": "Codex 代选",
+  "review": "楚军长枪步骑，黑甲、红裤襟、红缨正反方向对应。右图靴底补齐，侧视缨尾往盔后垂，不影响手腕。四向关节清晰，后续独立配枪并验上马。",
+  "credits_estimated": 140,
+  "decision": "按用户指定的项目技能，使用现有账户积分制作四国不同外貌和服饰的单个整装角色，分阶段验收。无代购，无额外充值。"
+}

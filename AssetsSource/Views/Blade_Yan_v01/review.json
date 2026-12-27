@@ -1,0 +1,20 @@
+{
+  "subject": "Blade_Yan_v01",
+  "verified_inputs": {
+    "front": "9f66b6577fabd61a4fc3e05de22b4b809cfe9e5c76b7dc8c887dea94b5291379",
+    "left": "53dd66738e9fc63e31d93f0b7ee92df022029c2cb31f13fd4f4fc251f3789b92",
+    "back": "152cbe2f96d47aca347093b128d90038d08c0f279f9eaed83274c8785eaff1e7",
+    "right": "2c28c280485bbfb66f1b49f79d320a395642762962cfdfe9727c8938a15e3598"
+  },
+  "source": "ImageGen 主视图和 Tripo Studio 同人四视图，原件上传。PNG 与原图逐像素比对，仅用于 Charpipe 预检。",
+  "png_sha256": {
+    "front": "eacedd82d93dfefe19b2764144ad6212390bfec5a8cf70fbeaf4a38a642d7b46",
+    "left": "b123d3f211ce4dd51f4692396c369ecfcb56d7f4144226b560089baffa3743a9",
+    "back": "7f5ba21d9d5014911a35ac748b6ae67cbab37d51191009b81b22787f3eb54510",
+    "right": "61da4673522a53f62ce1daa69ff042062f3834af22c06209ea92b58ff2d35c90"
+  },
+  "reviewer": "Codex 代选",
+  "review": "燕军刀盾兵，蓝巾银甲、灰须与裘领，拳孔清楚、左右背面拇指收拢、肩袖独立；分体挂刀及盾，后续检查拇指与盾把。",
+  "credits_estimated": 140,
+  "decision": "按用户指定的项目技能，使用现有账户积分制作四国不同外貌和服饰的单个整装角色，分阶段验收。无代购，无额外充值。"
+}

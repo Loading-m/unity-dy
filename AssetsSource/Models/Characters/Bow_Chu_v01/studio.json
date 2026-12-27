@@ -1,0 +1,175 @@
+{
+  "recipe": "Bow_Chu_v01",
+  "concept_sha256": "91b351bac7a6165e244afc7acc921175b7c6420eaa8b147d56fdb9bb78792928",
+  "tasks": {
+    "views": {
+      "idempotency_key": "fenghuo-nations-Bow_Chu_v01-views-7fe22265f14136ca98e965dc9286c882",
+      "tool": "generate_multiview_images",
+      "params": {},
+      "status": "success",
+      "time": "2026-12-28T02:42:38.361039+08:00",
+      "create_time": "2026-12-27T18:42:39.515Z",
+      "image_ids": [
+        "01a2b8d0-6014-77c6-8939-39a8a5928896",
+        "01a2b8d0-6015-7263-b2ae-ebd2ec31db1b",
+        "01a2b8d0-6015-7bb3-a929-55319fc47cd9",
+        "01a2b8d0-6016-757c-aeb5-4916683d8324"
+      ],
+      "task_id": "01a2b8cf-d865-710e-9ea7-bb1db30984d6",
+      "task_type": "generate_multiview_images",
+      "update_time": "2026-12-27T18:43:13.559Z",
+      "finish_time": "2026-12-27T18:43:13.559Z"
+    },
+    "generate": {
+      "idempotency_key": "fenghuo-nations-Bow_Chu_v01-generate-35dc15a6e81e808e43163640a9cad588",
+      "tool": "multiview_to_model",
+      "params": {
+        "family": "smart_mesh",
+        "model_version": "Nexus-v2.0-20260801",
+        "face_limit": 20000,
+        "quad": false,
+        "texture": true,
+        "texture_quality": "detailed",
+        "pbr": false
+      },
+      "status": "success",
+      "time": "2026-12-28T02:45:59.982735+08:00",
+      "create_time": "2026-12-27T18:46:01.689Z",
+      "model_family": "smart_mesh",
+      "model_ids": [
+        "01a2b8d3-fcef-7b9c-9890-6cbd9cd8ea3b"
+      ],
+      "model_version": "Nexus-v2.0-20260801",
+      "task_id": "01a2b8d2-ebf9-7067-ba0a-f1afe0a0a5be",
+      "task_type": "multiview_to_model",
+      "update_time": "2026-12-27T18:47:10.319Z",
+      "finish_time": "2026-12-27T18:47:10.319Z"
+    },
+    "export-base": {
+      "idempotency_key": "fenghuo-nations-Bow_Chu_v01-export-base-53b2f0ee1e9f0573d5655581f4482463",
+      "tool": "export_model",
+      "params": {
+        "source_model_id": "01a2b8d3-fcef-7b9c-9890-6cbd9cd8ea3b",
+        "format": "glb",
+        "texture_size": 4096,
+        "name": "Fenghuo_Bow_Chu_v01_PBR"
+      },
+      "status": "success",
+      "time": "2026-12-28T02:47:18.426615+08:00",
+      "create_time": "2026-12-27T18:47:18.898Z",
+      "model_family": "smart_mesh",
+      "model_ids": [],
+      "model_version": "default",
+      "task_id": "01a2b8d4-1e38-77d8-8e64-6eb75ea0111a",
+      "task_type": "export_model",
+      "update_time": "2026-12-27T18:47:25.691Z",
+      "export_id": "01a2b8d4-38fb-7b3a-b5d8-5bf0c851a4ca",
+      "finish_time": "2026-12-27T18:47:25.691Z"
+    },
+    "rig": {
+      "idempotency_key": "fenghuo-nations-Bow_Chu_v01-rig-6ba1e0aed56619c1945ec74daab330d7",
+      "tool": "rig_model",
+      "params": {
+        "source_model_id": "01a2b8d3-fcef-7b9c-9890-6cbd9cd8ea3b",
+        "topology": "biped",
+        "spec": "mixamo"
+      },
+      "status": "success",
+      "time": "2026-12-28T02:48:07.645869+08:00",
+      "create_time": "2026-12-27T18:48:08.116Z",
+      "model_family": "smart_mesh",
+      "model_ids": [
+        "01a2b8d5-0ea2-7abf-a9b3-88e36b306635"
+      ],
+      "model_version": "v3.0-20260909",
+      "task_id": "01a2b8d4-de71-7dee-85ee-f5ea949869ff",
+      "task_type": "rig_model",
+      "update_time": "2026-12-27T18:48:20.386Z",
+      "finish_time": "2026-12-27T18:48:20.386Z"
+    },
+    "export": {
+      "idempotency_key": "fenghuo-nations-Bow_Chu_v01-export-01580cec5d54ecf268b00a15ef3f128e",
+      "tool": "export_model",
+      "params": {
+        "source_model_id": "01a2b8d5-0ea2-7abf-a9b3-88e36b306635",
+        "format": "glb",
+        "texture_size": 4096,
+        "name": "Fenghuo_Bow_Chu_v01_Body"
+      },
+      "status": "success",
+      "time": "2026-12-28T02:48:29.468508+08:00",
+      "create_time": "2026-12-27T18:48:29.964Z",
+      "model_family": "smart_mesh",
+      "model_ids": [],
+      "model_version": "default",
+      "task_id": "01a2b8d5-33be-7046-bd2c-091a430a398b",
+      "task_type": "export_model",
+      "update_time": "2026-12-27T18:48:47.594Z",
+      "export_id": "01a2b8d5-78ea-79e6-b724-16046123ad5c",
+      "finish_time": "2026-12-27T18:48:47.594Z"
+    }
+  },
+  "unregistered_views": {
+    "front": {
+      "file": "front.jpg",
+      "image_id": "01a2b8d0-6014-77c6-8939-39a8a5928896",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "17f6643d2690070a5e47fdfd30fcb1e241b0e7272d93685cde09beadf2c09b50"
+    },
+    "left": {
+      "file": "left.jpg",
+      "image_id": "01a2b8d0-6015-7263-b2ae-ebd2ec31db1b",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "d38565d4eb045733e49975091551bbb32a6ce47e7e22a7431e02719ea061e7c4"
+    },
+    "back": {
+      "file": "back.jpg",
+      "image_id": "01a2b8d0-6015-7bb3-a929-55319fc47cd9",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "084374512812fcf936bb62b4458b3fb4dc2f260f4e15a3e377aa9dc55d47aecd"
+    },
+    "right": {
+      "file": "right.jpg",
+      "image_id": "01a2b8d0-6016-757c-aeb5-4916683d8324",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "8516d2e0734eb469e353834b5b691684a77216f3cbdb2b3bb6d64647dbdf8207"
+    }
+  },
+  "views": {
+    "front": {
+      "file": "front.png",
+      "sha256": "46aecccfa614b974da33f6f0a37aa4fd6c8cc325c09487d39af4e4739b8cb24b",
+      "width": 1296,
+      "height": 1088,
+      "design": "Studio"
+    },
+    "left": {
+      "file": "left.png",
+      "sha256": "c05b00a326438b4e8eed62cdc7dd3c28331891c001103ac8e2046da69ac07528",
+      "width": 1296,
+      "height": 1088,
+      "design": "Studio"
+    },
+    "back": {
+      "file": "back.png",
+      "sha256": "07fcde3bd68d9d077905ce9cbb1c5e891fb9f81a43be2e2b4a629444591906a7",
+      "width": 1296,
+      "height": 1088,
+      "design": "Studio"
+    },
+    "right": {
+      "file": "right.png",
+      "sha256": "6c8bd17f6baa4bff726bc07feb39308d70ef2bdc23a8cfb907565fae5dfa5b9f",
+      "width": 1296,
+      "height": 1088,
+      "design": "ImageGen"
+    }
+  },
+  "Bow_Base.glb_sha256": "f6b6728eaf269fb4d8d40931af23302fef28862f23697bfe169e35dfa1919ffd",
+  "Bow_Source.glb_sha256": "ee2ea5f59356c7f445d2fe855429d7d770ec5df5e8c1f51f8d6ca7f987acab7c",
+  "source_sha256": "ee2ea5f59356c7f445d2fe855429d7d770ec5df5e8c1f51f8d6ca7f987acab7c"
+}

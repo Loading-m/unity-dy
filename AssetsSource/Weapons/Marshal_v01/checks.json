@@ -1,0 +1,31 @@
+{
+  "tool": "Blender 5.3.1 FBX round trip",
+  "mesh": "Lance",
+  "unit": "m",
+  "forward_local": "+Z",
+  "grip": [
+    0,
+    0,
+    0
+  ],
+  "LanceBase": [
+    0,
+    0,
+    1.72
+  ],
+  "LanceTip": [
+    0,
+    0,
+    2.66
+  ],
+  "back": -1.18,
+  "length": 3.84,
+  "vertices": 5474,
+  "triangles": 10356,
+  "materials": 1,
+  "uv_channels": 1,
+  "closed_components": 148,
+  "overlap_connected": 148,
+  "degenerate_triangles": 0,
+  "status": "Blender checked, Unity and art review pending"
+}

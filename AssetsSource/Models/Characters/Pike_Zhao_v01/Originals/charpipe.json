@@ -1,0 +1,15 @@
+{
+  "file": "Pike_Source.glb",
+  "sha256": "7f8e0ad1313181604e90172f5db24c8601d5b3df3c31774935abe366e8fe28b4",
+  "meshes": 1,
+  "bones": 65,
+  "mixamorig_prefix": true,
+  "main_bones_missing": [],
+  "triangles": 21038,
+  "max_triangles": 22000,
+  "baseColorTexture": true,
+  "normalTexture": false,
+  "animations": 0,
+  "images": 1,
+  "pass": true
+}

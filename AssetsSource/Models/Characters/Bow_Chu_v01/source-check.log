@@ -1,0 +1,15 @@
+{
+  "file": "AssetsSource/Models/Characters/Bow_Chu_v01/Bow_Source.glb",
+  "sha256": "ee2ea5f59356c7f445d2fe855429d7d770ec5df5e8c1f51f8d6ca7f987acab7c",
+  "meshes": 1,
+  "bones": 65,
+  "mixamorig_prefix": true,
+  "main_bones_missing": [],
+  "triangles": 20760,
+  "max_triangles": 22000,
+  "baseColorTexture": true,
+  "normalTexture": false,
+  "animations": 0,
+  "images": 1,
+  "pass": true
+}

@@ -1,0 +1,34 @@
+{
+  "day": "2026-12-27",
+  "method": "Tripo Studio 单件完成后，从账户页面刷新核对余额。三次独立，未充值，未更改套餐。",
+  "assets": [
+    {
+      "asset": "Command_v01",
+      "studio_before": 2995,
+      "studio_after": 2870,
+      "delta": 125,
+      "generation": "01a2b7e3-ef04-76c3-8629-18ba70f38021",
+      "export": "01a2b7e5-8242-706f-8ed0-acd1de4b380f",
+      "source": "e67d85cc855ba09e0a65aa74f662f270e84adfedc8423fe608a0edcdd6312e15"
+    },
+    {
+      "asset": "West_v01",
+      "studio_before": 2870,
+      "studio_after": 2745,
+      "delta": 125,
+      "generation": "01a2b7ec-4c65-7095-ab04-8818f7165864",
+      "export": "01a2b7ee-4fe6-74f3-abea-926808f67710",
+      "source": "928cdd588f7f1d5a81b26703663d80d133e19311fa1adb6c661ab222e379c753"
+    },
+    {
+      "asset": "East_v01",
+      "studio_before": 2745,
+      "studio_after": 2620,
+      "delta": 125,
+      "generation": "01a2b7ef-dbef-7f00-a620-3169d57d7e7a",
+      "export": "01a2b7f1-ce93-7b44-b682-b6d6d6de8409",
+      "source": "7668ffa4106a792c27525cf94b69aee2cfc58493dffa3741eb4665ee6a4eb5a4"
+    }
+  ],
+  "spent": 375
+}

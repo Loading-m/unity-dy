@@ -1,0 +1,20 @@
+{
+  "subject": "Bow_Chu_v01",
+  "verified_inputs": {
+    "front": "46aecccfa614b974da33f6f0a37aa4fd6c8cc325c09487d39af4e4739b8cb24b",
+    "left": "c05b00a326438b4e8eed62cdc7dd3c28331891c001103ac8e2046da69ac07528",
+    "back": "07fcde3bd68d9d077905ce9cbb1c5e891fb9f81a43be2e2b4a629444591906a7",
+    "right": "6c8bd17f6baa4bff726bc07feb39308d70ef2bdc23a8cfb907565fae5dfa5b9f"
+  },
+  "source": "ImageGen 主视图和 Tripo Studio 同人四视图，接边处用 ImageGen 补全，统一等比对齐脚底后使用登记的 PNG，保留官方原图。",
+  "png_sha256": {
+    "front": "46aecccfa614b974da33f6f0a37aa4fd6c8cc325c09487d39af4e4739b8cb24b",
+    "left": "c05b00a326438b4e8eed62cdc7dd3c28331891c001103ac8e2046da69ac07528",
+    "back": "07fcde3bd68d9d077905ce9cbb1c5e891fb9f81a43be2e2b4a629444591906a7",
+    "right": "6c8bd17f6baa4bff726bc07feb39308d70ef2bdc23a8cfb907565fae5dfa5b9f"
+  },
+  "reviewer": "Codex 代选",
+  "review": "楚军后排弓手，红巾高髻和黑甲束腰，右侧修好靴底，正背手、护腕、开衩与肩部完整。无连体武器，独立弓、箭袋、箭与弦另行实测。",
+  "credits_estimated": 140,
+  "decision": "按用户指定的项目技能，使用现有账户积分制作四国不同外貌和服饰的单个整装角色，分阶段验收。无代购，无额外充值。"
+}

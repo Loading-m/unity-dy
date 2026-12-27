@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 016a4351cd5934b32a9b4c9f5fc1e50c, type: 3}
+  m_Name: ArcherEquipment
+  m_EditorClassIdentifier: 
+  bow: {fileID: 4300000, guid: 79e3db4f8e7914da39334a1aa278caa6, type: 2}
+  arrow: {fileID: 4300000, guid: dce470ed7e4364ead8d2d95edb02540e, type: 2}
+  quiver: {fileID: 4300000, guid: 41bb1768314f5482ca42ed9100d2aa55, type: 2}
+  stringSegment: {fileID: 4300000, guid: 159a0410ee8c04b2fb67cca3000cdee4, type: 2}
+  material: {fileID: 2100000, guid: db6b79cb8069e4133bad05e7b078e960, type: 2}

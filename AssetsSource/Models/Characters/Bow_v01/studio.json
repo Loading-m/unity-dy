@@ -1,0 +1,79 @@
+{
+  "views": {
+    "front": "8665c80adc15623df1f7f5fc015792d86886d4a0ad3e2f63aa569a7fd1abd2dc",
+    "left": "5dea3f1037f6e5b6d7ba38ae7042b020a00f44d72f3048e38dbc7198c6a14ed8",
+    "back": "37c5da61c94318e097fce1b7e0da72e0f4eafb1f731060e6c53e491212658e41",
+    "right": "614d064858c67a1a950c7e90cf9b4571e7f70a95e75e305708070f6ed05935ab"
+  },
+  "recipe": "Bow_v01",
+  "estimate": 140,
+  "tasks": {
+    "generate": {
+      "idempotency_key": "bow-v01-generate-b5596a284657362483c061e7d65faaf1e7ec211a",
+      "tool": "multiview_to_model",
+      "params": {
+        "family": "smart_mesh",
+        "model_version": "Nexus-v2.0-20260801",
+        "quad": false,
+        "face_limit": 20000,
+        "texture": true,
+        "texture_quality": "detailed"
+      },
+      "status": "success",
+      "time": "2026-12-27T16:18:41.273661+08:00",
+      "create_time": "2026-12-27T08:18:42.202Z",
+      "model_family": "smart_mesh",
+      "model_ids": [
+        "01a2b695-b089-7922-8a6b-bcebb3d6e1bc"
+      ],
+      "model_version": "Nexus-v2.0-20260801",
+      "task_id": "01a2b694-992f-7850-a3e8-a97ada2527e4",
+      "task_type": "multiview_to_model",
+      "update_time": "2026-12-27T08:19:53.098Z",
+      "finish_time": "2026-12-27T08:19:53.098Z"
+    },
+    "rig": {
+      "idempotency_key": "bow-v01-rig-ee001dd2dfe63246798f45cef5f7115132c4cc23",
+      "tool": "rig_model",
+      "params": {
+        "source_model_id": "01a2b695-b089-7922-8a6b-bcebb3d6e1bc",
+        "topology": "biped",
+        "spec": "mixamo"
+      },
+      "status": "success",
+      "time": "2026-12-27T16:19:59.514852+08:00",
+      "create_time": "2026-12-27T08:19:59.815Z",
+      "model_family": "smart_mesh",
+      "model_ids": [
+        "01a2b695-f75f-7e52-a9b2-bc8543d0de40"
+      ],
+      "model_version": "v3.0-20260909",
+      "task_id": "01a2b695-ca82-752c-a45a-24b42c021490",
+      "task_type": "rig_model",
+      "update_time": "2026-12-27T08:20:11.232Z",
+      "finish_time": "2026-12-27T08:20:11.232Z"
+    },
+    "export": {
+      "idempotency_key": "bow-v01-export-505f050fd5b9591def4fdd92ca7292266de2e8bd",
+      "tool": "export_model",
+      "params": {
+        "source_model_id": "01a2b695-f75f-7e52-a9b2-bc8543d0de40",
+        "format": "glb",
+        "texture_size": 4096,
+        "name": "Fenghuo_Bow_v01"
+      },
+      "status": "success",
+      "time": "2026-12-27T16:20:20.374108+08:00",
+      "create_time": "2026-12-27T08:20:20.693Z",
+      "model_family": "smart_mesh",
+      "model_ids": [],
+      "model_version": "default",
+      "task_id": "01a2b696-1c18-7a79-a24f-8e5479164b52",
+      "task_type": "export_model",
+      "update_time": "2026-12-27T08:20:25.115Z",
+      "export_id": "01a2b696-2d9a-7bd3-a538-e34525fdbcbb",
+      "finish_time": "2026-12-27T08:20:25.115Z"
+    }
+  },
+  "source_sha256": "da4722cca57b8fae9b4ea8120000f65cafc8e300018860a26e99c785947fb287"
+}

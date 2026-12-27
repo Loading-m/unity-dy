@@ -1,0 +1,39 @@
+{
+  "views": [
+    {
+      "view": "front",
+      "width": 1296,
+      "height": 1104,
+      "sha256": "92ec8efac33ddb7d29f5cd6d33816c200222487ab559c22ba7435ad18af2170d",
+      "subjectHeight": 0.9012681159420289,
+      "edge": 0
+    },
+    {
+      "view": "left",
+      "width": 1296,
+      "height": 1104,
+      "sha256": "53fee355fe2fb7cb66308fefe05ff4d0e41995f1c4483d31a591fc9b30e5e7e1",
+      "subjectHeight": 0.9003623188405797,
+      "edge": 0
+    },
+    {
+      "view": "back",
+      "width": 1296,
+      "height": 1104,
+      "sha256": "2695bd4ccc4c606ce54929c5a9b0b55597b1e98d935b21b07a69e6df52c759f5",
+      "subjectHeight": 0.9012681159420289,
+      "edge": 0
+    },
+    {
+      "view": "right",
+      "width": 1296,
+      "height": 1104,
+      "sha256": "19103c904630aeb8769d9c55499f5a58f1f042ec6bcc49aa08e1766afb4f3ad5",
+      "subjectHeight": 0.9021739130434783,
+      "edge": 0
+    }
+  ],
+  "warnings": [],
+  "identityAndPose": "pending",
+  "manualReview": "Check same character, orientation, hands, joints, hair, costume and pose."
+}

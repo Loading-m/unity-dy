@@ -1,0 +1,290 @@
+{
+  "recipe": "Marshal_Qi_v01",
+  "concept_sha256": "f5387388ea2d764cc65e6f5d615cf0320e70898ab14ef3ab21c72617071dfedb",
+  "tasks": {
+    "views": {
+      "idempotency_key": "fenghuo-nations-Marshal_Qi_v01-views-164cd8f309376889d17aac3a113db6e3",
+      "tool": "generate_multiview_images",
+      "params": {},
+      "status": "success",
+      "time": "2026-12-28T02:11:52.635120+08:00",
+      "create_time": "2026-12-27T18:11:54.411Z",
+      "image_ids": [
+        "01a2b8b4-40a3-7030-a42c-6dfc7cc6d789",
+        "01a2b8b4-40a3-7b4e-ba5a-b4803f21c13f",
+        "01a2b8b4-40a4-75a9-8e72-8877cce9761c",
+        "01a2b8b4-40a4-7f05-9f61-bf9feec9ed62"
+      ],
+      "task_id": "01a2b8b3-ae18-705e-be22-7dd6509fbbdf",
+      "task_type": "generate_multiview_images",
+      "update_time": "2026-12-27T18:12:30.501Z",
+      "finish_time": "2026-12-27T18:12:30.501Z"
+    },
+    "generate": {
+      "idempotency_key": "fenghuo-nations-Marshal_Qi_v01-generate-11b63f51c8934b9ee634e39c246455e2",
+      "tool": "multiview_to_model",
+      "params": {
+        "family": "smart_mesh",
+        "model_version": "Nexus-v2.0-20260801",
+        "face_limit": 20000,
+        "quad": false,
+        "texture": true,
+        "texture_quality": "detailed",
+        "pbr": true
+      },
+      "status": "success",
+      "time": "2026-12-28T02:13:32.510342+08:00",
+      "create_time": "2026-12-27T18:13:33.626Z",
+      "model_family": "smart_mesh",
+      "model_ids": [
+        "01a2b8b7-9d43-78b2-bd7e-962eba5b2793"
+      ],
+      "model_version": "Nexus-v2.0-20260801",
+      "task_id": "01a2b8b5-342c-7626-8e70-19de5d94c65d",
+      "task_type": "multiview_to_model",
+      "update_time": "2026-12-27T18:16:10.818Z",
+      "finish_time": "2026-12-27T18:16:10.818Z"
+    },
+    "export-pbr": {
+      "idempotency_key": "fenghuo-nations-Marshal_Qi_v01-export-pbr-6c3e5cf01ce82061e3f1dc4783c6bc85",
+      "tool": "export_model",
+      "params": {
+        "source_model_id": "01a2b8b7-9d43-78b2-bd7e-962eba5b2793",
+        "format": "glb",
+        "texture_size": 4096,
+        "name": "Fenghuo_Marshal_Qi_v01_PBR"
+      },
+      "status": "success",
+      "time": "2026-12-28T02:16:48.900483+08:00",
+      "create_time": "2026-12-27T18:16:49.256Z",
+      "model_family": "smart_mesh",
+      "model_ids": [],
+      "model_version": "default",
+      "task_id": "01a2b8b8-3323-7075-8984-2cf0595c9627",
+      "task_type": "export_model",
+      "update_time": "2026-12-27T18:16:54.506Z",
+      "export_id": "01a2b8b8-47ea-7d7b-9a45-272841376871",
+      "finish_time": "2026-12-27T18:16:54.506Z"
+    },
+    "uv": {
+      "idempotency_key": "fenghuo-nations-Marshal_Qi_v01-uv-4359acbcc7b2b231f040a7c3f9979375",
+      "tool": "uv_unwrap",
+      "params": {
+        "source_model_id": "01a2b8b7-9d43-78b2-bd7e-962eba5b2793"
+      },
+      "status": "success",
+      "time": "2026-12-28T02:19:28.865671+08:00",
+      "create_time": "2026-12-27T18:19:29.231Z",
+      "model_family": "smart_mesh",
+      "model_ids": [
+        "01a2b8ba-e4d2-7ace-a1d6-18c61e8810f2"
+      ],
+      "model_version": "default",
+      "task_id": "01a2b8ba-a3fc-76c7-bf05-3d7f36b30054",
+      "task_type": "uv_unwrap",
+      "update_time": "2026-12-27T18:19:45.746Z",
+      "finish_time": "2026-12-27T18:19:45.746Z"
+    },
+    "export-uv": {
+      "idempotency_key": "fenghuo-nations-Marshal_Qi_v01-export-uv-2760305a15d52f9e2d757a0a7c11e144",
+      "tool": "export_model",
+      "params": {
+        "source_model_id": "01a2b8ba-e4d2-7ace-a1d6-18c61e8810f2",
+        "format": "glb",
+        "texture_size": 4096,
+        "name": "Fenghuo_Marshal_Qi_v01_PBR"
+      },
+      "status": "success",
+      "time": "2026-12-28T02:19:54.969658+08:00",
+      "create_time": "2026-12-27T18:19:55.322Z",
+      "model_family": "smart_mesh",
+      "model_ids": [],
+      "model_version": "default",
+      "task_id": "01a2b8bb-09eb-70fe-99c8-1e83f95f31a8",
+      "task_type": "export_model",
+      "update_time": "2026-12-27T18:20:06.636Z",
+      "export_id": "01a2b8bb-366c-7db6-958b-d8d3ecd2de83",
+      "finish_time": "2026-12-27T18:20:06.636Z"
+    },
+    "texture": {
+      "idempotency_key": "fenghuo-nations-Marshal_Qi_v01-texture-6a6ae5e7f3d62cb08ca6685166a0e201",
+      "tool": "texture_model",
+      "params": {
+        "source_model_id": "01a2b8ba-e4d2-7ace-a1d6-18c61e8810f2",
+        "texture_quality": "detailed",
+        "texture_alignment": "geometry",
+        "delight": true
+      },
+      "status": "success",
+      "time": "2026-12-28T02:21:12.399695+08:00",
+      "create_time": "2026-12-27T18:21:13.871Z",
+      "model_family": "smart_mesh",
+      "model_ids": [
+        "01a2b8bc-fc91-746b-8dd6-203799d8bb5e"
+      ],
+      "model_version": "v3.5-20260815",
+      "task_id": "01a2b8bc-38a1-7b8f-83d5-94086c8aecf9",
+      "task_type": "texture",
+      "update_time": "2026-12-27T18:22:02.896Z",
+      "finish_time": "2026-12-27T18:22:02.896Z"
+    },
+    "export-texture": {
+      "idempotency_key": "fenghuo-nations-Marshal_Qi_v01-export-texture-5dba0497b3938038a1392831f4c62ac8",
+      "tool": "export_model",
+      "params": {
+        "source_model_id": "01a2b8bc-fc91-746b-8dd6-203799d8bb5e",
+        "format": "glb",
+        "texture_size": 4096,
+        "name": "Fenghuo_Marshal_Qi_v01_PBR"
+      },
+      "status": "success",
+      "time": "2026-12-28T02:22:09.301499+08:00",
+      "create_time": "2026-12-27T18:22:09.664Z",
+      "model_family": "smart_mesh",
+      "model_ids": [],
+      "model_version": "default",
+      "task_id": "01a2b8bd-16b8-74d9-94a0-054dc6b49e14",
+      "task_type": "export_model",
+      "update_time": "2026-12-27T18:22:14.608Z",
+      "export_id": "01a2b8bd-2a50-78f0-b8f3-885583473d03",
+      "finish_time": "2026-12-27T18:22:14.608Z"
+    },
+    "rig": {
+      "idempotency_key": "fenghuo-nations-Marshal_Qi_v01-rig-e8a7fc27b86b747bebac9629bf4de85f",
+      "tool": "rig_model",
+      "params": {
+        "source_model_id": "01a2b8bc-fc91-746b-8dd6-203799d8bb5e",
+        "topology": "biped",
+        "spec": "mixamo"
+      },
+      "status": "success",
+      "time": "2026-12-28T02:22:54.530233+08:00",
+      "create_time": "2026-12-27T18:22:54.889Z",
+      "model_family": "smart_mesh",
+      "model_ids": [
+        "01a2b8be-7c21-7e43-9ae0-5415735ed657"
+      ],
+      "model_version": "v3.0-20260909",
+      "task_id": "01a2b8bd-c762-71ea-ae4f-06e570f672ae",
+      "task_type": "rig_model",
+      "update_time": "2026-12-27T18:23:41.089Z",
+      "finish_time": "2026-12-27T18:23:41.089Z"
+    },
+    "export": {
+      "idempotency_key": "fenghuo-nations-Marshal_Qi_v01-export-7a7f6b0f398ded1bfb58357ae1033c8e",
+      "tool": "export_model",
+      "params": {
+        "source_model_id": "01a2b8be-7c21-7e43-9ae0-5415735ed657",
+        "format": "glb",
+        "texture_size": 4096,
+        "name": "Fenghuo_Marshal_Qi_v01_Body"
+      },
+      "status": "success",
+      "time": "2026-12-28T02:23:51.229084+08:00",
+      "create_time": "2026-12-27T18:23:51.587Z",
+      "model_family": "smart_mesh",
+      "model_ids": [],
+      "model_version": "default",
+      "task_id": "01a2b8be-a4d9-7c41-8dcb-1569dee5b818",
+      "task_type": "export_model",
+      "update_time": "2026-12-27T18:24:01.691Z",
+      "export_id": "01a2b8be-cc9b-7666-96f8-13e086360b53",
+      "finish_time": "2026-12-27T18:24:01.691Z"
+    },
+    "pbr": {
+      "idempotency_key": "fenghuo-nations-Marshal_Qi_v01-pbr-eaab364abccf3324a7604ba9d5f4299a",
+      "tool": "generate_pbr",
+      "params": {
+        "source_model_id": "01a2b8bc-fc91-746b-8dd6-203799d8bb5e"
+      },
+      "status": "success",
+      "time": "2026-12-28T02:24:15.354147+08:00",
+      "create_time": "2026-12-27T18:24:15.819Z",
+      "model_family": "smart_mesh",
+      "model_ids": [
+        "01a2b8bf-a101-77ba-a406-0e901b88466d"
+      ],
+      "model_version": "S-v1.0-20261209",
+      "task_id": "01a2b8bf-0387-788f-bf25-aed3d7091455",
+      "task_type": "pbr",
+      "update_time": "2026-12-27T18:24:56.065Z",
+      "finish_time": "2026-12-27T18:24:56.065Z"
+    },
+    "export-restored": {
+      "idempotency_key": "fenghuo-nations-Marshal_Qi_v01-export-restored-79585d769a08135ba0880eddc7b34c2b",
+      "tool": "export_model",
+      "params": {
+        "source_model_id": "01a2b8bf-a101-77ba-a406-0e901b88466d",
+        "format": "glb",
+        "texture_size": 4096,
+        "name": "Fenghuo_Marshal_Qi_v01_PBR"
+      },
+      "status": "success",
+      "time": "2026-12-28T02:25:04.196792+08:00",
+      "create_time": "2026-12-27T18:25:04.641Z",
+      "model_family": "smart_mesh",
+      "model_ids": [],
+      "model_version": "default",
+      "task_id": "01a2b8bf-c24b-76c1-90da-9ed2deda1a1f",
+      "task_type": "export_model",
+      "update_time": "2026-12-27T18:25:15.243Z",
+      "export_id": "01a2b8bf-ebeb-768e-9e81-0a8bba25b314",
+      "finish_time": "2026-12-27T18:25:15.243Z"
+    }
+  },
+  "views": {
+    "front": {
+      "file": "front.jpg",
+      "image_id": "01a2b8b4-40a3-7030-a42c-6dfc7cc6d789",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "7bd850c5747417503f05cde777e16d2947dbf48d460651cc80de3507796bb114"
+    },
+    "left": {
+      "file": "left.jpg",
+      "image_id": "01a2b8b4-40a3-7b4e-ba5a-b4803f21c13f",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "2d15f7f335a14889e063514e95e13265b28356744d57a927fce2c583a30ad1c4"
+    },
+    "back": {
+      "file": "back.jpg",
+      "image_id": "01a2b8b4-40a4-75a9-8e72-8877cce9761c",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "a4dd021fa33bf42775bd8c4436a341dabeb469db8e2c3ce5294968d722b0cd1d"
+    },
+    "right": {
+      "file": "right.jpg",
+      "image_id": "01a2b8b4-40a4-7f05-9f61-bf9feec9ed62",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "9d6027a6956def1aa0232cb1f359cb3ed467a8e2475480de28bedcf86aaa2dfd"
+    }
+  },
+  "preview": {
+    "file": "StudioPreview.webp",
+    "hash": "45e84915f8e0ff86d85f7022162d16b0dbb3d28c22dfbfa75a2f88f2f6923fb4",
+    "model_version": "Nexus-v2.0-20260801"
+  },
+  "Marshal_PBR.glb_sha256": "b399941c3e1f371d41faff65c98a35efe1b81d5741a5a315608086e373e523d3",
+  "Marshal_UV.glb_sha256": "bbbcec055f84be322734d5d2dd92dffb5848723cd1eefbbdec663c5c2af4173b",
+  "rejected": [
+    {
+      "idempotency_key": "fenghuo-nations-Marshal_Qi_v01-texture-5af9283438ce2d9bca77045401afab06",
+      "tool": "texture_model",
+      "params": {
+        "source_model_id": "01a2b8ba-e4d2-7ace-a1d6-18c61e8810f2",
+        "texture_quality": "detailed",
+        "texture_alignment": "geometry"
+      },
+      "status": "sent",
+      "time": "2026-12-28T02:20:32.825736+08:00",
+      "disposition": "MCP request rejected in schema validation (delight required). Lookup found=false and no outstanding admission."
+    }
+  ],
+  "Marshal_Texture.glb_sha256": "a00ccfe5197a61419b9e73c5671b55e03ee76c9b1a3a0d19ce932a4ae710cc24",
+  "Marshal_Source.glb_sha256": "392aacb219c7c0760ec1e5322dbe9ae9f17ac0c39395631000deac6dcd951d0e",
+  "source_sha256": "392aacb219c7c0760ec1e5322dbe9ae9f17ac0c39395631000deac6dcd951d0e",
+  "pbr_sha256": "b399941c3e1f371d41faff65c98a35efe1b81d5741a5a315608086e373e523d3"
+}

@@ -1,0 +1,13 @@
+# The asset pipeline verifies the exact bytes of its inputs and scripts.
+* -text
+*.sh text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+
+# Keep settings, scenes, prefab YAML and .meta files directly readable in Git.
+Game/Assets/Art/FieldArmy/**/Positions.asset filter=lfs diff=lfs merge=lfs -text
+Game/Assets/Art/FieldArmy/**/Normals.asset filter=lfs diff=lfs merge=lfs -text
+Game/Assets/Art/NationalArmy/**/Positions.asset filter=lfs diff=lfs merge=lfs -text
+Game/Assets/Art/NationalArmy/**/Normals.asset filter=lfs diff=lfs merge=lfs -text
+Game/Assets/Art/**/*.png filter=lfs diff=lfs merge=lfs -text
+AssetsSource/Models/**/*.png filter=lfs diff=lfs merge=lfs -text

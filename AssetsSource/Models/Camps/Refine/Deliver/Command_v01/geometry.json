@@ -1,0 +1,353 @@
+{
+  "source": {
+    "item": "Command_v01",
+    "original": "Command_v01_Studio.glb",
+    "glb_sha256": "e67d85cc855ba09e0a65aa74f662f270e84adfedc8423fe608a0edcdd6312e15",
+    "concept_sha256": "da308acc7f4b9c16161ac3ad070f0991f73b3cbff80ab8c119469009de4cfa3f",
+    "verified_inputs": {
+      "front": {
+        "file": "front.png",
+        "sha256": "d280f4a3b35f4617a639d4adc2d883d058c7e72474382fc22c79258869795ec4"
+      },
+      "left": {
+        "file": "left.png",
+        "sha256": "ba8bbdaf9f9ae85c62221ce0b7f5e923b2765bd032edc4b67e5ab1ae2a6ef373"
+      },
+      "back": {
+        "file": "back.png",
+        "sha256": "642abafc4a379efbbce5dfa06b741d06ae2353775fa6b12a01e48295bdcdf712"
+      },
+      "right": {
+        "file": "right.png",
+        "sha256": "fa7e874864d0dd9500636158d948af83d554273ad075f3da60b77d2ab0ee1fdd"
+      }
+    },
+    "review_sha256": "353ef88ab158b4932006a9c9e70f3e8744dc654d34a119d027b76299d2c6334c",
+    "studio_sha256": "64ac6055a162486924bcb8e36caf135fc5b75bf0312dc6658a5a98404eb92d19",
+    "model_id": "01a2b7e5-32dc-7d9f-b54d-2a36bcf15e48",
+    "export_id": "01a2b7e5-9c8f-7043-bc73-0ceb504e6707",
+    "generation_task": "01a2b7e3-ef04-76c3-8629-18ba70f38021",
+    "export_task": "01a2b7e5-8242-706f-8ed0-acd1de4b380f",
+    "model_key": "fenghuo-camps-Command_v01-generate-aa9a974bfeb75a4ff720c9d2711e11d9",
+    "export_key": "fenghuo-camps-Command_v01-export-6887cdf97092207dda7e25f59233031b",
+    "recipe": {
+      "family": "smart_mesh",
+      "model_version": "Nexus-v2.0-20260801",
+      "face_limit": 30000,
+      "quad": false,
+      "texture": true,
+      "texture_quality": "detailed",
+      "pbr": true
+    },
+    "requested_texture_size": 4096
+  },
+  "imported": [
+    {
+      "name": "tripo_node_01a2b7e5-8242-706f-8ed0-acd1de4b380f",
+      "vertices": 22510,
+      "triangles": 30688,
+      "slots": 1,
+      "source_custom_normals": true,
+      "bounds": [
+        [
+          -0.304443,
+          -0.499756,
+          0.0
+        ],
+        [
+          0.304443,
+          0.499756,
+          0.57373
+        ]
+      ],
+      "uv_range": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "uv_sha256": "d8de7c67a1debfdc20a36ad9d26a6a54a473d249439dae7bdad147d4238b7811",
+      "flat_faces": 1,
+      "flat_uv_faces": 38,
+      "border_edges": 3895,
+      "overconnected_edges": 216,
+      "same_winding_pairs": 29,
+      "inverted_corners": 727,
+      "surface_area": 3.1556122303009033,
+      "signed_volume": 0.20170946419239044
+    }
+  ],
+  "fitted": [
+    {
+      "name": "CampCenter_00",
+      "vertices": 22510,
+      "triangles": 30688,
+      "slots": 1,
+      "source_custom_normals": true,
+      "bounds": [
+        [
+          -3.808981,
+          -2.347665,
+          -0.045
+        ],
+        [
+          3.808981,
+          2.293077,
+          4.327792
+        ]
+      ],
+      "uv_range": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "uv_sha256": "d8de7c67a1debfdc20a36ad9d26a6a54a473d249439dae7bdad147d4238b7811",
+      "flat_faces": 1,
+      "flat_uv_faces": 38,
+      "border_edges": 3895,
+      "overconnected_edges": 216,
+      "same_winding_pairs": 29,
+      "inverted_corners": 727,
+      "surface_area": 183.3096923828125,
+      "signed_volume": 88.87104034423828
+    }
+  ],
+  "fit": {
+    "source_center": [
+      0.003581,
+      0.0,
+      0.0
+    ],
+    "source_radius": 0.5812364,
+    "uniform_scale": 7.62168345,
+    "selected_front_degrees": 90.0,
+    "burial_m": 0.045,
+    "local_transform": [
+      [
+        1e-06,
+        -7.621684,
+        0.0,
+        -0.0
+      ],
+      [
+        7.621684,
+        1e-06,
+        0.0,
+        -0.027294
+      ],
+      [
+        0.0,
+        0.0,
+        7.621684,
+        -0.045
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "placement": {
+    "anchor_unity": [
+      0.0,
+      0.6,
+      45.75
+    ],
+    "door_direction": [
+      0,
+      0,
+      -1
+    ],
+    "root_scale": 1,
+    "radius_limit": 4.5,
+    "horizontal_radius": 4.43,
+    "local_aabb": [
+      [
+        -3.808981,
+        -0.045,
+        -2.293077
+      ],
+      [
+        3.808981,
+        4.327792,
+        2.347665
+      ]
+    ],
+    "size_m": [
+      7.617962,
+      4.372792,
+      4.640742
+    ],
+    "approx_sight_ceiling": 4.9278,
+    "ground_quantiles_m": [
+      -0.045,
+      -0.045,
+      -0.000342,
+      0.00338,
+      0.118747,
+      0.148519
+    ],
+    "lower_aabb": [
+      [
+        -3.808981,
+        -0.045,
+        -2.233533
+      ],
+      [
+        3.808981,
+        0.249,
+        2.347665
+      ]
+    ],
+    "shadow_center_xz": [
+      0.0,
+      0.057066
+    ],
+    "shadow_half_extents_xz": [
+      3.656622,
+      2.198975
+    ]
+  },
+  "fbx_roundtrip": {
+    "triangles": 30688,
+    "matched_corners": 92064,
+    "max_position_error_m": 3.4e-07,
+    "max_uv_error": 0.0,
+    "min_normal_cosine": 0.9999928
+  },
+  "previews": [
+    {
+      "file": "Near.png",
+      "dimensions": [
+        1440,
+        1080
+      ],
+      "eye": [
+        6.746861,
+        12.661707,
+        6.535108
+      ],
+      "target": [
+        -0.0,
+        -0.027294,
+        2.141396
+      ],
+      "ortho": null,
+      "vertical_fov": 35.0,
+      "pixel_bounds": [
+        224.429253,
+        272.835646,
+        1235.27978,
+        985.500155
+      ]
+    },
+    {
+      "file": "Front.png",
+      "dimensions": [
+        1120,
+        1120
+      ],
+      "eye": [
+        -0.0,
+        13.972706,
+        3.391396
+      ],
+      "target": [
+        -0.0,
+        -0.027294,
+        2.141396
+      ],
+      "ortho": 9.125800628662109,
+      "vertical_fov": null,
+      "pixel_bounds": [
+        92.527979,
+        293.317901,
+        1027.4725,
+        851.337438
+      ]
+    },
+    {
+      "file": "Portrait_3x4.png",
+      "dimensions": [
+        1080,
+        1440
+      ],
+      "eye": [
+        -1.694915,
+        18.766949,
+        17.477288
+      ],
+      "target": [
+        0.0,
+        7.75,
+        1.24
+      ],
+      "ortho": null,
+      "vertical_fov": 54.0,
+      "pixel_bounds": [
+        354.007775,
+        176.272138,
+        849.384255,
+        518.92682
+      ],
+      "unity_focus": [
+        0.0,
+        1.84,
+        38.0
+      ],
+      "unity_eye": [
+        1.694915,
+        18.077288,
+        26.983051
+      ]
+    },
+    {
+      "file": "Court_3x4.png",
+      "dimensions": [
+        1080,
+        1440
+      ],
+      "eye": [
+        -1.694915,
+        22.766949,
+        17.477288
+      ],
+      "target": [
+        0.0,
+        11.75,
+        1.24
+      ],
+      "ortho": null,
+      "vertical_fov": 54.0,
+      "pixel_bounds": [
+        406.163312,
+        34.539815,
+        855.743204,
+        357.796763
+      ],
+      "unity_focus": [
+        0.0,
+        1.84,
+        34.0
+      ],
+      "unity_eye": [
+        1.694915,
+        18.077288,
+        22.983051
+      ]
+    }
+  ],
+  "preview_note": "Blender Cycles, Studio geometry only, no Unity render or unseen environment",
+  "unity_note": "Local mesh. Position root at anchor_unity. Import normals. MikkTSpace. Y up, door toward -Z."
+}

@@ -1,0 +1,71 @@
+{
+  "items": {
+    "Command_v01": {
+      "glb": "e67d85cc855ba09e0a65aa74f662f270e84adfedc8423fe608a0edcdd6312e15",
+      "glb_bytes": 7433680,
+      "studio": "64ac6055a162486924bcb8e36caf135fc5b75bf0312dc6658a5a98404eb92d19",
+      "review": "353ef88ab158b4932006a9c9e70f3e8744dc654d34a119d027b76299d2c6334c",
+      "model_id": "01a2b7e5-32dc-7d9f-b54d-2a36bcf15e48",
+      "export_id": "01a2b7e5-9c8f-7043-bc73-0ceb504e6707",
+      "manifest": "708b64bfadeb0f24b1ab7b850964f999738d74ab0aa57c177f6636f5a0957471",
+      "triangles": 30688,
+      "double_sided": false,
+      "maps_4096": 3,
+      "deliverables": 11,
+      "fbx": "d9fd3523464546f0d6e9bdd254377e29785ecb4dd3509384a43f4f4f6e40af55",
+      "scripts": {
+        "geometry.py": "0938e37c6ed1ac4d8b8bec18034add603d34b13b8bfb6a4fce20352339d76729",
+        "pbr.py": "b6ee074b549dcf004b31f32a2bf9a3aa0104a28e3ccb93d49c069ad0d1e1a774",
+        "source_review.py": "a7d4fffc9bc76d4d7cd4cd3a3217760224ae44b70c0ec08642b704c64b226a06",
+        "tent.py": "ca0860080827430105b619b77a8e999d1680bb4e4826b09becee65b1a65896f6",
+        "views.py": "8c7693c70174892b261590b643650012b9fed7a550aa433dc3059ec48b381a58"
+      }
+    },
+    "West_v01": {
+      "glb": "928cdd588f7f1d5a81b26703663d80d133e19311fa1adb6c661ab222e379c753",
+      "glb_bytes": 8047108,
+      "studio": "d1dc78d0b30bd5aedf18685b2fb717eb593d09161e10da616a6c687ddf9c3cae",
+      "review": "7faa8d1b65ec3ab01c5ccf5e12dbdd46d05a3b8462a81c10feefe1469045e8c5",
+      "model_id": "01a2b7ed-edb4-710d-a129-61779d2aa64b",
+      "export_id": "01a2b7ee-795b-7ba8-b4d0-9644a2071769",
+      "manifest": "ec8fb30b2c34945782c68d621395ab2ddc01d8f71a957e7b25792f10ff197e7d",
+      "triangles": 21642,
+      "double_sided": true,
+      "maps_4096": 3,
+      "deliverables": 11,
+      "fbx": "8eaf908053d6d2333d10fba68a1b7297d2934fed74e1ee74fa9be26d5a6eb175",
+      "scripts": {
+        "geometry.py": "0938e37c6ed1ac4d8b8bec18034add603d34b13b8bfb6a4fce20352339d76729",
+        "pbr.py": "b6ee074b549dcf004b31f32a2bf9a3aa0104a28e3ccb93d49c069ad0d1e1a774",
+        "source_review.py": "a7d4fffc9bc76d4d7cd4cd3a3217760224ae44b70c0ec08642b704c64b226a06",
+        "tent.py": "ca0860080827430105b619b77a8e999d1680bb4e4826b09becee65b1a65896f6",
+        "views.py": "8c7693c70174892b261590b643650012b9fed7a550aa433dc3059ec48b381a58"
+      }
+    },
+    "East_v01": {
+      "glb": "7668ffa4106a792c27525cf94b69aee2cfc58493dffa3741eb4665ee6a4eb5a4",
+      "glb_bytes": 7986036,
+      "studio": "e498332fb90650f9cdb343f606f4083f3d8c80b22d75b1392b07b91d297defc7",
+      "review": "179620791ffcbb1d3efab4538d43b693a0caa2f3db0da86225eeeade238859f0",
+      "model_id": "01a2b7f1-70d7-74a9-b046-af5ac7aab832",
+      "export_id": "01a2b7f1-e7e4-7577-85d2-ef1bf9e4ae36",
+      "manifest": "3a79b1189a985cb85cb69530696741e3d68e1e24f0b7c89fc041dff9caad88f3",
+      "triangles": 22491,
+      "double_sided": true,
+      "maps_4096": 3,
+      "deliverables": 13,
+      "fbx": "3075e15c27162c53baa59df251ef101c58df7bb36ce82057c3751ad6a840e69b",
+      "scripts": {
+        "geometry.py": "0938e37c6ed1ac4d8b8bec18034add603d34b13b8bfb6a4fce20352339d76729",
+        "pbr.py": "b6ee074b549dcf004b31f32a2bf9a3aa0104a28e3ccb93d49c069ad0d1e1a774",
+        "source_review.py": "a7d4fffc9bc76d4d7cd4cd3a3217760224ae44b70c0ec08642b704c64b226a06",
+        "tent.py": "ca0860080827430105b619b77a8e999d1680bb4e4826b09becee65b1a65896f6",
+        "views.py": "8c7693c70174892b261590b643650012b9fed7a550aa433dc3059ec48b381a58",
+        "QA/east-seat.py": "15dc3e4912a3e62d8e91f00270e63e29ccfe183c8e42e7091ee6ff53b5b2396d"
+      }
+    }
+  },
+  "total_triangles": 74821,
+  "total_maps_4096": 9,
+  "total_deliverables": 35
+}

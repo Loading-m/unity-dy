@@ -1,0 +1,20 @@
+{
+  "subject": "Marshal_Qi_v01",
+  "verified_inputs": {
+    "front": "7bd850c5747417503f05cde777e16d2947dbf48d460651cc80de3507796bb114",
+    "left": "2d15f7f335a14889e063514e95e13265b28356744d57a927fce2c583a30ad1c4",
+    "back": "a4dd021fa33bf42775bd8c4436a341dabeb469db8e2c3ce5294968d722b0cd1d",
+    "right": "9d6027a6956def1aa0232cb1f359cb3ed467a8e2475480de28bedcf86aaa2dfd"
+  },
+  "source": "ImageGen 主视图和 Tripo Studio 同人四视图，原件上传。PNG 与原图逐像素比对，仅用于 Charpipe 预检。",
+  "png_sha256": {
+    "front": "be689031990f18c7646d4746d62dad00a09285b5de4cbe8095cd0deb11dbf679",
+    "left": "7b1f1e5e698e732e46b2ecd51224e1652132fcac3ec009237d12a525efae5e5b",
+    "back": "75fd1c3cab7ff285172fc1c6fdabe3aa6a4761acd470e1f1913fa91bd6b31325",
+    "right": "f99ed5b78ba4aab7ca588b8afddc1d8b742ecf0a530b82b7c8c4a0bfc5cdbded"
+  },
+  "reviewer": "Codex 代选",
+  "review": "齐国主将。四图确认同款圆肩铜甲和绿袖玉扣，正左背右朝向一致，冠簪未裁，后背为甲裙和束冠，拳与膝间有空隙。侧图低位腰甲和须角轻微纹理差异可接受，握孔需绑骨后实查。",
+  "credits_estimated": 145,
+  "decision": "按用户指定的项目技能，使用现有账户积分制作四国不同外貌和服饰的单个整装角色，分阶段验收。无代购，无额外充值。"
+}

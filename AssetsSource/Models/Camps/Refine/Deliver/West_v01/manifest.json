@@ -1,0 +1,78 @@
+{
+  "recipe": {
+    "item": "West_v01",
+    "source": {
+      "item": "West_v01",
+      "original": "West_v01_Studio.glb",
+      "glb_sha256": "928cdd588f7f1d5a81b26703663d80d133e19311fa1adb6c661ab222e379c753",
+      "concept_sha256": "145981939ab53e6e967e3b59b27abb801146b709254b973510e697bfa30ba5fd",
+      "verified_inputs": {
+        "front": {
+          "file": "front.png",
+          "sha256": "bd1bdec4e42eac393da12e9224cf109b79044220c8f5867aea9642dd05bd3382"
+        },
+        "left": {
+          "file": "left.png",
+          "sha256": "e4dac63c4ad370d170ec6f028b544ece72d293d4ae7897902af48c92e213de27"
+        },
+        "back": {
+          "file": "back.png",
+          "sha256": "d29765f20f565710d0c5ee7b63516e2786c391cae97bf47f8c5976394c883e6b"
+        },
+        "right": {
+          "file": "right.png",
+          "sha256": "dcb517bbde86c125f598429ae874e38874ca50d1935a2cdfb1034099ff130052"
+        }
+      },
+      "review_sha256": "7faa8d1b65ec3ab01c5ccf5e12dbdd46d05a3b8462a81c10feefe1469045e8c5",
+      "studio_sha256": "d1dc78d0b30bd5aedf18685b2fb717eb593d09161e10da616a6c687ddf9c3cae",
+      "model_id": "01a2b7ed-edb4-710d-a129-61779d2aa64b",
+      "export_id": "01a2b7ee-795b-7ba8-b4d0-9644a2071769",
+      "generation_task": "01a2b7ec-4c65-7095-ab04-8818f7165864",
+      "export_task": "01a2b7ee-4fe6-74f3-abea-926808f67710",
+      "model_key": "fenghuo-camps-West_v01-generate-42b95999ced9bc43c1c48543e33e5b0a",
+      "export_key": "fenghuo-camps-West_v01-export-155400c0a1b87c327fe5d31f721c0677",
+      "recipe": {
+        "family": "smart_mesh",
+        "model_version": "Nexus-v2.0-20260801",
+        "face_limit": 24000,
+        "quad": false,
+        "texture": true,
+        "texture_quality": "detailed",
+        "pbr": true
+      },
+      "requested_texture_size": 4096
+    },
+    "site": [
+      "CampLeft",
+      -14.5,
+      44.95,
+      3.82
+    ],
+    "radius": 3.75,
+    "front": 90.0,
+    "burial": 0.036,
+    "review_note": "From_090 exposes the straw awning, arrow bundle on the left and round shield on the right. Skirt P95 is .035925 m. Rear is closed.",
+    "blender": "5.3.1",
+    "scripts": {
+      "geometry.py": "0938e37c6ed1ac4d8b8bec18034add603d34b13b8bfb6a4fce20352339d76729",
+      "pbr.py": "b6ee074b549dcf004b31f32a2bf9a3aa0104a28e3ccb93d49c069ad0d1e1a774",
+      "source_review.py": "a7d4fffc9bc76d4d7cd4cd3a3217760224ae44b70c0ec08642b704c64b226a06",
+      "tent.py": "ca0860080827430105b619b77a8e999d1680bb4e4826b09becee65b1a65896f6",
+      "views.py": "8c7693c70174892b261590b643650012b9fed7a550aa433dc3059ec48b381a58"
+    }
+  },
+  "files": {
+    "CampLeft.blend": "a66ff3030f1ed8c3efcaee1df9432789b3999c6e94d8ac8a90342c736ccb8404",
+    "CampLeft.fbx": "8eaf908053d6d2333d10fba68a1b7297d2934fed74e1ee74fa9be26d5a6eb175",
+    "CampLeft_Albedo.png": "dcfa19dfdf285a0a1f01b2b733eb489218176135def180af50f1d8e15c37dda0",
+    "CampLeft_MetallicSmoothness.png": "bfdf37bdbc51159c97bd70cc96a7b441f3b55fc5c799860de7b9af5b41fe54ae",
+    "CampLeft_Normal.png": "83bdeafc9751aaa02e0f067a9977fa72bc78de5e547f55bc9d689e075254f97f",
+    "Previews/Court_3x4.png": "d8fdc0cb12dd3e5de117020d1863f1276751f2ee08669518b025a1ae4fa2858c",
+    "Previews/Front.png": "7d2aacc5fde63d551b715223bd7f8ed63d1f6cbc03771791031e629f8c7186b8",
+    "Previews/Near.png": "0dfecc8861668eeb1bbef0f4a120be51b75d798b3b37f2376dbee92ee77f5245",
+    "Previews/Portrait_3x4.png": "f0a6aa8131c994fe2558473628b1945c22ee67751a018322dfdc6dad72393dcd",
+    "geometry.json": "3409dc509062f46efb29f8cc8a0fae0e21b49ef3bc7057c241406a2a87a12d1b",
+    "materials.json": "3e88a23db3381300681fd704c35802276915399c1d877888404aed2957ee2d0e"
+  }
+}

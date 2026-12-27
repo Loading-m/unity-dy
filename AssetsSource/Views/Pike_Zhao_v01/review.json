@@ -1,0 +1,20 @@
+{
+  "subject": "Pike_Zhao_v01",
+  "verified_inputs": {
+    "front": "b0947292c02b491459d1431ddae65c75950eb2350edef72e8c14c428a2678ae8",
+    "left": "c364cd4e9f80834a19a6ddc0c894600901cbf9b8dfd2f6aa5924094f9146a21f",
+    "back": "c821c6c710d06a99da06f27d1e395b8aba4901eec9ece2952ad17d026a4d5143",
+    "right": "d80dfac8e32476a6ece9a5db940dbb4fe8b8010de1fcd50bf2b497b6046fe2b3"
+  },
+  "source": "ImageGen 主视图和 Tripo Studio 同人四视图，原件上传。PNG 与原图逐像素比对，仅用于 Charpipe 预检。",
+  "png_sha256": {
+    "front": "b09fa5df1bf4514281bdef4f05d926350057b0444fc903d89b59261f4f2ad378",
+    "left": "2d3ad360fe4aebd6a99c56fe29b2dff0a118c142789a81d19e8239a73091f60f",
+    "back": "e25a99012e5bc97cd19cc90be92200d26561a4120e81d3b6151eff1a3e1bd898",
+    "right": "a2fe27195e16cc7f3e81938fe74e611f4b8d6b6c6e015495a65496aa93cb37b0"
+  },
+  "reviewer": "Codex 代选",
+  "review": "赵军长枪步骑，北地毡盔、橙衣交叉带和短须，四向一致，臂与腰、双腿、膝上甲裙分离，拳心留孔，后续独立配枪验握点及坐姿。",
+  "credits_estimated": 140,
+  "decision": "按用户指定的项目技能，使用现有账户积分制作四国不同外貌和服饰的单个整装角色，分阶段验收。无代购，无额外充值。"
+}

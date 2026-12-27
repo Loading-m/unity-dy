@@ -1,0 +1,60 @@
+{
+  "tag": "Marshal_Chu_v01",
+  "source": "c5b485ee31bf24259541d94451a4253eec29f181f633f926992c7ddb8a288254",
+  "stage3": "df2e7d2e1388da4788ff23e3c022b043f20c665ea4eb33fc8ca2e36d9c9c7702",
+  "after": "04ff2619076c62e6866febeb698d75d723d5452ec13be73cfbcf073f10146ecb",
+  "reviewedPanels": {
+    "right split crimson skirt": {
+      "triangles": 644,
+      "vertices": 427,
+      "corrected": 374,
+      "beforeMax": 0.748611,
+      "afterMax": 0
+    },
+    "left split crimson skirt": {
+      "triangles": 644,
+      "vertices": 433,
+      "corrected": 378,
+      "beforeMax": 0.753182,
+      "afterMax": 0
+    }
+  },
+  "beforeReview": [
+    {
+      "triangles": 644,
+      "vertices": 427,
+      "mixed": 286,
+      "maximum": 0.74861,
+      "bounds": [
+        [
+          -0.14135850965976715,
+          0.37939438223838806,
+          -0.0627443790435791
+        ],
+        [
+          -0.019772576168179512,
+          0.5903322696685791,
+          0.08569388091564178
+        ]
+      ]
+    },
+    {
+      "triangles": 644,
+      "vertices": 433,
+      "mixed": 293,
+      "maximum": 0.74659,
+      "bounds": [
+        [
+          0.020264238119125366,
+          0.3793945014476776,
+          -0.06274397671222687
+        ],
+        [
+          0.14135679602622986,
+          0.5903322100639343,
+          0.08569317311048508
+        ]
+      ]
+    }
+  ]
+}

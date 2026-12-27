@@ -1,0 +1,130 @@
+[
+  {
+    "source": "front",
+    "input": {
+      "w": 1706,
+      "h": 922,
+      "top": 188,
+      "bottom": 825,
+      "height": 638
+    },
+    "scale": 0.9843260188087775,
+    "metric": {
+      "w": 1679,
+      "h": 907,
+      "top": 185,
+      "bottom": 812,
+      "height": 628
+    },
+    "pad": {
+      "left": 32,
+      "right": 33,
+      "top": 19,
+      "bottom": 34,
+      "background": "#fff"
+    },
+    "out": {
+      "w": 1744,
+      "h": 960,
+      "top": 204,
+      "bottom": 831,
+      "height": 628
+    }
+  },
+  {
+    "source": "left",
+    "input": {
+      "w": 1706,
+      "h": 922,
+      "top": 144,
+      "bottom": 818,
+      "height": 675
+    },
+    "scale": 0.9303703703703704,
+    "metric": {
+      "w": 1587,
+      "h": 858,
+      "top": 134,
+      "bottom": 761,
+      "height": 628
+    },
+    "pad": {
+      "left": 78,
+      "right": 79,
+      "top": 70,
+      "bottom": 32,
+      "background": "#fff"
+    },
+    "out": {
+      "w": 1744,
+      "h": 960,
+      "top": 204,
+      "bottom": 831,
+      "height": 628
+    }
+  },
+  {
+    "source": "back",
+    "input": {
+      "w": 1706,
+      "h": 922,
+      "top": 188,
+      "bottom": 815,
+      "height": 628
+    },
+    "scale": 1,
+    "metric": {
+      "w": 1706,
+      "h": 922,
+      "top": 188,
+      "bottom": 815,
+      "height": 628
+    },
+    "pad": {
+      "left": 19,
+      "right": 19,
+      "top": 16,
+      "bottom": 22,
+      "background": "#fff"
+    },
+    "out": {
+      "w": 1744,
+      "h": 960,
+      "top": 204,
+      "bottom": 831,
+      "height": 628
+    }
+  },
+  {
+    "source": "right",
+    "input": {
+      "w": 1706,
+      "h": 922,
+      "top": 129,
+      "bottom": 816,
+      "height": 688
+    },
+    "scale": 0.9127906976744186,
+    "metric": {
+      "w": 1557,
+      "h": 841,
+      "top": 117,
+      "bottom": 745,
+      "height": 629
+    },
+    "pad": {
+      "left": 93,
+      "right": 94,
+      "top": 86,
+      "bottom": 33,
+      "background": "#fff"
+    },
+    "out": {
+      "w": 1744,
+      "h": 960,
+      "top": 203,
+      "bottom": 831,
+      "height": 629
+    }
+  }
+]

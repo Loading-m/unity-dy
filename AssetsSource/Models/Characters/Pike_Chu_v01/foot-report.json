@@ -1,0 +1,103 @@
+{
+  "batch": "Pike_Chu_v01",
+  "fixture": false,
+  "identity": {
+    "source": "b110b08aa6a408c7c6244e8a4784c7a493840a35908cbd62de75289cbe1386a0",
+    "positions": "d0b55a47a4d740585cdd254123df9ff06293ca578888e18f25e32aa2bac8fca2",
+    "color": "0faf5a0f2ba307a293524c38893724d9db5a88f5abc19026e859b3e310da61d7",
+    "mesh": "tripo_node_01a2b8d4-056a-7324-a501-1d4623cc6f91"
+  },
+  "sourceFile": "Pike_Source.glb",
+  "files": {
+    "Albedo.png": "7f569df54ed0a51cbcefe19f5a974dd2277ffbdb2b182bfee44249ed174a6b8b",
+    "Pike.fbx": "724d38e11d91e31f14f672444db6d704b21f7c3a7c1b8893b2928789565deb24",
+    "Pike.blend": "98cc732e8f98b5bf3238ada233fd7a577c84a11c0bbd06673e44d0311016cb1f",
+    "source-check.log": "53a6eb2058e91bad84bdf008c984bbf5e221601bef82c2ab228258190ae985fc",
+    "geometry.json": "9b72879ed53cd25c170fd37b38b310fa30cb0e3d89375f5a7541c9face684fc3",
+    "face-mask.json": "256a878ae9e39290953e05b113fc76d462d22225d62ecf83fbb10892094d7c47",
+    "face-report.json": "c6d8b3becfc0ae038edace805038f67a68eae4f7282ce013724d4f8506b2ce6d"
+  },
+  "scripts": {
+    "prepare.py": "7957bf77dd79701679c15a166217077ed270aea69cb1fb1f6466552cd2d5e246",
+    "measure.py": "5eb53423dbfb5973367ebbd7f6b60a2e941bf7ced048d277be14d111af2b33f1",
+    "skirt_guard.py": "71b8ac25a9938524e5d5a9cad0c64b55416b7455e18f2b54af67f9358b14cbf3",
+    "legacy.json": "c8c18202e77ac2679061d7ace0358f85e660ec333fd5d0223c3d3d61a9cecb7c",
+    "blender-local.sh": "5c07dc76be5d2b86943f63cc119ad8cb835df686b356e66757c0f52112d1a124",
+    "foot.sh": "c1c483c47f2ffb07605a3ad95f85461b454a9836bd49fefbb69d7d551640996a",
+    "charpipe": "79e244f60b0bca2ab6fb43abfc5bbc3bf9e41482ec731f52e0af1997e820c065",
+    "marshal-fbx.py": "4eed0d13c654262ccbadb00959f2e1cbc0495c73825f34e995fc8763d58daa7a",
+    "marshal-front.py": "45d3b9002f61ba84d8b7c29561fa871b2cb66a6cb2e39da7fc1d457586343e15",
+    "refine-marshal.sh": "56f4398c18d5e23cf6ecd31bfb01dfdd18b2cb225df3d0a695ec269e4474c50a",
+    "verify-roster.py": "950f56e064993c98de95cf5df1eac3f04dfc4963691d8c7602ee277c903cb3cb"
+  },
+  "charpipe": "31d424bb0bc494753d91d849c9e3ebe79ef2d50b",
+  "blender": "5.3.1",
+  "target_tris": 0,
+  "fbx": {
+    "max_position_delta": 2.6323046298135045e-07,
+    "max_bind_pose_delta": 7.7619537774379e-07,
+    "max_influences": 4,
+    "uv_corners_compared": 57972,
+    "tack_markers": 0,
+    "hand_sockets": 2,
+    "sourceTriangles": 19324,
+    "originalAlbedoPixels": true,
+    "sourceUVCorners": true
+  },
+  "checks": {
+    "Build/Verification/Pike_v01/Body.glb": "7c1b77bb037039fd9c31093d62b854566074ae9fd571403b9b3c8111f8d68128",
+    "Build/Verification/Pike_v01/Face.glb": "cf6e84666f9996027b124a119a75d1024c845a1be76b0abab75d89ec6880658f",
+    "Build/Verification/Pike_v01/FaceWeights.png_front.png": "a3e24bee004f6603ffef30dd5c0e743a3a838711211a94e15619339071ba24d4",
+    "Build/Verification/Pike_v01/FaceWeights.png_side.png": "84dcba2f11cf8ec4dd00b6bea28c604ef6334683f02d4c7b220988dea99f77b6",
+    "Build/Verification/Pike_v01/Facing.glb": "c1f06a9797633e2dd1cf3da6e6e54dd9acd03a6e736f7d0d4e3e627beb209985",
+    "Build/Verification/Pike_v01/Refined.glb": "b23b633fd65f03fa156e628232e00dc3be78c495f1170e85eacf22ab886d82be",
+    "Build/Verification/Pike_v01/Torso.glb": "8e8e0f51992367a997344f342c604685c3e1b92fb1578dfc3a61caf8c8e47bf6",
+    "Build/Verification/Pike_v01/Views/Back.png": "d690038cbed30bc387e6eefe700c8afbaff3a1d19aefc3f1854d6351a9136f84",
+    "Build/Verification/Pike_v01/Views/Face.png": "705d17d4e442fcb90c3d6fad3045a784814c4208398f523bbe2e9b58c283bcf6",
+    "Build/Verification/Pike_v01/Views/Front.png": "0e12fd15a8f79041a44d2c6d3d5aa32c1298901e4e1b9d96cd6fd46ba750f63a",
+    "Build/Verification/Pike_v01/Views/Grip_Left.png": "42153940d17a691fd5da3598a85863a36ed16bdb8596e69c253a2aef6c0bb90c",
+    "Build/Verification/Pike_v01/Views/Grip_Right.png": "f00e568916dea5b6a59c3b658c8fb2b6a9f2bfa30caeab41a71035e720f6a4c3",
+    "Build/Verification/Pike_v01/Views/Phone.png": "07e9680236ec19004c66e15616fad01da8e2c651aa75213e44cf5e8ea0a62d0c",
+    "Build/Verification/Pike_v01/Views/Quarter.png": "e75f6794673e4c0fb8cf4573b213f4ec8713d1c6d8366804360d3f8b44c56150",
+    "Build/Verification/Pike_v01/Views/ShoulderCheck.png": "2775c5a0e5868058e938c00b22a439180154657dddca198bceaffc0f12b7f8b0",
+    "Build/Verification/Pike_v01/Views/SideL.png": "5e86401f4a27aff633249004f6f781ac4b11b04700312e08d9a716dc9664687d",
+    "Build/Verification/Pike_v01/Views/SideR.png": "af3806af8eec5f195144503db095223588a3597b133c2d177be975d1da5887e0",
+    "Build/Verification/Pike_v01/Views/Skirt.png": "b4575d1e6f28fd171c9292fe2e816855d48d9938c3a7ea2357be02d4e81b9739",
+    "Build/Verification/Pike_v01/Views/SkirtArmOnly.png": "5403f1ea7710152bf8e9f448061287b95a857704574d716202ba92081dad6fa3",
+    "Build/Verification/Pike_v01/Views/Step.png": "2bae327b306e722bec4f63a14f0969dce93e1d03af7b79600e385a7cbfe96499",
+    "Build/Verification/Pike_v01/Views/StepFront.png": "8714324a911d918cc05d2b636c25df4124fa5eeec100142ed4dd1c14313cbe1e",
+    "Build/Verification/Pike_v01/approved-face.json": "149bed0679d70dac9cdf254be444dbf89887d8c1e14f421fed8b744374e07afb",
+    "Build/Verification/Pike_v01/armor-weights.json": "7bbd4e32f36818330d1baaccb6d5a35552b4407ad4e3864cb54fa6a7a7fd613f",
+    "Build/Verification/Pike_v01/calibration.json": "562624b2671b477a78af2f123f851ce9463bf67b816fef0b511bd5a5dbd7cc6e",
+    "Build/Verification/Pike_v01/face-mask.json": "256a878ae9e39290953e05b113fc76d462d22225d62ecf83fbb10892094d7c47",
+    "Build/Verification/Pike_v01/face-report.json": "c6d8b3becfc0ae038edace805038f67a68eae4f7282ce013724d4f8506b2ce6d",
+    "Build/Verification/Pike_v01/fbx-audit.json": "4e67abf5a19da9921e22102ed1480377b7aeec43708d468dc3e7ee5f21ba30c4",
+    "Build/Verification/Pike_v01/raw.log": "b88a9b768dbd8e12e6be939b085692cc01511172f2e782145239a30ec5689a22",
+    "Build/Verification/Pike_v01/refine.json": "703a3309a6425df6326e44449b83198b8ec6ab1ec193a4048e8051065240c1ed",
+    "Build/Verification/Pike_v01/refine.log": "c752722c339e6654ba18ed2b90125754dab3ee7873e625c17b80ba8dd082dd77"
+  },
+  "evidencePath": "Build/Verification/FootNations/Pike_Chu_v01/b110b08aa6a4-i6dpliyo-FaceTest1",
+  "needsReview": [
+    "Inspect possible central panel leakage; no auto-edits to ambiguous areas"
+  ],
+  "stage": "offline_checked_face_pass_accepted",
+  "testedUtc": "2026-12-27T18:47:57.193736+00:00",
+  "faceApproval": {
+    "group": "Test1",
+    "prePassReceipt": "c4d023c2f77bc2cb44c08e442cfbbe9e247ccd56a1dd7bee310ff406a11ba3f8",
+    "prePassVerification": "Build/Verification/FootNations/Pike_Chu_v01/b110b08aa6a4-i6dpliyo",
+    "prePassBaseline": "Build/Verification/BeforeFace/AssetsSource/Models/Characters/Pike_Chu_v01",
+    "acceptedFbx": "724d38e11d91e31f14f672444db6d704b21f7c3a7c1b8893b2928789565deb24",
+    "sourceFbx": "cab0e5b908db580edc40c13e0e291b5d5278b500f15ade9032e296a77b02b446",
+    "changedCorners": 2233,
+    "exactOtherCorners": 55739,
+    "scriptHashes": {
+      "verify.py": "2a86e3a5729949ca4f3740c2ef2b48371e5e6a8a34b111056510352cd3b706cd",
+      "continuity.py": "7071e181b5c8631f6fe64a99da15dd240f9cbc8a60c75fc270920b0f5d60c7f1"
+    },
+    "receipt": "c6d8b3becfc0ae038edace805038f67a68eae4f7282ce013724d4f8506b2ce6d",
+    "mask": "256a878ae9e39290953e05b113fc76d462d22225d62ecf83fbb10892094d7c47",
+    "adoptedBy": "8e52045ae99db61c45068adc067ecc20094d3d8162f779155eb901faec472866",
+    "adoptedUtc": "2026-12-27T19:04:58.632794+00:00"
+  }
+}

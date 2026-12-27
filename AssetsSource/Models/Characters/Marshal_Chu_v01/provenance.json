@@ -1,0 +1,18 @@
+{
+  "source": "Marshal_Chu_v01",
+  "recipe": "Tripo Studio • stage3-refine • no forced triangle reduction",
+  "charpipe": "31d424bb0bc494753d91d849c9e3ebe79ef2d50b",
+  "input": {
+    "Marshal_Source.glb": "c5b485ee31bf24259541d94451a4253eec29f181f633f926992c7ddb8a288254",
+    "Marshal_PBR.glb": "698b8b34c6138aa26dcb5caaec6dba486a27ed4c9d109f9ba8e4ffc4314068d4"
+  },
+  "output": {
+    "Marshal.fbx": "b04aa4ac22565ef1503ce8cc01c0b20978c380d9d06d671514ff74871e9ff504",
+    "Marshal.blend": "f16433eb52975f5ec39349a3a1a5b24ad294e61582ad929f390aaa2c788ee579",
+    "Albedo.png": "92856b74f391a7359b185b3257b4ec21b6632e5d410a40eea7ac4577b9330d8b",
+    "Normal.png": "f6a75450d31d1f67fa5f1e38f88b57e69bede16425f7bca005a8eda91cba0f76",
+    "MetallicGloss.png": "b9184d577c9d53972ac52c9a622e6945005718fe987a4bd73ba132180c880610",
+    "geometry.json": "2b810794a644f910383e26cf7cdf166f24df33e2f1bcb79847d846ba1b67e8cb",
+    "cuff-audit.json": "02e9b793d5c78be5210a94ad5fa65d24ff838e29a6703b6d76e7883cb5525afc"
+  }
+}

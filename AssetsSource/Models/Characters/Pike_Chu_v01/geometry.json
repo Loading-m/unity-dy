@@ -1,0 +1,719 @@
+{
+  "mesh": "tripo_node_01a2b8d4-056a-7324-a501-1d4623cc6f91",
+  "tris": 19324,
+  "verts": 27540,
+  "bones": 71,
+  "image": [
+    4096,
+    4096
+  ],
+  "feet": -7.187559845078795e-07,
+  "top": 0.9995121955871582,
+  "joints": {
+    "mixamorig:Hips": [
+      0.001952,
+      -0.005857,
+      0.532943
+    ],
+    "mixamorig:LeftUpLeg": [
+      0.052709,
+      -0.005857,
+      0.497804
+    ],
+    "mixamorig:LeftLeg": [
+      0.080039,
+      -0.001952,
+      0.28697
+    ],
+    "mixamorig:LeftFoot": [
+      0.103465,
+      0.017569,
+      0.060519
+    ],
+    "mixamorig:LeftToeBase": [
+      0.115178,
+      -0.048804,
+      0.013667
+    ],
+    "mixamorig:LeftToe_End": [
+      0.123043,
+      -0.093375,
+      0.013667
+    ],
+    "mixamorig:RightUpLeg": [
+      -0.048804,
+      -0.005857,
+      0.497804
+    ],
+    "mixamorig:RightLeg": [
+      -0.076135,
+      -0.001952,
+      0.28697
+    ],
+    "mixamorig:RightFoot": [
+      -0.10737,
+      0.017569,
+      0.060518
+    ],
+    "mixamorig:RightToeBase": [
+      -0.119083,
+      -0.048805,
+      0.013665
+    ],
+    "mixamorig:RightToe_End": [
+      -0.126948,
+      -0.093375,
+      0.013665
+    ],
+    "mixamorig:Spine": [
+      0.001952,
+      -0.005856,
+      0.575891
+    ],
+    "mixamorig:Spine1": [
+      0.001952,
+      -0.005856,
+      0.642265
+    ],
+    "mixamorig:Spine2": [
+      0.001952,
+      0.001952,
+      0.739874
+    ],
+    "mixamorig:LeftShoulder": [
+      0.033187,
+      0.021474,
+      0.771108
+    ],
+    "mixamorig:LeftArm": [
+      0.095656,
+      0.01757,
+      0.747682
+    ],
+    "mixamorig:LeftForeArm": [
+      0.165934,
+      0.013665,
+      0.626648
+    ],
+    "mixamorig:LeftHand": [
+      0.222657,
+      -0.031686,
+      0.517057
+    ],
+    "mixamorig:LeftHandIndex1": [
+      0.235169,
+      -0.067267,
+      0.477175
+    ],
+    "mixamorig:LeftHandIndex2": [
+      0.223439,
+      -0.067658,
+      0.459971
+    ],
+    "mixamorig:LeftHandIndex3": [
+      0.213663,
+      -0.061011,
+      0.468573
+    ],
+    "mixamorig:LeftHandIndex4": [
+      0.204146,
+      -0.054539,
+      0.476948
+    ],
+    "mixamorig:LeftHandMiddle1": [
+      0.242598,
+      -0.057492,
+      0.474438
+    ],
+    "mixamorig:LeftHandMiddle2": [
+      0.229304,
+      -0.056319,
+      0.456451
+    ],
+    "mixamorig:LeftHandMiddle3": [
+      0.213273,
+      -0.050845,
+      0.459188
+    ],
+    "mixamorig:LeftHandMiddle4": [
+      0.197225,
+      -0.045366,
+      0.461928
+    ],
+    "mixamorig:LeftHandPinky1": [
+      0.242989,
+      -0.035987,
+      0.471701
+    ],
+    "mixamorig:LeftHandPinky2": [
+      0.229695,
+      -0.035205,
+      0.45997
+    ],
+    "mixamorig:LeftHandPinky3": [
+      0.222266,
+      -0.033641,
+      0.468181
+    ],
+    "mixamorig:LeftHandPinky4": [
+      0.214746,
+      -0.032058,
+      0.476492
+    ],
+    "mixamorig:LeftHandRing1": [
+      0.243771,
+      -0.046935,
+      0.473265
+    ],
+    "mixamorig:LeftHandRing2": [
+      0.229695,
+      -0.045371,
+      0.458406
+    ],
+    "mixamorig:LeftHandRing3": [
+      0.21601,
+      -0.039897,
+      0.465053
+    ],
+    "mixamorig:LeftHandRing4": [
+      0.203743,
+      -0.03499,
+      0.471012
+    ],
+    "mixamorig:LeftHandThumb1": [
+      0.215619,
+      -0.046935,
+      0.499462
+    ],
+    "mixamorig:LeftHandThumb2": [
+      0.210536,
+      -0.05671,
+      0.484995
+    ],
+    "mixamorig:LeftHandThumb3": [
+      0.208581,
+      -0.06453,
+      0.468573
+    ],
+    "mixamorig:LeftHandThumb4": [
+      0.207105,
+      -0.070434,
+      0.456176
+    ],
+    "socket_hand_L": [
+      0.229375,
+      -0.032243,
+      0.505097
+    ],
+    "socket_shoulder_L": [
+      0.095656,
+      0.01757,
+      0.768684
+    ],
+    "mixamorig:Neck": [
+      0.001952,
+      0.005857,
+      0.747682
+    ],
+    "mixamorig:Head": [
+      0.001952,
+      -0.005856,
+      0.83514
+    ],
+    "mixamorig:HeadTop_End": [
+      0.001952,
+      -0.033781,
+      0.995128
+    ],
+    "socket_head": [
+      0.001952,
+      -0.005856,
+      0.835139
+    ],
+    "mixamorig:RightShoulder": [
+      -0.029282,
+      0.021474,
+      0.771108
+    ],
+    "mixamorig:RightArm": [
+      -0.091752,
+      0.01757,
+      0.747682
+    ],
+    "mixamorig:RightForeArm": [
+      -0.16203,
+      0.013665,
+      0.626647
+    ],
+    "mixamorig:RightHand": [
+      -0.217233,
+      -0.024608,
+      0.512756
+    ],
+    "mixamorig:RightHandIndex1": [
+      -0.234828,
+      -0.057452,
+      0.477174
+    ],
+    "mixamorig:RightHandIndex2": [
+      -0.224271,
+      -0.058625,
+      0.459188
+    ],
+    "mixamorig:RightHandIndex3": [
+      -0.215278,
+      -0.051978,
+      0.468572
+    ],
+    "mixamorig:RightHandIndex4": [
+      -0.20653,
+      -0.045513,
+      0.4777
+    ],
+    "mixamorig:RightHandMiddle1": [
+      -0.239911,
+      -0.047286,
+      0.475219
+    ],
+    "mixamorig:RightHandMiddle2": [
+      -0.228963,
+      -0.047677,
+      0.456451
+    ],
+    "mixamorig:RightHandMiddle3": [
+      -0.212931,
+      -0.04103,
+      0.454496
+    ],
+    "mixamorig:RightHandMiddle4": [
+      -0.196919,
+      -0.034391,
+      0.452543
+    ],
+    "mixamorig:RightHandPinky1": [
+      -0.242257,
+      -0.025781,
+      0.4717
+    ],
+    "mixamorig:RightHandPinky2": [
+      -0.228572,
+      -0.025781,
+      0.459188
+    ],
+    "mixamorig:RightHandPinky3": [
+      -0.220361,
+      -0.024608,
+      0.465835
+    ],
+    "mixamorig:RightHandPinky4": [
+      -0.212088,
+      -0.023426,
+      0.472532
+    ],
+    "mixamorig:RightHandRing1": [
+      -0.242257,
+      -0.036729,
+      0.472873
+    ],
+    "mixamorig:RightHandRing2": [
+      -0.228963,
+      -0.035556,
+      0.458406
+    ],
+    "mixamorig:RightHandRing3": [
+      -0.215277,
+      -0.031255,
+      0.465835
+    ],
+    "mixamorig:RightHandRing4": [
+      -0.20278,
+      -0.027327,
+      0.472619
+    ],
+    "mixamorig:RightHandThumb1": [
+      -0.212932,
+      -0.038293,
+      0.499462
+    ],
+    "mixamorig:RightHandThumb2": [
+      -0.210195,
+      -0.049632,
+      0.483821
+    ],
+    "mixamorig:RightHandThumb3": [
+      -0.209804,
+      -0.057061,
+      0.469745
+    ],
+    "mixamorig:RightHandThumb4": [
+      -0.209509,
+      -0.062661,
+      0.459135
+    ],
+    "socket_hand_R": [
+      -0.227325,
+      -0.024178,
+      0.503305
+    ],
+    "socket_shoulder_R": [
+      -0.091752,
+      0.01757,
+      0.768684
+    ],
+    "socket_back": [
+      -0.001047,
+      0.021934,
+      0.787999
+    ]
+  },
+  "maps": [
+    [
+      "Fenghuo_Pike_Chu_v01_Body_basecolor",
+      [
+        4096,
+        4096
+      ]
+    ]
+  ],
+  "batch": "Pike_Chu_v01",
+  "fixture": false,
+  "source_sha256": "b110b08aa6a408c7c6244e8a4784c7a493840a35908cbd62de75289cbe1386a0",
+  "calibration": {
+    "blender": "5.3.1",
+    "failures": [],
+    "review": [],
+    "rig": "Mixamo biped",
+    "stage": "Blender only",
+    "projection": {
+      "origin": "Hips",
+      "axes": "metres, Unity +X right +Y up +Z forward. Quality-control estimate only; do not scale FBX again.",
+      "rawBlenderAxes": {
+        "right": [
+          -1.0,
+          -0.0,
+          -2e-06
+        ],
+        "up": [
+          -2e-06,
+          -0.030228,
+          0.999543
+        ],
+        "forward": [
+          0.0,
+          -0.999543,
+          -0.030228
+        ]
+      },
+      "rawHips": [
+        0.001952,
+        -0.005857,
+        0.532943
+      ],
+      "rawAverageLeg": 0.441596,
+      "factor": 1.838785,
+      "targetLeg": 0.812,
+      "groundY": -0.97777,
+      "heightWithCrest": 1.834606,
+      "groundToHips": 0.97777,
+      "groundToShoulders": 1.371146,
+      "groundToNeck": 1.371797,
+      "groundToChinJoint": 1.53319,
+      "shoulderSpan": 0.344603,
+      "groundToEyeLine": null,
+      "eyeLineMethod": "measure from Face.png, no eyeball bones; see projection file"
+    },
+    "weights": {
+      "maxFaceArm": 0.0,
+      "faceSamples": 1161,
+      "chestArmP95": 0.002695,
+      "peakInfluences": 4,
+      "maxSumError": 0.0
+    },
+    "sides": {
+      "Left": {
+        "rawLeg": 0.44113,
+        "leg": 0.811142,
+        "hip": [
+          -0.09333,
+          -0.064583,
+          0.001953
+        ],
+        "knee": [
+          -0.143584,
+          -0.452302,
+          0.006496
+        ],
+        "ankle": [
+          -0.186658,
+          -0.869592,
+          -0.016797
+        ],
+        "toe": [
+          -0.208196,
+          -0.952015,
+          0.107798
+        ],
+        "kneeAboveGround": 0.525468,
+        "kneePoleOffset": [
+          -0.00527,
+          0.000295,
+          0.01358
+        ],
+        "toeAdvance": 0.124595,
+        "soleHeight": 0.000163,
+        "sole12mmSamples": 98,
+        "soleCentre": [
+          -0.19279,
+          -0.973809,
+          0.025128
+        ],
+        "ankleToSole": 0.108015,
+        "bootDepth": 0.270587,
+        "bootWidth": 0.124803,
+        "shoulderHeight": 1.371146,
+        "hand": {
+          "shoulder": [
+            -0.172302,
+            0.393376,
+            -0.054992
+          ],
+          "elbow": [
+            -0.301528,
+            0.171138,
+            -0.041088
+          ],
+          "wrist": [
+            -0.405828,
+            -0.027762,
+            0.048356
+          ],
+          "socket": [
+            -0.418182,
+            -0.049714,
+            0.050045
+          ],
+          "grip": [
+            -0.402856,
+            -0.117508,
+            0.083809
+          ],
+          "gripRule": "curled_fingers",
+          "gripAxis": [
+            0.237377,
+            0.363701,
+            0.900763
+          ],
+          "forearmLength": 0.241744,
+          "gripAboveGround": 0.860262,
+          "wristToGrip": 0.096541,
+          "deltaFromSocket": 0.077272,
+          "nearestHandVertex": 0.003116,
+          "nearestMeshSurface": 0.00117,
+          "axialSurfaceDistance": [
+            0.010145,
+            0.002749
+          ],
+          "handVertexCount": 1165,
+          "requiresWeaponTest": true
+        }
+      },
+      "Right": {
+        "rawLeg": 0.442062,
+        "leg": 0.812858,
+        "hip": [
+          0.09333,
+          -0.064583,
+          0.001953
+        ],
+        "knee": [
+          0.143586,
+          -0.452302,
+          0.006496
+        ],
+        "ankle": [
+          0.201021,
+          -0.869594,
+          -0.016797
+        ],
+        "toe": [
+          0.222559,
+          -0.952016,
+          0.107799
+        ],
+        "kneeAboveGround": 0.525468,
+        "kneePoleOffset": [
+          -0.001542,
+          -0.000522,
+          0.013561
+        ],
+        "toeAdvance": 0.124596,
+        "soleHeight": 0.0,
+        "sole12mmSamples": 95,
+        "soleCentre": [
+          0.213947,
+          -0.973901,
+          0.022551
+        ],
+        "ankleToSole": 0.108176,
+        "bootDepth": 0.269909,
+        "bootWidth": 0.125699,
+        "shoulderHeight": 1.371146,
+        "hand": {
+          "shoulder": [
+            0.172301,
+            0.393376,
+            -0.054992
+          ],
+          "elbow": [
+            0.301527,
+            0.171138,
+            -0.041088
+          ],
+          "wrist": [
+            0.403034,
+            -0.03606,
+            0.035586
+          ],
+          "socket": [
+            0.421591,
+            -0.053454,
+            0.03532
+          ],
+          "grip": [
+            0.409249,
+            -0.125151,
+            0.065122
+          ],
+          "gripRule": "curled_fingers",
+          "gripAxis": [
+            -0.233011,
+            0.291338,
+            0.927808
+          ],
+          "forearmLength": 0.243133,
+          "gripAboveGround": 0.852619,
+          "wristToGrip": 0.094065,
+          "deltaFromSocket": 0.078619,
+          "nearestHandVertex": 0.004707,
+          "nearestMeshSurface": 0.003552,
+          "axialSurfaceDistance": [
+            0.018965,
+            0.00564
+          ],
+          "handVertexCount": 1142,
+          "requiresWeaponTest": true
+        }
+      }
+    },
+    "soleDifference": 0.000163,
+    "lowerArmor": {
+      "hipBandSamples": 3824,
+      "sections": [
+        {
+          "aboveGround": 0.828187,
+          "crossings": 231,
+          "front": 0.158699,
+          "rear": -0.160129,
+          "width": 0.444214,
+          "middleDepth": 0.318828
+        },
+        {
+          "aboveGround": 0.719327,
+          "crossings": 221,
+          "front": 0.142494,
+          "rear": -0.169464,
+          "width": 0.498656,
+          "middleDepth": 0.257319
+        },
+        {
+          "aboveGround": 0.600468,
+          "crossings": 108,
+          "front": 0.102765,
+          "rear": -0.100704,
+          "width": 0.473502,
+          "middleDepth": 0.068089
+        }
+      ],
+      "frontCandidateGroundP05": 0.80154,
+      "rearCandidateGroundP05": 0.743392,
+      "scope": "Shell cross-sections include underlying legs. Confirm hem, open slit and clearance in Skirt and Step views."
+    },
+    "faceView": {
+      "image": "Views/Face.png",
+      "pixels": 840,
+      "midAboveSole": 1.63319,
+      "row0TopAboveSole": 1.85569,
+      "verticalMetres": 0.445,
+      "method": "viewer eye row measured downwards from top, at pixel centre",
+      "sha256": "705d17d4e442fcb90c3d6fad3045a784814c4208398f523bbe2e9b58c283bcf6"
+    },
+    "maxBindResidualMetres": 4.111e-07,
+    "bendProbe": {
+      "temporaryOnly": true,
+      "armMotionLowerBodyMax": 0.0,
+      "faceMotionMax": 0.0,
+      "chestMotionP95": 0.000344,
+      "skirtEdges": 5275,
+      "skirtStretchP99": 1.30955,
+      "skirtGrowthMax": 0.037021,
+      "coincidentPairs": 16457,
+      "maxSeamMotion": 0.0
+    },
+    "visualReview": "Views/Front, SideL, SideR, Back, Quarter, Phone, Face, Grip_Left, Grip_Right, ShoulderCheck, Skirt, SkirtArmOnly, Step, StepFront. Rest and stress previews only; inspect in game with separate weapons."
+  },
+  "weightCorrection": {
+    "version": 1,
+    "components": 211,
+    "armLeakRepaired": [],
+    "unresolved": [
+      {
+        "component": 2584,
+        "vertices": 1,
+        "peak": 1.0
+      }
+    ],
+    "onlyWeightsAndJoints": true,
+    "input_sha256": "b23b633fd65f03fa156e628232e00dc3be78c495f1170e85eacf22ab886d82be",
+    "output_sha256": "b23b633fd65f03fa156e628232e00dc3be78c495f1170e85eacf22ab886d82be"
+  },
+  "facialNormals": {
+    "batch": "Pike_Chu_v01",
+    "baseline": "cab0e5b908db580edc40c13e0e291b5d5278b500f15ade9032e296a77b02b446",
+    "baselineReceipt": "c4d023c2f77bc2cb44c08e442cfbbe9e247ccd56a1dd7bee310ff406a11ba3f8",
+    "source": "b110b08aa6a408c7c6244e8a4784c7a493840a35908cbd62de75289cbe1386a0",
+    "normalMask": "256a878ae9e39290953e05b113fc76d462d22225d62ecf83fbb10892094d7c47",
+    "changed": 2233,
+    "exactOthers": 55739,
+    "geometryIdentical": true,
+    "weightsIdentical": true,
+    "baseColorIdentical": true,
+    "uvIdentical": true,
+    "faceOrderIdentical": true,
+    "fbx": {
+      "max_position_delta": 2.6323046298135045e-07,
+      "max_bind_pose_delta": 7.7619537774379e-07,
+      "max_influences": 4,
+      "uv_corners_compared": 57972,
+      "tack_markers": 0,
+      "hand_sockets": 2
+    }
+  },
+  "faceApproval": {
+    "group": "Test1",
+    "prePassReceipt": "c4d023c2f77bc2cb44c08e442cfbbe9e247ccd56a1dd7bee310ff406a11ba3f8",
+    "prePassVerification": "Build/Verification/FootNations/Pike_Chu_v01/b110b08aa6a4-i6dpliyo",
+    "prePassBaseline": "Build/Verification/BeforeFace/AssetsSource/Models/Characters/Pike_Chu_v01",
+    "acceptedFbx": "724d38e11d91e31f14f672444db6d704b21f7c3a7c1b8893b2928789565deb24",
+    "sourceFbx": "cab0e5b908db580edc40c13e0e291b5d5278b500f15ade9032e296a77b02b446",
+    "changedCorners": 2233,
+    "exactOtherCorners": 55739,
+    "scriptHashes": {
+      "verify.py": "2a86e3a5729949ca4f3740c2ef2b48371e5e6a8a34b111056510352cd3b706cd",
+      "continuity.py": "7071e181b5c8631f6fe64a99da15dd240f9cbc8a60c75fc270920b0f5d60c7f1"
+    },
+    "receipt": "c6d8b3becfc0ae038edace805038f67a68eae4f7282ce013724d4f8506b2ce6d",
+    "mask": "256a878ae9e39290953e05b113fc76d462d22225d62ecf83fbb10892094d7c47",
+    "adoptedBy": "8e52045ae99db61c45068adc067ecc20094d3d8162f779155eb901faec472866",
+    "adoptedUtc": "2026-12-27T19:04:58.632794+00:00"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "item": "Marshal_Lance_v01",
+  "stage": "weapon",
+  "reason": "匹配紫金骑将，保持原始枪尖扫掠距离，验证独立硬表面武器",
+  "captured": "2026-12-27T07:47:17.773057+00:00",
+  "sha256": {
+    "AssetsSource/TripoReady/07_Weapon_DragonPike.png": "cae7d0ff117ceacd90e77623c2279e550746e645d4a1a8de7f4cdaf6ad302841",
+    "AssetsSource/Views/Marshal_v01/front.png": "04e5b8c5c95e08f0903a690792ab7f9b10b4d5ed460935948f910a38bfe45c88",
+    "AssetsSource/Weapons/Marshal_v01/Blade.png": "965d2fb53523dbf59cbe2d74d22c39e0249c043852a80e7bcf66804f42ddc3cc",
+    "AssetsSource/Weapons/Marshal_v01/Grip.png": "66097ebbdf374b27e56c51711865fe1a96413b442670370f2a8c6c7821444159",
+    "AssetsSource/Weapons/Marshal_v01/Lance.fbx": "ae41594b99b9acbee6043b41fc1349029f4d6ab71290731b3e72ad5f92f5fbdb",
+    "AssetsSource/Weapons/Marshal_v01/Lance.png": "523c597afa6512db575b80f5cc8c6b636f1c9eab462033290af13d6e843ec0a2",
+    "AssetsSource/Weapons/Marshal_v01/Lance_BaseColor.png": "f6b9b494ecfff5c8879fea2af931046dbe5ac871efa8361218bea543e5fcbe0f",
+    "AssetsSource/Weapons/Marshal_v01/Lance_Metallic.png": "fdf9d56309a34ccb11507eeb7359624fac01fe5ffbc7e016e4c0702a76b0e216",
+    "AssetsSource/Weapons/Marshal_v01/Zixiao.blend": "b3d2bb2f0e9fe32094d8f3f25546c0b9e9dda0aa906539214adef732043dbf7d",
+    "AssetsSource/Weapons/Marshal_v01/check.py": "2a173aae20385845d1a9b92b8fab2d11aa847285dc1aee72765dbfd6f0af13b8",
+    "AssetsSource/Weapons/Marshal_v01/checks.json": "af12b68aab0973f5c7115a6be2be19eaee6326ddf0f9d6d28cb50dc88dfbf2b9",
+    "AssetsSource/Weapons/Marshal_v01/make.py": "25ec9f7150edc40eeae05924ec46c679c04830c6951d9ec46f9327e3258c23e6"
+  },
+  "tools": {
+    "Blender": "5.3.1",
+    "build": "make.py",
+    "test": "check.py"
+  },
+  "parameters": {
+    "angle": "Blender -Y, FBX +Z",
+    "sweep_m": [
+      1.72,
+      2.66
+    ],
+    "unit": "m"
+  },
+  "source_rights": [
+    "本项目独立制作，使用本项目造型参考，未外传也未使用第三方示例模型。"
+  ],
+  "tasks": [],
+  "cost": {
+    "estimate": 0,
+    "authorized_limit": 0,
+    "actual": 0
+  },
+  "technical": {
+    "status": "blender-roundtrip-passed",
+    "results": [
+      {
+        "tool": "Blender 5.3.1 FBX round trip",
+        "mesh": "Lance",
+        "unit": "m",
+        "forward_local": "+Z",
+        "grip": [
+          0,
+          0,
+          0
+        ],
+        "LanceBase": [
+          0,
+          0,
+          1.72
+        ],
+        "LanceTip": [
+          0,
+          0,
+          2.66
+        ],
+        "back": -1.18,
+        "length": 3.84,
+        "vertices": 5474,
+        "triangles": 10356,
+        "materials": 1,
+        "uv_channels": 1,
+        "closed_components": 148,
+        "overlap_connected": 148,
+        "degenerate_triangles": 0,
+        "status": "Blender checked, Unity and art review pending"
+      }
+    ],
+    "failed_attempts": [
+      "预览镜头初始偏转，已修正并重录。细缨首次接触测试有 1 枝脱离，已收进颈箍，复测 148/148 连通。"
+    ]
+  },
+  "decision": {
+    "status": "pending",
+    "alternatives": [],
+    "recommendation": "",
+    "owner": "",
+    "scope": "",
+    "basis": "",
+    "date": ""
+  },
+  "next_step": "核对 Unity 验收日志和实战录像。外部真骨骼主将到位后再验握点、材质、动作。"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "fenghuo-adapter-dyhub",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "《四境烽火》首发默认弹幕适配器：DyHub (Chrome + CDP) 独立进程，输出统一事件协议 v1.0",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "node --experimental-strip-types src/index.ts"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/ws": "^8.5.13",
+    "typescript": "^5.7.2"
+  }
+}

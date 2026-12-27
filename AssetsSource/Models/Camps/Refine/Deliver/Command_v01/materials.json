@@ -1,0 +1,68 @@
+[
+  {
+    "key": "CampCenter",
+    "source_slot": 0,
+    "source_name": "tripo_mat_01a2b7e5-8242-706f-8ed0-acd1de4b380f",
+    "normal_scale": 1.0,
+    "ao_strength": 1.0,
+    "constant_metallic": null,
+    "constant_smoothness": null,
+    "source_base_factor": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "source_metal_factor": 1.0,
+    "source_roughness_factor": 1.0,
+    "alpha_mode": "OPAQUE",
+    "cutoff": 0.5,
+    "double_sided": false,
+    "maps": {
+      "Albedo": {
+        "file": "CampCenter_Albedo.png",
+        "source_image": 1,
+        "source_sha256": "a52b39e8074a098954dc95eb3cc997b65462c1498d600142d84805f96cb31173",
+        "sha256": "6e376650d65a7c50c867c96a1ec75d244ce20e80e33fed2ee37ff62db7a29995",
+        "size": [
+          4096,
+          4096
+        ],
+        "srgb": true,
+        "max_channel_error": 0.0,
+        "albedo_rgb_mean": [
+          0.24632,
+          0.2241,
+          0.21306
+        ]
+      },
+      "Normal": {
+        "file": "CampCenter_Normal.png",
+        "source_image": 0,
+        "source_sha256": "5e9f970736025bf3accfb10e417ca35adfa08791750186b355ee6d1318d03065",
+        "sha256": "42a8f38f5d1544a6a9176612d40164bad979764222c2bc8f69d069c33a16fd47",
+        "size": [
+          4096,
+          4096
+        ],
+        "srgb": false,
+        "max_channel_error": 0.0,
+        "normal_z_negative_percent": 1e-05
+      },
+      "MetallicSmoothness": {
+        "file": "CampCenter_MetallicSmoothness.png",
+        "source_image": 2,
+        "source_sha256": "c436123f667ec58fbf4c36667e361da7bea9f6394345064c6559be18970839b7",
+        "sha256": "b88f9ee4327de04cf20d9056b3c19fa951de478bb8248a3bcc6ac81c667927ee",
+        "size": [
+          4096,
+          4096
+        ],
+        "srgb": false,
+        "max_channel_error": 1e-07,
+        "metal_mean": 0.09501,
+        "smoothness_mean": 0.13602
+      }
+    }
+  }
+]

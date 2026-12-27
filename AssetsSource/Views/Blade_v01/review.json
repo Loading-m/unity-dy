@@ -1,0 +1,70 @@
+{
+  "item": "Blade_v01",
+  "stage": "concept",
+  "reason": "轻甲刀盾兵首件，核对空手握孔、阵营布料和肩肘分离。",
+  "captured": "2026-12-27T08:13:59.791321+00:00",
+  "sha256": {
+    "AssetsSource/Views/Blade_v01/back.png": "2fb5ba8a2a6285e546169882b7e3faff06b3f64edea27d261b7329150f928d21",
+    "AssetsSource/Views/Blade_v01/front.png": "39534d32fcf5a6b2ab6b068a9df7fd03cdf67262e8d15175c0bb8a493a65c4a4",
+    "AssetsSource/Views/Blade_v01/left.png": "819c37186511e98396e693946c30fa83102fc619bd390c64f0781aeacecab038",
+    "AssetsSource/Views/Blade_v01/plan.txt": "b5f24bd26a6b71dd8091cc379ffcbc3c32b96aaea0ab54877a66eb12260de1cb",
+    "AssetsSource/Views/Blade_v01/right.png": "24a7fda8f13ba00215fcdffb4ee897606d11afe4530f5923d91c7d0c682455ca",
+    "AssetsSource/Views/Blade_v01/turnaround.png": "480ca45327c15f5a697132d5e66c560b811bb50e6524bcec1185c4e6b44ca1e9",
+    "AssetsSource/Views/Blade_v01/views.json": "4606c9aaa5ff1c13bd78b630cf7d8926016df0d0542ca9f3d0808658626a6709"
+  },
+  "tools": {
+    "art": "OpenAI imagegen (built-in)",
+    "preflight": "Tools/Charpipe/charpipe views, plan / 31d424bb0bc494753d91d849c9e3ebe79ef2d50b",
+    "files": "Sharp / lossless PNG extraction"
+  },
+  "parameters": {
+    "prompt": "Use case: high-fidelity dimensional concept art, original game character model sheet for orthographic 3D reconstruction. Generate ONE wide, landscape 2.6:1 character TURNAROUND on a seamless evenly lit PURE WHITE background. Exactly FOUR same-sized full-length views of the identical adult Chinese infantry fighter in FOUR evenly spaced equal-width cells, centers 12.5%, 37.5%, 62.5%, 87.5%, NO lines, captions or labels. Left to right strictly: straight FRONT facing viewer, true 90° profile looking to the LEFT edge, straight BACK (rear head only), true 90° profile looking to the RIGHT edge. EXACTLY match heights, boots on one baseline, plume tops aligned, 3% white safety margins above and below, side margins between characters. Genuine orthographic view, natural realistic adult anatomy 7.7 heads tall plus helmet and crest. Straight standing symmetrical relaxed A-pose, arms 28° from sides angled down with visible white air between arms and torso. Same pose rotated like a turntable, no weapons. Feet shoulder-width apart, parallel forward. BOTH hands form loose hollow gripping fists with fingers curled around an invisible handle leaving a small THROUGH HOLE visible as WHITE in each fist from front and rear. Show front thumbs only from front. Rear hands show backs of knuckles. Forearms do not touch waist.\nOriginal premium semi-realistic ancient Chinese Han warfare fantasy RPG 3D model. A regular infantryman, alert and athletic, early thirties, clean-shaven strong warm tan East Asian face, arched dark brows, focused dark eyes, chiseled jaw, defined lips, black sidelocks. Compact domed dark gunmetal Chinese helmet with brass rim, open face, hinged small cheek guards, short overlapping nape defense, small upright vermilion horsehair plume bent slightly back. Deep crimson woven collar and fitted short tunic, crimson gathered sleeves, well-crafted bluish iron lamellar cuirass with rows of hand-laced oblong plates, fine antique brass edging and rivets, small overlapping shoulder caps that stop well above elbows; clean silhouette. Visible flexible crimson elbow folds. Tapered iron vambraces with dark brown wrap straps stop before bare warm human hands. Broad oxblood leather belt with simple square aged brass clasp, red waist sash beneath. Separate short thigh lamellar tassets over split crimson tunic ending ABOVE knees, dark charcoal trousers, knee folds distinct, slim laced leather and iron shin greaves and brown leather boots. Back has the same armor with crossed brown leather harness straps and no buckle. Practical and beautiful. Rich readable red cloth on torso, arms, waist and thigh for team color. Perfect consistency between angles, neutral studio illumination, detailed PBR materials, crisp pore-level face and sculpted hands, realistic metal and fabric. NO ornament in midair. No shield, sword, bow, weapon, scabbard, strap in hands, cape, long tassels, flowing hair, floating parts, floor, shadow, text, watermark, stand, scenery, scale marks.",
+    "cells": {
+      "origin": "turnaround.png, 2022×778, upper left",
+      "x": {
+        "front": 37,
+        "left": 507,
+        "back": 1013,
+        "right": 1522
+      },
+      "y": 0,
+      "width": 500,
+      "height": 778,
+      "resize": false,
+      "mirroring": false
+    },
+    "faction_dye": "朱红布袖、领口、束腰与下摆。实机复核钢铁、肤色和皮靴未染色。",
+    "equipment": "角色本体为空手轻甲刀盾兵，刀、盾独立建模且分别挂手。",
+    "tripo_plan": "本地演练。四张图建一个整装人形。smart_mesh / Nexus-v2.0-20260801 / 20000 / quad=false / detailed / biped, mixamo"
+  },
+  "source_rights": [
+    "由内置图像工具生成的项目原创角色设定。没有导入第三方美术、游戏模型和品牌标识。"
+  ],
+  "tasks": [],
+  "cost": {
+    "estimate": "本体及4K贴图约120积分，双足绑骨另约20积分。供主线程核实实时计价。",
+    "actual": 0,
+    "unit": "Tripo credits",
+    "scope": "local artwork and preflight"
+  },
+  "technical": {
+    "status": "local-preflight-passed",
+    "results": [
+      "逐像素比对四图与原图裁片，RGB 一致。全图为统一白底，未缩放、镜像或重绘。",
+      "四面朝向依次为正、朝画面左、背、朝画面右。相同角色与衣甲，高度按脚本为 760、757、760、758 像素，无触边或预检警告。",
+      "正背面拳孔可见，侧面展示指节，背面有交叉皮带且没有正面腰扣。肩甲在上臂，护腕在前臂，双肘红袖活动区清晰。",
+      "盔缨在正面略向右偏，背面趋中，两侧均向后。3D 阶段复查缨尾、双手拇指和通孔、下摆与大腿分离，不能把平面留白当成三维通孔证据。"
+    ],
+    "failed_attempts": []
+  },
+  "decision": {
+    "status": "ai-recommended",
+    "alternatives": [],
+    "recommendation": "使用短缨铁盔、红色布袖和分片铁甲区分轻步兵与紫金骑将。",
+    "owner": "AI 代选，非用户亲自验收",
+    "scope": "仅本次角色造型候选与本地检查",
+    "basis": "用户要求多样化小兵、独立武器及按项目 Skill 执行。",
+    "date": "2026-12-27"
+  },
+  "next_step": "交由主线程按项目首件验收顺序与额度核实。若获放行，只绑定四张独立 PNG 方向。禁止上传拼图。"
+}

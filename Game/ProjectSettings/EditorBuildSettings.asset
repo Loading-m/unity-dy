@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Yunjin.unity
+    guid: 596c290fc4729429e9272745c54a611d
+  - enabled: 1
+    path: Assets/Maps/Qinglan.unity
+    guid: 258ace276bddc43bf86d6fed9114ba01
+  - enabled: 1
+    path: Assets/Maps/YunjinPass.unity
+    guid: 5cfb7328d72594775982afd7b8e52d1e
+  - enabled: 1
+    path: Assets/Maps/Sanyin.unity
+    guid: 2f21c15f392124553b07f68534b84024
+  - enabled: 1
+    path: Assets/Maps/Wangqi.unity
+    guid: ce375c6591ed34c16a6f40d2813e3386
+  m_configObjects: {}

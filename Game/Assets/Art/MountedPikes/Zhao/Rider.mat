@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Rider
+  m_Shader: {fileID: 4800000, guid: edfaf8de476544830a21427292a5f795, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: 23cf39a1dcb634f1881dd3659e35f468, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _VatNorm:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _VatPos:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _BumpScale: 1
+    - _FactionTintStrength: 0
+    - _FieldGear: 0
+    - _Glossiness: 0.48
+    - _HasMetallicMap: 0
+    - _Metallic: 0.14
+    - _SilkRegion: 0
+    - _UseVAT: 0
+    - _Withdraw: 0
+    m_Colors:
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _Team: {r: 0.021, g: 0.54, b: 0.47, a: 1}
+    - _VatArts: {r: 0, g: 0, b: 0, a: 0}
+    - _VatAttack: {r: 0, g: 1, b: 30, a: 1}
+    - _VatDeath: {r: 0, g: 1, b: 30, a: 1}
+    - _VatGuard: {r: 0, g: 0, b: 0, a: 0}
+    - _VatHold: {r: 0, g: 1, b: 30, a: 1}
+    - _VatIdle: {r: 0, g: 1, b: 30, a: 1}
+    - _VatImpact: {r: 0, g: 0, b: 0, a: 0}
+    - _VatParams: {r: 1, g: 1, b: 1, a: 1}
+    - _VatRam: {r: 0, g: 1, b: 30, a: 1}
+    - _VatRun: {r: 0, g: 1, b: 30, a: 1}
+    - _VatSalute: {r: 0, g: 0, b: 0, a: 0}
+    - _VatTravel: {r: 0, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []

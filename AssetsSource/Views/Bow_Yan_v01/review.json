@@ -1,0 +1,20 @@
+{
+  "subject": "Bow_Yan_v01",
+  "verified_inputs": {
+    "front": "4edd10e04f49f538ac3b4b3c097021917a7f08ec84637d524f34870f1c861af1",
+    "left": "f19bc8762a690a1499ea07ca18072c48921478a51bd7d3872f6ad55e5ddbaba1",
+    "back": "fc015eb5fb9e17980cc1795519f905dd9a7be91ef4ba7aa8930b78f98b18868b",
+    "right": "12c81630678c42e1de3650c758d2973dad21e26b7127924e4235c724c2dcde6d"
+  },
+  "source": "ImageGen 主视图和 Tripo Studio 同人四视图，原件上传。PNG 与原图逐像素比对，仅用于 Charpipe 预检。",
+  "png_sha256": {
+    "front": "aeac66bf0be66283f90db27d171cbcab87aa6baeefd0cd14b5fe38398806938d",
+    "left": "e757d4068819fa3d7675a15b584434124e0c9ea90c01774c6d6e360a28cd7fca",
+    "back": "09c6ea5d8c67766c8062faa3d388bdebbd55dd85c2fa66b8c470e82bf57a8018",
+    "right": "b12048c9210c09acc745a2199ea488ac2e94439453431c57050d662abf15e24e"
+  },
+  "reviewer": "Codex 代选",
+  "review": "燕军后排弓手，蓝色软帽、细鳞甲、白绒边和小髭，四向衣纹、双拳及臂内侧负空间清楚，背部没有箭袋。独立挂弓、箭矢和箭袋，检查指位。",
+  "credits_estimated": 140,
+  "decision": "按用户指定的项目技能，使用现有账户积分制作四国不同外貌和服饰的单个整装角色，分阶段验收。无代购，无额外充值。"
+}

@@ -1,0 +1,129 @@
+{
+  "views": {
+    "front": "04e5b8c5c95e08f0903a690792ab7f9b10b4d5ed460935948f910a38bfe45c88",
+    "left": "6453ec59983247ffe6ff71491adc75eb67b828fd3dbc762b70455a5fef281cf0",
+    "back": "b1b749c906281a79b6aee3f41ec722c0a157430ab8099d549f2f15be54d2954b",
+    "right": "5bea6bff18ba82cb9b0e9f9be0dbe8f57d2424125c6afd7a9f9182a5ac9cf1e2"
+  },
+  "recipe": "Marshal_v01",
+  "studio_points_before": 3700,
+  "tasks": {
+    "generate": {
+      "idempotency_key": "fh-v01-generate-52b5bd96bb870f0c84631ba93f781e521f09ee3b",
+      "tool": "multiview_to_model",
+      "params": {
+        "family": "smart_mesh",
+        "model_version": "Nexus-v2.0-20260801",
+        "quad": false,
+        "face_limit": 20000,
+        "texture": true,
+        "texture_quality": "detailed"
+      },
+      "status": "success",
+      "time": "2026-12-27T16:05:08.127053+08:00",
+      "create_time": "2026-12-27T08:05:08.99Z",
+      "model_family": "smart_mesh",
+      "model_ids": [
+        "01a2b688-f072-7974-b8d9-7a56718c9566"
+      ],
+      "model_version": "Nexus-v2.0-20260801",
+      "task_id": "01a2b688-30d8-7127-82f2-ba9b006fd860",
+      "task_type": "multiview_to_model",
+      "update_time": "2026-12-27T08:05:57.491Z",
+      "finish_time": "2026-12-27T08:05:57.491Z"
+    },
+    "rig": {
+      "idempotency_key": "fh-v01-rig-93c37d479fcc1bfb4f3c63173d278a5a09a27fd7",
+      "tool": "rig_model",
+      "params": {
+        "source_model_id": "01a2b688-f072-7974-b8d9-7a56718c9566",
+        "topology": "biped",
+        "spec": "mixamo"
+      },
+      "status": "success",
+      "time": "2026-12-27T16:06:38.652045+08:00",
+      "create_time": "2026-12-27T08:06:38.975Z",
+      "model_family": "smart_mesh",
+      "model_ids": [
+        "01a2b68b-fbfb-72ad-bfd2-1272e931cfdc"
+      ],
+      "model_version": "v3.0-20260909",
+      "task_id": "01a2b689-923a-719d-87ba-3d55c96ed494",
+      "task_type": "rig_model",
+      "update_time": "2026-12-27T08:09:17.051Z",
+      "finish_time": "2026-12-27T08:09:17.051Z"
+    },
+    "export": {
+      "idempotency_key": "fh-v01-export-76e1f53239d51adfa51039d45a055e0c90c753c7",
+      "tool": "export_model",
+      "params": {
+        "source_model_id": "01a2b68b-fbfb-72ad-bfd2-1272e931cfdc",
+        "format": "glb",
+        "texture_size": 4096,
+        "name": "Fenghuo_Marshal_v01"
+      },
+      "status": "success",
+      "time": "2026-12-27T16:09:43.862085+08:00",
+      "create_time": "2026-12-27T08:09:44.195Z",
+      "model_family": "smart_mesh",
+      "model_ids": [],
+      "model_version": "default",
+      "task_id": "01a2b68c-65bb-7ad1-9d72-9efe2f0a02fd",
+      "task_type": "export_model",
+      "update_time": "2026-12-27T08:09:48.481Z",
+      "export_id": "01a2b68c-76c1-7380-a7aa-6c7a07985b05",
+      "finish_time": "2026-12-27T08:09:48.481Z"
+    },
+    "pbr-on-rig": {
+      "idempotency_key": "fh-v01-pbr-e6e0f0be3f2d544e650cefcc852d538157c66607",
+      "tool": "generate_pbr",
+      "params": {
+        "source_model_id": "01a2b68b-fbfb-72ad-bfd2-1272e931cfdc"
+      },
+      "status": "rejected_invalid_arguments",
+      "time": "2026-12-27T16:12:18.083537+08:00"
+    },
+    "pbr": {
+      "idempotency_key": "fh-v01-pbr-4dec8400b4dca0232b8a002b4e81375f5255a9b7",
+      "tool": "generate_pbr",
+      "params": {
+        "source_model_id": "01a2b688-f072-7974-b8d9-7a56718c9566"
+      },
+      "status": "success",
+      "time": "2026-12-27T16:12:46.609022+08:00",
+      "create_time": "2026-12-27T08:12:46.917Z",
+      "model_family": "smart_mesh",
+      "model_ids": [
+        "01a2b690-ac53-746e-91df-9ebe500f27a2"
+      ],
+      "model_version": "S-v1.0-20261209",
+      "task_id": "01a2b68f-2f7c-75e5-82d5-bb531d87ca20",
+      "task_type": "pbr",
+      "update_time": "2026-12-27T08:14:24.339Z",
+      "finish_time": "2026-12-27T08:14:24.339Z"
+    },
+    "pbrexport": {
+      "idempotency_key": "fh-v01-pbrexport-d04423e6095c098d53f6314e00f163f3ead0b683",
+      "tool": "export_model",
+      "params": {
+        "source_model_id": "01a2b690-ac53-746e-91df-9ebe500f27a2",
+        "format": "glb",
+        "texture_size": 4096,
+        "name": "Fenghuo_Marshal_PBR"
+      },
+      "status": "success",
+      "time": "2026-12-27T16:14:38.623367+08:00",
+      "create_time": "2026-12-27T08:14:38.975Z",
+      "model_family": "smart_mesh",
+      "model_ids": [],
+      "model_version": "default",
+      "task_id": "01a2b690-e52f-7371-879c-ce2c2eca213d",
+      "task_type": "export_model",
+      "update_time": "2026-12-27T08:14:46.157Z",
+      "export_id": "01a2b691-018c-77ff-b2d2-04c75990d320",
+      "finish_time": "2026-12-27T08:14:46.157Z"
+    }
+  },
+  "source_sha256": "da85ea93cc2fc25e7058777a68cedd091ccd9355ec51ce677b3dc4543d90e295",
+  "pbr_sha256": "b2572cf8407ffa52a4aab3439d319823ad47a8669049f1cf34499bee6ece0afb"
+}

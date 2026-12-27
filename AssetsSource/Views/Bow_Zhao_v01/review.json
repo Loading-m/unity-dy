@@ -1,0 +1,20 @@
+{
+  "subject": "Bow_Zhao_v01",
+  "verified_inputs": {
+    "front": "151f267f17adb5db9ce81c83c360b3a5d26da868901a25086849790de8316a53",
+    "left": "f36297a3b2fb996b2c2c40dcc58c56317d73994a9a01cabd4c3c139958e91178",
+    "back": "fc261f04e34ba85d9da697dc784dfe9f504bb2571412d4d61592b9b764992b28",
+    "right": "d958e817f28266bf345ffbcce5c14beb91273c01db39c20f8dff0d64be69d5af"
+  },
+  "source": "ImageGen 主视图和 Tripo Studio 同人四视图，接边处用 ImageGen 补全，统一等比对齐脚底后使用登记的 PNG，保留官方原图。",
+  "png_sha256": {
+    "front": "151f267f17adb5db9ce81c83c360b3a5d26da868901a25086849790de8316a53",
+    "left": "f36297a3b2fb996b2c2c40dcc58c56317d73994a9a01cabd4c3c139958e91178",
+    "back": "fc261f04e34ba85d9da697dc784dfe9f504bb2571412d4d61592b9b764992b28",
+    "right": "d958e817f28266bf345ffbcce5c14beb91273c01db39c20f8dff0d64be69d5af"
+  },
+  "reviewer": "Codex 代选",
+  "review": "赵军后排弓手，赭黄抹额、轻甲、斜襟与绑腿。左右图去除背视图中不存在的头带尾，保留同一高髻。手指与臂靠外，四向等比对齐。独立挂弓箭及箭袋。",
+  "credits_estimated": 140,
+  "decision": "按用户指定的项目技能，使用现有账户积分制作四国不同外貌和服饰的单个整装角色，分阶段验收。无代购，无额外充值。"
+}

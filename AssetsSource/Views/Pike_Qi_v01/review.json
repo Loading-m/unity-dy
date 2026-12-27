@@ -1,0 +1,20 @@
+{
+  "subject": "Pike_Qi_v01",
+  "verified_inputs": {
+    "front": "659c0ede41e6b6c51bb16a98c208dead4e1922058d8db125f5e0df345c335d0e",
+    "left": "14d3d31f47c6774f14d93d5afa238ed3771fe2ccf7e69cebce6c10cf87472b12",
+    "back": "57f18bddfbdb550be5315d56147ad19998460844f3b76068a2815c1a4c127479",
+    "right": "6858c992a0bd4278219f5b5062f74e7e1c4e8712ff5907135301ea3051a64776"
+  },
+  "source": "ImageGen 主视图和 Tripo Studio 同人四视图，接边处用 ImageGen 补全，统一等比对齐脚底后使用登记的 PNG，保留官方原图。",
+  "png_sha256": {
+    "front": "659c0ede41e6b6c51bb16a98c208dead4e1922058d8db125f5e0df345c335d0e",
+    "left": "14d3d31f47c6774f14d93d5afa238ed3771fe2ccf7e69cebce6c10cf87472b12",
+    "back": "57f18bddfbdb550be5315d56147ad19998460844f3b76068a2815c1a4c127479",
+    "right": "6858c992a0bd4278219f5b5062f74e7e1c4e8712ff5907135301ea3051a64776"
+  },
+  "reviewer": "Codex 代选",
+  "review": "齐军长枪步骑，绿巾、铜甲和小髻，已修右侧束发和靴底。四向无文字无投影，腰手分离、双脚分离，短开衩衣摆，后续复核双手枪柄及坐姿。",
+  "credits_estimated": 140,
+  "decision": "按用户指定的项目技能，使用现有账户积分制作四国不同外貌和服饰的单个整装角色，分阶段验收。无代购，无额外充值。"
+}

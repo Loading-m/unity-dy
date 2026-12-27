@@ -1,0 +1,53 @@
+#!/bin/bash
+# Project-local, offline analysis only. The only network install step is "install".
+set -euo pipefail
+here="$(cd "$(dirname "$0")" && pwd)"
+home="${FENGHUO_CHARPIPE_HOME:-$HOME/.local/share/fenghuo/charpipe}"
+url=https://github.com/bakboem/ai-3d-character-pipeline.git
+pin=31d424bb0bc494753d91d849c9e3ebe79ef2d50b
+usage(){ echo "Usage: $0 install | doctor | demo | test | views DIR | plan ID DIR | check RAW.glb" >&2; exit 2; }
+[[ $# -gt 0 ]] || usage
+node -e 'const [major,minor]=process.versions.node.split(".").map(Number);if(major<22||(major===22&&minor<18)) {console.error("Use Node.js 22.18+ for the TypeScript dry run.");process.exit(1)}'
+if [[ "$1" == install && ! -e "$home" ]]; then
+    mkdir -p "$(dirname "$home")"
+    git init --quiet "$home"
+    git -C "$home" remote add origin "$url"
+    git -C "$home" -c core.hooksPath=/dev/null fetch --depth 1 origin "$pin"
+    git -C "$home" -c core.hooksPath=/dev/null checkout --detach --quiet "$pin"
+fi
+if [[ ! -d "$home/.git" || "$(git -C "$home" rev-parse HEAD)" != "$pin" ]]; then
+    echo "Missing or unexpected Charpipe revision. Run $0 install in a fresh FENGHUO_CHARPIPE_HOME." >&2
+    exit 1
+fi
+if ! git -C "$home" diff --quiet HEAD --; then
+    echo "Charpipe tracked files differ from $pin. Inspect with git diff HEAD before running." >&2
+    exit 1
+fi
+unset CHARPIPE_CONFIG CHARPIPE_CONCEPT_CMD CHARPIPE_MCP_CMD
+export CHARPIPE_CONCEPT_ENGINE=codex CHARPIPE_MCP_RUNNER=codex
+upstream(){ (cd "$home" && node bin/charpipe.mjs "$@"); }
+views(){ node "$here/views.cjs" "$home" "$1"; }
+case "$1" in
+    install) [[ $# == 1 ]] || usage; (cd "$home" && npm ci --ignore-scripts --no-fund --no-audit && node -e 'require("sharp")');;
+    doctor) [[ $# == 1 ]] || usage; upstream doctor;;
+    test) [[ $# == 1 ]] || usage; (cd "$home" && npm test --ignore-scripts);;
+    demo)
+        [[ $# == 1 ]] || usage
+        # Strip the upstream final paid invocation suggestion and historical price estimates.
+        upstream demo | sed -e '/Estimated fee:/d' -e '/^\[Step 4/,$d'
+        views "$home/examples/sample-character"
+        echo 'Local demo passed. No model was generated.';;
+    views) [[ $# == 2 ]] || usage; views "$2";;
+    plan)
+        [[ $# == 3 && "$2" =~ ^[A-Za-z0-9][A-Za-z0-9_-]*$ ]] || usage
+        inputs="$(cd "$3" && pwd)"
+        views "$inputs"
+        upstream tripo mcp --name "$2" --input-dir "$inputs" --out-dir "$home/workspace/tripo/$2" \
+            --family smart_mesh --model-version Nexus-v2.0-20260801 --texture-quality detailed \
+            --face-limit 20000 --runner codex | sed -e '/Estimated fee:/d' -e '/Dry run only/d'
+        echo 'Dry run only. Check current official Studio MCP schema and quote before any generation.';;
+    check)
+        [[ $# == 2 && -f "$2" && "$2" == *.glb ]] || usage
+        python3 "$home/stage2-tripo/check_glb.py" --max-tris 22000 -- "$2";;
+    *) usage;;
+esac

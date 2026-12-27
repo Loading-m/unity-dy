@@ -1,0 +1,20 @@
+{
+  "subject": "Marshal_Chu_v01",
+  "verified_inputs": {
+    "front": "9faad6b7de58e9dc70cc3ea9f0e390dce375545cac7edaa50c448048434b3c11",
+    "left": "ac53f0a15084bed416a53639c3210752428cc78a8042bae0bb6cd183148c3be1",
+    "back": "faf4b04e2974db9e24f818f3a41e00c0d12114c7765f99158d997b9f1a2f0cbd",
+    "right": "1ba69a283b8268bb25267bb3d64e3cc991207a08a24cf54a307f79be8d27581a"
+  },
+  "source": "ImageGen 主视图和 Tripo Studio 同人四视图，接边处用 ImageGen 补全，统一等比对齐脚底后使用登记的 PNG，保留官方原图。",
+  "png_sha256": {
+    "front": "9faad6b7de58e9dc70cc3ea9f0e390dce375545cac7edaa50c448048434b3c11",
+    "left": "ac53f0a15084bed416a53639c3210752428cc78a8042bae0bb6cd183148c3be1",
+    "back": "faf4b04e2974db9e24f818f3a41e00c0d12114c7765f99158d997b9f1a2f0cbd",
+    "right": "1ba69a283b8268bb25267bb3d64e3cc991207a08a24cf54a307f79be8d27581a"
+  },
+  "reviewer": "Codex 代选",
+  "review": "楚军主将，朱袖女将，发髻、发束与肩甲方向相符。右侧靴尖贴边已补底复核，四图脚底误差≤1px，双臂与腰分离。整身空拳，挂独立马枪与披风，手后续校握位。",
+  "credits_estimated": 145,
+  "decision": "按用户指定的项目技能，使用现有账户积分制作四国不同外貌和服饰的单个整装角色，分阶段验收。无代购，无额外充值。"
+}

@@ -1,0 +1,52 @@
+{
+  "item": "Warhorse_v01",
+  "stage": "concept",
+  "reason": "新栗色具装战马替换旧马，四足与独立骑手分开。",
+  "captured": "2026-12-27T08:18:19.483271+00:00",
+  "sha256": {
+    "AssetsSource/Views/Warhorse_v01/back.png": "28e4d5bfe8ce0bde06076e614df1af1fdc7b4a3a93851dadedf57eeb51a87881",
+    "AssetsSource/Views/Warhorse_v01/front.png": "46e60e1819d44cf809d2189e7379ca3494afef6331bd87e76022613be05dd9c4",
+    "AssetsSource/Views/Warhorse_v01/left.png": "b554dd1ce8bf5bcb0d9ce8588ddac7638a0c66649966bfb3af8543cf286c78a4",
+    "AssetsSource/Views/Warhorse_v01/prompt.txt": "3cc470e1f67e025c040ce473d81cddcc977031aa9d11e567ab50f6c7dbca3664",
+    "AssetsSource/Views/Warhorse_v01/right.png": "99706fc0a819d9738a77daf8686763de8754d9668175de510a350c3c5e831284",
+    "AssetsSource/Views/Warhorse_v01/turnaround.png": "628cfdca634a75ab9e10db6c007c240884836997e041f807520a588e30a2db1f",
+    "AssetsSource/Views/Warhorse_v01/views.json": "3d56e8c42512ada2441185cac77d70776abff4acb9b29358f26fd13d65447078"
+  },
+  "tools": {
+    "art": "OpenAI imagegen",
+    "preflight": "charpipe views"
+  },
+  "parameters": {
+    "family": "smart_mesh",
+    "model_version": "Nexus-v2.0-20260801",
+    "quad": false,
+    "texture_quality": "detailed",
+    "topology": "quadruped"
+  },
+  "source_rights": [
+    "内置 imagegen 原创图"
+  ],
+  "tasks": [],
+  "cost": {
+    "unit": "Tripo credits",
+    "estimate": 140,
+    "actual": 0,
+    "scope": "local artwork only"
+  },
+  "technical": {
+    "status": "local-preflight-passed",
+    "results": [
+      "朝向正确，四蹄完整，坐垫与马镫可见，尾巴离地，马嘴附近无悬空缰绳。四视图侧面存在腿部部分遮挡，需核对成模四肢。"
+    ]
+  },
+  "decision": {
+    "status": "ai-recommended",
+    "alternatives": [],
+    "recommendation": "选用栗色青铜胸甲鞍马，头部白斑便于对齐。",
+    "owner": "",
+    "scope": "",
+    "basis": "",
+    "date": ""
+  },
+  "next_step": "仅此马四方向构成一个模型，独立四足绑骨。"
+}

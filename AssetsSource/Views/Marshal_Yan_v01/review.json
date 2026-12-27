@@ -1,0 +1,20 @@
+{
+  "subject": "Marshal_Yan_v01",
+  "verified_inputs": {
+    "front": "63da55169840171093ba2e3055dbdefc4b5d893a3ebb9504e2702037467e9a88",
+    "left": "0f5bb976ae5eccb177cf3c348e77c34943b25d421ce93d0ac500a8f1b8156eae",
+    "back": "cc1e43fc7e763a626bed3fb0dac4c55828497f97f401ac718ff06b466dccdc2a",
+    "right": "b656ecd0b248a190a8e8041671d2f6075ffbaa15b6e23b54c15db125d43be805"
+  },
+  "source": "ImageGen 主视图和 Tripo Studio 同人四视图，接边处用 ImageGen 补全，统一等比对齐脚底后使用登记的 PNG，保留官方原图。",
+  "png_sha256": {
+    "front": "63da55169840171093ba2e3055dbdefc4b5d893a3ebb9504e2702037467e9a88",
+    "left": "0f5bb976ae5eccb177cf3c348e77c34943b25d421ce93d0ac500a8f1b8156eae",
+    "back": "cc1e43fc7e763a626bed3fb0dac4c55828497f97f401ac718ff06b466dccdc2a",
+    "right": "b656ecd0b248a190a8e8041671d2f6075ffbaa15b6e23b54c15db125d43be805"
+  },
+  "reviewer": "Codex 代选",
+  "review": "燕军主将，银盔老将，毛领、靛蓝盔缨、白须和两肩重甲相符，左右靴底补齐、身高误差1px，拳腕留有活动量。整身不带武器，后续挂独立马枪与披风。",
+  "credits_estimated": 145,
+  "decision": "按用户指定的项目技能，使用现有账户积分制作四国不同外貌和服饰的单个整装角色，分阶段验收。无代购，无额外充值。"
+}

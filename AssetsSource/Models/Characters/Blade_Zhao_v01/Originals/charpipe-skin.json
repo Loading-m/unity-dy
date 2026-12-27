@@ -1,0 +1,15 @@
+{
+  "file": "AssetsSource/Models/Characters/Blade_Zhao_v01/Blade_Skin.glb",
+  "sha256": "ce5f0210b71731e0578339dd0d5ccf6b2ea29846699d1b90b43d3514b666acab",
+  "meshes": 1,
+  "bones": 65,
+  "mixamorig_prefix": true,
+  "main_bones_missing": [],
+  "triangles": 19360,
+  "max_triangles": 22000,
+  "baseColorTexture": true,
+  "normalTexture": false,
+  "animations": 0,
+  "images": 1,
+  "pass": true
+}

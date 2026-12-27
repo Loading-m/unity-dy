@@ -1,0 +1,18 @@
+{
+  "file": "AssetsSource/Models/Characters/Bow_Yan_v01/Bow_Skin.glb",
+  "sha256": "6737d55103092eaca2e78d4c8c06e975f6388fe14fa78a356f08e31909139db1",
+  "meshes": 1,
+  "bones": 65,
+  "mixamorig_prefix": true,
+  "main_bones_missing": [],
+  "triangles": 20020,
+  "max_triangles": 22000,
+  "baseColorTexture": true,
+  "normalTexture": false,
+  "animations": 0,
+  "images": 1,
+  "pass": true,
+  "upstreamStudio": "AssetsSource/Models/Characters/Bow_Yan_v01/Bow_Source.glb",
+  "upstream_sha256": "57f3b0fb638fae51021b131770d4b094705bb5fd0fd878c5cadda5651b4b2224",
+  "neutral_audit_sha256": "a2d0d72ccbae2f7ad531710939d428748418d33d953ddbe32896ca93c4bd16b5"
+}

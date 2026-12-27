@@ -1,0 +1,78 @@
+{
+  "views": {
+    "front": "46e60e1819d44cf809d2189e7379ca3494afef6331bd87e76022613be05dd9c4",
+    "left": "b554dd1ce8bf5bcb0d9ce8588ddac7638a0c66649966bfb3af8543cf286c78a4",
+    "back": "28e4d5bfe8ce0bde06076e614df1af1fdc7b4a3a93851dadedf57eeb51a87881",
+    "right": "99706fc0a819d9738a77daf8686763de8754d9668175de510a350c3c5e831284"
+  },
+  "recipe": "Warhorse_v01",
+  "estimate": 140,
+  "tasks": {
+    "generate": {
+      "idempotency_key": "warhorse-v01-generate-ac476cfeb6261bb2216db382e8bfd280f49cf269",
+      "tool": "multiview_to_model",
+      "params": {
+        "family": "smart_mesh",
+        "model_version": "Nexus-v2.0-20260801",
+        "quad": false,
+        "face_limit": 20000,
+        "texture": true,
+        "texture_quality": "detailed"
+      },
+      "status": "success",
+      "time": "2026-12-27T16:18:33.986661+08:00",
+      "create_time": "2026-12-27T08:18:36.099Z",
+      "model_family": "smart_mesh",
+      "model_ids": [
+        "01a2b695-7da4-7ea0-8dd6-0c21407edc39"
+      ],
+      "model_version": "Nexus-v2.0-20260801",
+      "task_id": "01a2b694-7c9a-79a7-9d6d-637aa09e204e",
+      "task_type": "multiview_to_model",
+      "update_time": "2026-12-27T08:19:40.069Z",
+      "finish_time": "2026-12-27T08:19:40.069Z"
+    },
+    "rig": {
+      "idempotency_key": "warhorse-v01-rig-010e56dd25580483d0867cb62da983c021415fac",
+      "tool": "rig_model",
+      "params": {
+        "source_model_id": "01a2b695-7da4-7ea0-8dd6-0c21407edc39",
+        "topology": "quadruped"
+      },
+      "status": "success",
+      "time": "2026-12-27T16:19:46.245564+08:00",
+      "create_time": "2026-12-27T08:19:46.55Z",
+      "model_family": "smart_mesh",
+      "model_ids": [
+        "01a2b695-d40d-7696-859a-8974cc956d0a"
+      ],
+      "model_version": "v3.0-20260909",
+      "task_id": "01a2b695-96a8-7f15-b6b2-23b463bb62ed",
+      "task_type": "rig_model",
+      "update_time": "2026-12-27T08:20:02.189Z",
+      "finish_time": "2026-12-27T08:20:02.189Z"
+    },
+    "export": {
+      "idempotency_key": "warhorse-v01-export-277522fcd8f2fa9d35ad1b0f2f0bcfa36ab53fc7",
+      "tool": "export_model",
+      "params": {
+        "source_model_id": "01a2b695-d40d-7696-859a-8974cc956d0a",
+        "format": "glb",
+        "texture_size": 4096,
+        "name": "Fenghuo_Warhorse_v01"
+      },
+      "status": "success",
+      "time": "2026-12-27T16:20:13.292264+08:00",
+      "create_time": "2026-12-27T08:20:13.608Z",
+      "model_family": "smart_mesh",
+      "model_ids": [],
+      "model_version": "default",
+      "task_id": "01a2b696-0061-7384-be1d-514a3a6b6561",
+      "task_type": "export_model",
+      "update_time": "2026-12-27T08:20:17.313Z",
+      "export_id": "01a2b696-0f21-7498-826d-711e569470d5",
+      "finish_time": "2026-12-27T08:20:17.313Z"
+    }
+  },
+  "source_sha256": "2f8fa478f7d21d548c2a5f42743787365f71b2127570cc48ef81a2e0975ab4b4"
+}

@@ -1,0 +1,20 @@
+{
+  "subject": "Blade_Qi_v01",
+  "verified_inputs": {
+    "front": "6ca4c947fae0abb6fb76db629b6568b48111a5bd223a9bf28fb7ee6765058681",
+    "left": "1ba86def09bedc7fe59061f955cd5f1fa304dc81ad707af90314b5292fafbffb",
+    "back": "5ce96bcbc787dc21947c37aa7e6b868954836174499d7b78610468b4444e2cca",
+    "right": "6358b44cf78401487527e00fc5417b9b05d61d1d83f10b219507a8c8b261fc69"
+  },
+  "source": "ImageGen 主视图和 Tripo Studio 同人四视图，原件上传。PNG 与原图逐像素比对，仅用于 Charpipe 预检。",
+  "png_sha256": {
+    "front": "a7dc8534ccb731db1570d44d33ea4b9dab50bd78e5b976ea687bcbd0765f2f91",
+    "left": "affca9431eb822a3cdfa41385bc283ee577bd8ba02fd71e0e921f48b71bb9fa0",
+    "back": "f16eff5fffa3843f0fa84c3f4a23fdd0d9495edd99e9794e4c403a3c86f85010",
+    "right": "58fc2d967c7e62b3ca1623be3291188dec77449c2ff1a9f0fefc2b56518bfa90"
+  },
+  "reviewer": "Codex 代选",
+  "review": "齐军刀盾兵，浅绿衫、铜甲盔缨、护膝同一人，拳形与臂内侧留空，手臂与裙摆独立，四向鞋底无裁切。使用独立刀盾，检查膝部与握盾。",
+  "credits_estimated": 140,
+  "decision": "按用户指定的项目技能，使用现有账户积分制作四国不同外貌和服饰的单个整装角色，分阶段验收。无代购，无额外充值。"
+}

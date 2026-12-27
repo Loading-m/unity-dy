@@ -1,0 +1,21 @@
+{
+  "subject": "Command_v01",
+  "source": "ImageGen / owned original military pavilion, one four-view reference set",
+  "reviewer": "Codex 代选",
+  "verified_inputs": {
+    "front": "d280f4a3b35f4617a639d4adc2d883d058c7e72474382fc22c79258869795ec4",
+    "left": "ba8bbdaf9f9ae85c62221ce0b7f5e923b2765bd032edc4b67e5ab1ae2a6ef373",
+    "back": "642abafc4a379efbbce5dfa06b741d06ae2353775fa6b12a01e48295bdcdf712",
+    "right": "fa7e874864d0dd9500636158d948af83d554273ad075f3da60b77d2ab0ee1fdd"
+  },
+  "input_files": {
+    "front": "front.png",
+    "left": "left.png",
+    "back": "back.png",
+    "right": "right.png"
+  },
+  "review": "中军。前面仅一处掀帘，侧面门帘边分别在左、右。后墙闭合。靛青分片布、暗铜兽首、四檐及木柱吻合，无图文。",
+  "checks": "charpipe views and dry-run. Only unscaled white canvas margins added, RGB identical. Static prop without rig. P2, detailed texture, PBR and triangles.",
+  "reserved_rule": "only the approved existing Studio balance, no purchase",
+  "estimated": 125
+}

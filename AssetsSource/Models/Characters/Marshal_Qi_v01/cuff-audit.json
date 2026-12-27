@@ -1,0 +1,60 @@
+{
+  "tag": "Marshal_Qi_v01",
+  "source": "392aacb219c7c0760ec1e5322dbe9ae9f17ac0c39395631000deac6dcd951d0e",
+  "stage3": "90b24bd683fac06144957beb923abaa10c56ed4d8f85291c2197b245a32a73f4",
+  "after": "a6d8c179528ac4674f95aabba593a9e1a6875134284903bfc2b294c33f7b9cdc",
+  "reviewedPanels": {
+    "right split green skirt": {
+      "triangles": 260,
+      "vertices": 162,
+      "corrected": 162,
+      "beforeMax": 0.563954,
+      "afterMax": 0
+    },
+    "left split green skirt": {
+      "triangles": 260,
+      "vertices": 162,
+      "corrected": 95,
+      "beforeMax": 0.154619,
+      "afterMax": 0
+    }
+  },
+  "beforeReview": [
+    {
+      "triangles": 260,
+      "vertices": 162,
+      "mixed": 97,
+      "maximum": 0.56395,
+      "bounds": [
+        [
+          -0.14916999638080597,
+          0.3696291446685791,
+          -0.09741213917732239
+        ],
+        [
+          -0.01831233687698841,
+          0.5683594346046448,
+          0.0817871168255806
+        ]
+      ]
+    },
+    {
+      "triangles": 260,
+      "vertices": 162,
+      "mixed": 10,
+      "maximum": 0.15462,
+      "bounds": [
+        [
+          0.018310392275452614,
+          0.3696289360523224,
+          -0.09741213917732239
+        ],
+        [
+          0.14917029440402985,
+          0.5683596730232239,
+          0.0817871019244194
+        ]
+      ]
+    }
+  ]
+}

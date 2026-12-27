@@ -1,0 +1,15 @@
+{
+  "file": "AssetsSource/Models/Characters/Pike_Qi_v01/Pike_Source.glb",
+  "sha256": "5c6b6e03f7c428fb1abf45fc5dff065399220db61bdcf6146b13695e428104a5",
+  "meshes": 1,
+  "bones": 65,
+  "mixamorig_prefix": true,
+  "main_bones_missing": [],
+  "triangles": 18104,
+  "max_triangles": 22000,
+  "baseColorTexture": true,
+  "normalTexture": false,
+  "animations": 0,
+  "images": 1,
+  "pass": true
+}

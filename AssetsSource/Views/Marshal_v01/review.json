@@ -1,0 +1,53 @@
+{
+  "item": "Marshal_v01",
+  "stage": "concept",
+  "reason": "原案只有单面，需统一握孔、发束与分段护甲，先做一个礼物骑将",
+  "captured": "2026-12-27T07:40:33.451786+00:00",
+  "sha256": {
+    "AssetsSource/Views/Marshal_v01/back.png": "b1b749c906281a79b6aee3f41ec722c0a157430ab8099d549f2f15be54d2954b",
+    "AssetsSource/Views/Marshal_v01/front.png": "04e5b8c5c95e08f0903a690792ab7f9b10b4d5ed460935948f910a38bfe45c88",
+    "AssetsSource/Views/Marshal_v01/left.png": "6453ec59983247ffe6ff71491adc75eb67b828fd3dbc762b70455a5fef281cf0",
+    "AssetsSource/Views/Marshal_v01/right.png": "5bea6bff18ba82cb9b0e9f9be0dbe8f57d2424125c6afd7a9f9182a5ac9cf1e2",
+    "AssetsSource/Views/Marshal_v01/turnaround.png": "b4ca4dca1a6ae19374c59bd3c605d96ad33fa8937160b64c4b26af91730fd80a",
+    "Build/Verification/Workflow/marshal-plan.txt": "492d4bc3d36e3a3c4e539a69745864d25bdc237b2ea32fb7dcc9c48ee2b8d4c6",
+    "Build/Verification/Workflow/views.json": "8806a4d3be9f08223e2eb7da61b35ac6a3137f37bb9b49bb6c8086513be8fab0"
+  },
+  "tools": {
+    "design": "内置 imagegen",
+    "extraction": "ffmpeg crop 500×778，x=18/518/1022/1520",
+    "validation": "Tools/Charpipe 31d424b，本地预检"
+  },
+  "parameters": {
+    "prompt": "Create ONE exquisite orthographic game-character TURNAROUND SHEET. Extra-wide horizontal 2.6:1 composition, high resolution. Exactly FOUR matching full-length, same-scale renders of the exact same original Chinese ancient fantasy adult male mounted field marshal. Four EQUAL-width vertical cells on a seamless pure white background, no borders, no text, no type or logos of any kind. Centers at 12.5%, 37.5%, 62.5%, 87.5% of canvas, perfectly aligned crown and boot heights, at least a little empty white space on all sides of EACH figure. Left-to-right strictly: perfectly straight FRONT view with face looking straight at viewer, perfect 90 degree profile looking LEFT, perfectly straight BACK view with back of head and back armor, perfect 90 degree profile looking RIGHT. Neutral character modeling A-pose in EVERY view: symmetrical arms extending about 32 degrees out and downward, fully separated from torso, wrists straight, natural bare hands curled in a relaxed hollow grip around an imaginary 3cm pole, thumbs correctly over fingers and visible negative bore through fist in side profile, hands empty. Feet hip-width apart, straight knees and soles on same baseline. No cape, no trailing ribbons, no weapon, no mount. Dramatic but plausible idealized semi-realistic Chinese historical MMORPG look, finely sculpted hand-painted PBR finish, rich but believable material variation. Striking adult East Asian male of 34, weathered honey olive skin, high cheekbones, defined narrow dark brows and calm fierce dark eyes, strong angular jaw, no beard. Silky silver-white hair fully tied high into thick bound tail descending centrally on his back just to upper shoulder blades, under a flared angular dark aubergine and antique gold court war crown with three raised lobes, gold filigree, small central purple cabochon. Exquisite sculpted dragon-head pauldrons in aged gold, articulated small overlapping shoulder plates stop above the elbow, purple brocade sleeves, exposed flexible elbow folds, tapered ornate bracers. Layered warm gold fish-scale lamellar breastplate with small sculpted mask boss over plum leather, dark purple edging, narrow silk ivory crossed collar, embossed gold guardian belt buckle, athletic tapered waist. Split ivory brocade panel skirt with thin gold border over short segmented bronze tassets separate at hips ending well above knees, visible dark plum trousers, ornate bronze fitted knee greaves and old brown leather boots. Back includes functional leather cross straps over scaled back plate and two small cloak anchors. Each element physically identical from all four directions. Readable silhouette, natural anatomy eight heads tall, beautifully detailed face, restrained highlights, diffuse studio light, no cast shadows, no floor, no occlusion between panels, white margins. Highest fidelity usable for 3D reconstruction. NO front face on back view. No extra portraits, no extra poses.",
+    "tripo_plan": "仅计划。smart_mesh / Nexus-v2.0-20260801 / 20000 / quad=false / detailed / biped, mixamo"
+  },
+  "source_rights": [
+    "本轮原创新稿，未使用第三方仓库的演示素材。武器与披风独立。"
+  ],
+  "tasks": [],
+  "cost": {
+    "estimate": 140,
+    "authorized_limit": null,
+    "actual": 0,
+    "scope": "Tripo 单件，仅参考，未上传，无支出。无充值授权。"
+  },
+  "technical": {
+    "status": "local-preflight-passed",
+    "results": [
+      "4 张独立的同尺寸 PNG，主体高度 756–758 px，无截边。",
+      "正背面有握孔，束发位于后背中间，肘部为软袖，手甲与肩甲分开。",
+      "待复核两侧拳心方向、背面拇指和披风领口，3D 中必须另验通孔与发尾避让。"
+    ],
+    "failed_attempts": []
+  },
+  "decision": {
+    "status": "delegated-sample",
+    "alternatives": [],
+    "recommendation": "以整身穿甲、白发紫金、独立长枪为单件候选。",
+    "owner": "用户委托 AI 检查并代选首件",
+    "scope": "单件此四视图送 Tripo、生成、绑骨、导出。未授权订阅、加购或扩批。",
+    "basis": "用户明确，确认没问题可以送去 Tripo，接下来委托处理。首件最终实机验收另计。",
+    "date": "2026-12-27"
+  },
+  "next_step": "当前免费版不开放官方 MCP P2，且账户明确仅非商用。用户自行开通有权限的套餐后，核实私有、P2 和导出资格，再传本件四个独立 PNG，禁止用旧方案。"
+}

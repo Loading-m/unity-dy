@@ -1,0 +1,73 @@
+{
+  "recipe": "East_v01",
+  "concept_sha256": "df4bf23f6654e447809c9f096c7c47dc3eb45c946b6afbdf72dcac6fa0488589",
+  "tasks": {
+    "generate": {
+      "idempotency_key": "fenghuo-camps-East_v01-generate-c0ea66f95042ef44244b8351dc273c53",
+      "tool": "multiview_to_model",
+      "params": {
+        "family": "smart_mesh",
+        "model_version": "Nexus-v2.0-20260801",
+        "face_limit": 24000,
+        "quad": false,
+        "texture": true,
+        "texture_quality": "detailed",
+        "pbr": true
+      },
+      "status": "success",
+      "time": "2026-12-27T22:37:59.294941+08:00",
+      "create_time": "2026-12-27T14:38:00.953Z",
+      "model_family": "smart_mesh",
+      "model_ids": [
+        "01a2b7f1-70d7-74a9-b046-af5ac7aab832"
+      ],
+      "model_version": "Nexus-v2.0-20260801",
+      "task_id": "01a2b7ef-dbef-7f00-a620-3169d57d7e7a",
+      "task_type": "multiview_to_model",
+      "update_time": "2026-12-27T14:39:43.319Z",
+      "finish_time": "2026-12-27T14:39:43.319Z"
+    },
+    "export": {
+      "idempotency_key": "fenghuo-camps-East_v01-export-ecd0829ff8afeb2d62025f926d7f2aca",
+      "tool": "export_model",
+      "params": {
+        "source_model_id": "01a2b7f1-70d7-74a9-b046-af5ac7aab832",
+        "format": "glb",
+        "texture_size": 4096,
+        "name": "Fenghuo_East_v01"
+      },
+      "status": "success",
+      "time": "2026-12-27T22:40:07.001526+08:00",
+      "create_time": "2026-12-27T14:40:07.382Z",
+      "model_family": "smart_mesh",
+      "model_ids": [],
+      "model_version": "default",
+      "task_id": "01a2b7f1-ce93-7b44-b682-b6d6d6de8409",
+      "task_type": "export_model",
+      "update_time": "2026-12-27T14:40:13.796Z",
+      "export_id": "01a2b7f1-e7e4-7577-85d2-ef1bf9e4ae36",
+      "finish_time": "2026-12-27T14:40:13.796Z"
+    }
+  },
+  "views": {
+    "front": {
+      "file": "front.png",
+      "sha256": "3cb38d7bc8da340943a9d4a3e03a65f2dbbfda590cfa079fdeeef93304b81427"
+    },
+    "left": {
+      "file": "left.png",
+      "sha256": "986dab2bc4a47341cf53119621664c6e6ee58e14b52cac13a1282442c1a5bc86"
+    },
+    "back": {
+      "file": "back.png",
+      "sha256": "ec9eb4d4cb773ea8509304a9d049211948aa7715512c5e612f646bbb335607b9"
+    },
+    "right": {
+      "file": "right.png",
+      "sha256": "8edf534ba3526599f7f1d10baa9faf04e9522eb26abbb06d27140e292196a45f"
+    }
+  },
+  "studio_points_before": 2745,
+  "input_revision": 1,
+  "model_sha256": "7668ffa4106a792c27525cf94b69aee2cfc58493dffa3741eb4665ee6a4eb5a4"
+}

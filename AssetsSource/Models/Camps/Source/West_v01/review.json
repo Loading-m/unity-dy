@@ -1,0 +1,21 @@
+{
+  "subject": "West_v01",
+  "source": "ImageGen / owned original military pavilion, one four-view reference set",
+  "reviewer": "Codex 代选",
+  "verified_inputs": {
+    "front": "bd1bdec4e42eac393da12e9224cf109b79044220c8f5867aea9642dd05bd3382",
+    "left": "e4dac63c4ad370d170ec6f028b544ece72d293d4ae7897902af48c92e213de27",
+    "back": "d29765f20f565710d0c5ee7b63516e2786c391cae97bf47f8c5976394c883e6b",
+    "right": "dcb517bbde86c125f598429ae874e38874ca50d1935a2cdfb1034099ff130052"
+  },
+  "input_files": {
+    "front": "front.png",
+    "left": "left.png",
+    "back": "back.png",
+    "right": "right.png"
+  },
+  "review": "左营弓弩帐。单顶深苔色三角脊，正门有草檐，背门封闭，侧面草檐方向相反，木脊与泥边连续。细节允许局部缝线磨痕不同。四视图分辨率及占比通过检查。",
+  "checks": "charpipe views and dry-run. Only unscaled white canvas margins added, RGB identical. Static prop without rig. P2, detailed texture, PBR and triangles.",
+  "reserved_rule": "only the approved existing Studio balance, no purchase",
+  "estimated": 125
+}

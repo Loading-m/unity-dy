@@ -1,0 +1,68 @@
+[
+  {
+    "key": "CampRight",
+    "source_slot": 0,
+    "source_name": "tripo_mat_01a2b7f1-ce93-7b44-b682-b6d6d6de8409",
+    "normal_scale": 1.0,
+    "ao_strength": 1.0,
+    "constant_metallic": null,
+    "constant_smoothness": null,
+    "source_base_factor": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "source_metal_factor": 1.0,
+    "source_roughness_factor": 1.0,
+    "alpha_mode": "OPAQUE",
+    "cutoff": 0.5,
+    "double_sided": true,
+    "maps": {
+      "Albedo": {
+        "file": "CampRight_Albedo.png",
+        "source_image": 1,
+        "source_sha256": "6c4f0670976cd3744c81b94a08441978bf9451fd39983952ac47dfcca1630324",
+        "sha256": "8833a4e00c73c6556821eb2046c9fd0cfd47c75f59e70af4a55d5244d0adc05d",
+        "size": [
+          4096,
+          4096
+        ],
+        "srgb": true,
+        "max_channel_error": 0.0,
+        "albedo_rgb_mean": [
+          0.35558,
+          0.24105,
+          0.19567
+        ]
+      },
+      "Normal": {
+        "file": "CampRight_Normal.png",
+        "source_image": 0,
+        "source_sha256": "23ed969367ff84cb45838558e219cc9704ef9ce9254a11ef16b0744f1ba71cc2",
+        "sha256": "0d053e1f24ffcd5c4055a3b832fa5b7ea3d214392ad642629ca12a06d4ce190d",
+        "size": [
+          4096,
+          4096
+        ],
+        "srgb": false,
+        "max_channel_error": 0.0,
+        "normal_z_negative_percent": 0.0
+      },
+      "MetallicSmoothness": {
+        "file": "CampRight_MetallicSmoothness.png",
+        "source_image": 2,
+        "source_sha256": "6a89893ca1f86cd6778e181c2f473df1a189c09d4da89e159916135727a82602",
+        "sha256": "7ea658bae21b1787c80b8dc32fabaa521b53eebf2b8999e5f985e440d99d0b32",
+        "size": [
+          4096,
+          4096
+        ],
+        "srgb": false,
+        "max_channel_error": 1e-07,
+        "metal_mean": 0.03282,
+        "smoothness_mean": 0.09872
+      }
+    }
+  }
+]

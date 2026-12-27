@@ -1,0 +1,86 @@
+{
+  "recipe": {
+    "item": "East_v01",
+    "source": {
+      "item": "East_v01",
+      "original": "East_v01_Studio.glb",
+      "glb_sha256": "7668ffa4106a792c27525cf94b69aee2cfc58493dffa3741eb4665ee6a4eb5a4",
+      "concept_sha256": "df4bf23f6654e447809c9f096c7c47dc3eb45c946b6afbdf72dcac6fa0488589",
+      "verified_inputs": {
+        "front": {
+          "file": "front.png",
+          "sha256": "3cb38d7bc8da340943a9d4a3e03a65f2dbbfda590cfa079fdeeef93304b81427"
+        },
+        "left": {
+          "file": "left.png",
+          "sha256": "986dab2bc4a47341cf53119621664c6e6ee58e14b52cac13a1282442c1a5bc86"
+        },
+        "back": {
+          "file": "back.png",
+          "sha256": "ec9eb4d4cb773ea8509304a9d049211948aa7715512c5e612f646bbb335607b9"
+        },
+        "right": {
+          "file": "right.png",
+          "sha256": "8edf534ba3526599f7f1d10baa9faf04e9522eb26abbb06d27140e292196a45f"
+        }
+      },
+      "review_sha256": "179620791ffcbb1d3efab4538d43b693a0caa2f3db0da86225eeeade238859f0",
+      "studio_sha256": "e498332fb90650f9cdb343f606f4083f3d8c80b22d75b1392b07b91d297defc7",
+      "model_id": "01a2b7f1-70d7-74a9-b046-af5ac7aab832",
+      "export_id": "01a2b7f1-e7e4-7577-85d2-ef1bf9e4ae36",
+      "generation_task": "01a2b7ef-dbef-7f00-a620-3169d57d7e7a",
+      "export_task": "01a2b7f1-ce93-7b44-b682-b6d6d6de8409",
+      "model_key": "fenghuo-camps-East_v01-generate-c0ea66f95042ef44244b8351dc273c53",
+      "export_key": "fenghuo-camps-East_v01-export-ecd0829ff8afeb2d62025f926d7f2aca",
+      "recipe": {
+        "family": "smart_mesh",
+        "model_version": "Nexus-v2.0-20260801",
+        "face_limit": 24000,
+        "quad": false,
+        "texture": true,
+        "texture_quality": "detailed",
+        "pbr": true
+      },
+      "requested_texture_size": 4096
+    },
+    "site": [
+      "CampRight",
+      14.5,
+      44.95,
+      3.82
+    ],
+    "radius": 3.75,
+    "front": 90.0,
+    "burial": 0.032,
+    "review_note": "From_090 faces the supplies, left sacks and crates, central rolled curtain and right awning with bedrolls. Pre-burial low rim P95 .031315 m.",
+    "blender": "5.3.1",
+    "scripts": {
+      "geometry.py": "0938e37c6ed1ac4d8b8bec18034add603d34b13b8bfb6a4fce20352339d76729",
+      "pbr.py": "b6ee074b549dcf004b31f32a2bf9a3aa0104a28e3ccb93d49c069ad0d1e1a774",
+      "source_review.py": "a7d4fffc9bc76d4d7cd4cd3a3217760224ae44b70c0ec08642b704c64b226a06",
+      "tent.py": "ca0860080827430105b619b77a8e999d1680bb4e4826b09becee65b1a65896f6",
+      "views.py": "8c7693c70174892b261590b643650012b9fed7a550aa433dc3059ec48b381a58",
+      "QA/east-seat.py": "15dc3e4912a3e62d8e91f00270e63e29ccfe183c8e42e7091ee6ff53b5b2396d"
+    },
+    "seating": {
+      "archive_manifest_sha256": "94c44bd778fdd17b3ae35698eb7b52406c0ef4f5385ad0d939c619126a7aa286",
+      "base_master_sha256": "a233c172f91e6cc7379406959312914d012b2c6f2393a7fa512a8c1de01ab1b1",
+      "revision": "East entry 02, rigid moves only"
+    }
+  },
+  "files": {
+    "CampRight.blend": "5d2595b74131086d5ecdc993930f994647f305f22f6a1fc2f9fbaee251e0c6fe",
+    "CampRight.fbx": "3075e15c27162c53baa59df251ef101c58df7bb36ce82057c3751ad6a840e69b",
+    "CampRight_Albedo.png": "8833a4e00c73c6556821eb2046c9fd0cfd47c75f59e70af4a55d5244d0adc05d",
+    "CampRight_MetallicSmoothness.png": "7ea658bae21b1787c80b8dc32fabaa521b53eebf2b8999e5f985e440d99d0b32",
+    "CampRight_Normal.png": "0d053e1f24ffcd5c4055a3b832fa5b7ea3d214392ad642629ca12a06d4ce190d",
+    "Previews/Court_3x4.png": "b9909a7a624049433f0f61aaf27bc3f460819a091e659e53048487e850a25097",
+    "Previews/Entrance.png": "a105dc9a512fe4b26c1445760dbd5dd0eeef91df325af3da9d7bb4ee910d4b22",
+    "Previews/Front.png": "e632db9dabc3d161ba056b6131fadd9b3f975e6a73332c70afaac92aacee6699",
+    "Previews/Near.png": "e84765ed5d8526b6af8a061788ff6c87657a6e0f7a555d3cfd0ede207bebff3e",
+    "Previews/Portrait_3x4.png": "cda8c758f8980ea39b75801ea4346c75d01321979925e5373ec78f85b1561e67",
+    "Previews/Rear.png": "894175c6f0b8d3f65755d24cc9437467e1e43939184f2b2d102a5242d3f8e396",
+    "geometry.json": "543f3f314125b6cfbf6c704f4902ce0a68701d51545b739d436f56ae84113be6",
+    "materials.json": "301aebef302f2f23ae6bb71b18af9d0ffee9f4f046d635d2d0df34ee0f1d77aa"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "item": "Archer_v01",
+  "stage": "weapon",
+  "reason": "按用户要求把角弓、冷箭与背袋分别制作并按现有弦位和弹道长度定位",
+  "captured": "2026-12-27T08:09:21.418091+00:00",
+  "sha256": {
+    "AssetsSource/TripoReady/08_Weapon_RecurveBow.png": "829c31aef8536f03c67d1ff5456da1baeebd0f4452f8570f35d2edc2b07cab30",
+    "AssetsSource/Weapons/Archer_v01/Albedo.png": "ce9bd606d60a82a53ff2729bb60519703381cf84d26323c6daa8bc3adbe01c93",
+    "AssetsSource/Weapons/Archer_v01/Arrow.blend": "14c054713b8cdd6fa32dce29f6df4b468edea720f331a162d25552e653ae3d11",
+    "AssetsSource/Weapons/Archer_v01/Arrow.fbx": "aaf34c619be18fdd753a231e88e08ee4d4e68fda3924406a9c6a8929e512d2c7",
+    "AssetsSource/Weapons/Archer_v01/Arrow.png": "fb60b1a4f7f43d55005984bd7ab8022a806df08ebf40d630c68c6cd874459558",
+    "AssetsSource/Weapons/Archer_v01/Bow.blend": "e0e878ec67aa9235ccb601cc24859a6a18ced5ff5b4740585897510e54fdb5e6",
+    "AssetsSource/Weapons/Archer_v01/Bow.fbx": "77ddf758da64872641efbf1ff845332a542c352bd5ba0c85402b02643a1191ed",
+    "AssetsSource/Weapons/Archer_v01/Bow.png": "7c5ce22178fdfa085d8188f77e53050fa6351ca3e5dcb64141400175a3be7bb8",
+    "AssetsSource/Weapons/Archer_v01/Handle.png": "44bc3a1820ba268c9f38577060fa4dee2c505111473362931c43d389c1b8d88e",
+    "AssetsSource/Weapons/Archer_v01/Hanxing.png": "8d44196b9cf97d1c0f5d6b72a7f4127cd210f8ddb29b749e7b7e89a4a536b5f3",
+    "AssetsSource/Weapons/Archer_v01/Metallic.png": "e8df6441ca78e05e1dde447957b10071f3ccf98104d7733340b2582c625a00d9",
+    "AssetsSource/Weapons/Archer_v01/Point.png": "d486d95ab6c93489a2eb38f3963e9c23b3d8d41ff7cab1124a26779d978dec21",
+    "AssetsSource/Weapons/Archer_v01/Quiver.blend": "5e1bc05b00db78330dd1c2a20a73d6a55003618b1f97107e69cc068cb0bb288a",
+    "AssetsSource/Weapons/Archer_v01/Quiver.fbx": "e988c673aa50383dff7d2929e139328c4424b20e3699fbaa542ca89228339593",
+    "AssetsSource/Weapons/Archer_v01/Quiver.png": "31aa478d862c480c81f0c3c2ef319526f97e4f31d483797cd00dd4a75241745d",
+    "AssetsSource/Weapons/Archer_v01/README.md": "3c5aae754e41278a79305c6542d0281ba4afe387e18a8fe9abaa17670a95e368",
+    "AssetsSource/Weapons/Archer_v01/Vanes.png": "8bab76ab7765a095d3572dad36d26f18b62edfc303e882757079646290a16a3d",
+    "AssetsSource/Weapons/Archer_v01/check.py": "d0c47aa20f17a55636c7758d33af6f2e140e0d8179bb3b9d5a569c1684ebb05c",
+    "AssetsSource/Weapons/Archer_v01/checks.json": "4d1c3f2e4f2fdf21e8be8e17c9b253b09bf862d1e1c78b51482d0c7371dd46c7",
+    "AssetsSource/Weapons/Archer_v01/make.py": "4836766cdbc84305efa29b0562368b3f44eca5cf3cbce704aa088fd9f53b562b",
+    "AssetsSource/Weapons/Archer_v01/render.py": "ea49ac47eef6b8aa934bbf59d2da8d51de17109b5ba9b1c9cbbe515656ed41df"
+  },
+  "tools": {
+    "Blender": "5.3.1",
+    "build": "make.py",
+    "test": "check.py",
+    "preview": "render.py / Cycles 22 samples"
+  },
+  "parameters": {
+    "unit": "m",
+    "axes": "Blender Z up / -Y forward; target Unity Y up / +Z forward",
+    "bow_tips": [
+      [
+        0,
+        0.68,
+        -0.15
+      ],
+      [
+        0,
+        -0.68,
+        -0.15
+      ]
+    ],
+    "arrow_tip": [
+      0,
+      0,
+      0.87
+    ],
+    "quiver_mouth": [
+      0,
+      0.62,
+      0
+    ],
+    "texture": "512 RGBA x 2"
+  },
+  "source_rights": [
+    "项目内既有弓参考稿，武器和材质在本地独立制作。未用第三方示例资产，无上传。"
+  ],
+  "tasks": [],
+  "cost": {
+    "estimate": 0,
+    "authorized_limit": 0,
+    "actual": 0
+  },
+  "technical": {
+    "status": "blender-roundtrip-passed",
+    "results": [
+      {
+        "tool": "Blender 5.3.1",
+        "units": "m",
+        "up": "+Y",
+        "forward": "+Z",
+        "objects": {
+          "Bow": {
+            "vertices": 2524,
+            "triangles": 4840,
+            "closed_shells": 52,
+            "contact_islands": 1,
+            "fbx": "77ddf758da64872641efbf1ff845332a542c352bd5ba0c85402b02643a1191ed"
+          },
+          "Arrow": {
+            "vertices": 361,
+            "triangles": 678,
+            "closed_shells": 11,
+            "contact_islands": 1,
+            "fbx": "aaf34c619be18fdd753a231e88e08ee4d4e68fda3924406a9c6a8929e512d2c7"
+          },
+          "Quiver": {
+            "vertices": 3634,
+            "triangles": 6704,
+            "closed_shells": 151,
+            "contact_islands": 5,
+            "fbx": "e988c673aa50383dff7d2929e139328c4424b20e3699fbaa542ca89228339593"
+          }
+        },
+        "textures": {
+          "Albedo": "ce9bd606d60a82a53ff2729bb60519703381cf84d26323c6daa8bc3adbe01c93",
+          "Metallic": "e8df6441ca78e05e1dde447957b10071f3ccf98104d7733340b2582c625a00d9"
+        }
+      }
+    ],
+    "failed_attempts": [
+      "初版袋口环带有端面，已改为真正中空环带。首支入袋箭贴到底面，已上移 11 mm。重新检查为五个分离组。"
+    ]
+  },
+  "decision": {
+    "status": "pending",
+    "alternatives": [],
+    "recommendation": "本机观察搭箭、松弦、飞行和背袋在侧后视角的轮廓，确认再铺开。",
+    "owner": "项目用户",
+    "scope": "角弓、独立冷箭、箭袋美术及佩戴观感",
+    "basis": "用户指示冷箭、弓等单独制作 3D 并遵循项目 Skill。尚无美术验收结论。",
+    "date": ""
+  },
+  "next_step": "Unity 同步三个 FBX 和图集。回看实机背部、弓弭、手腕、搭箭和箭尖接触，核对实例化与帧耗。"
+}

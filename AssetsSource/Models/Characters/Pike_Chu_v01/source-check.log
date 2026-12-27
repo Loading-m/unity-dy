@@ -1,0 +1,15 @@
+{
+  "file": "AssetsSource/Models/Characters/Pike_Chu_v01/Pike_Source.glb",
+  "sha256": "b110b08aa6a408c7c6244e8a4784c7a493840a35908cbd62de75289cbe1386a0",
+  "meshes": 1,
+  "bones": 65,
+  "mixamorig_prefix": true,
+  "main_bones_missing": [],
+  "triangles": 19324,
+  "max_triangles": 22000,
+  "baseColorTexture": true,
+  "normalTexture": false,
+  "animations": 0,
+  "images": 1,
+  "pass": true
+}

@@ -1,0 +1,33 @@
+{
+  "tool": "Blender 5.3.1",
+  "units": "m",
+  "up": "+Y",
+  "forward": "+Z",
+  "objects": {
+    "Saber": {
+      "vertices": 1876,
+      "triangles": 3584,
+      "closed_shells": 43,
+      "contact_islands": 1,
+      "fbx": "d7f49515c1b7f6eaf8df3a0dcac8d162c1085b0c7d36faa116fd52b0a3d70f42"
+    },
+    "Shield": {
+      "vertices": 4048,
+      "triangles": 7600,
+      "closed_shells": 128,
+      "contact_islands": 1,
+      "fbx": "9259c76dc5a2c386826a01fcc3820f78060524c41feda9e33cb9a323494361dc"
+    },
+    "Pike": {
+      "vertices": 3044,
+      "triangles": 5700,
+      "closed_shells": 97,
+      "contact_islands": 1,
+      "fbx": "05dae2fed0cfa1b581b76a7ebeb6c23c85047b357daf5b540d8ce0af5ac53d62"
+    }
+  },
+  "textures": {
+    "Albedo": "19519c61929488955eed317bbb96aa7a5e4c678975f876ca90bc8288f6b760b9",
+    "Metallic": "f000f386ede57cd9351e37ad8e493f6497bc718c27946644d59a533547ba1b68"
+  }
+}

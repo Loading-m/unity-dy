@@ -1,0 +1,20 @@
+{
+  "subject": "Blade_Zhao_v01",
+  "verified_inputs": {
+    "front": "92ec8efac33ddb7d29f5cd6d33816c200222487ab559c22ba7435ad18af2170d",
+    "left": "53fee355fe2fb7cb66308fefe05ff4d0e41995f1c4483d31a591fc9b30e5e7e1",
+    "back": "2695bd4ccc4c606ce54929c5a9b0b55597b1e98d935b21b07a69e6df52c759f5",
+    "right": "19103c904630aeb8769d9c55499f5a58f1f042ec6bcc49aa08e1766afb4f3ad5"
+  },
+  "source": "ImageGen 主视图和 Tripo Studio 同人四视图，接边处用 ImageGen 补全，统一等比对齐脚底后使用登记的 PNG，保留官方原图。",
+  "png_sha256": {
+    "front": "92ec8efac33ddb7d29f5cd6d33816c200222487ab559c22ba7435ad18af2170d",
+    "left": "53fee355fe2fb7cb66308fefe05ff4d0e41995f1c4483d31a591fc9b30e5e7e1",
+    "back": "2695bd4ccc4c606ce54929c5a9b0b55597b1e98d935b21b07a69e6df52c759f5",
+    "right": "19103c904630aeb8769d9c55499f5a58f1f042ec6bcc49aa08e1766afb4f3ad5"
+  },
+  "reviewer": "Codex 代选",
+  "review": "赵军刀盾兵，明黄头缨、棕甲、橙袖、前护膝与辫盔分明。两张侧面修好靴底，缨子侧视宽度轻微不同，躯干和甲片一致，四向关节完整。配独立刀盾。",
+  "credits_estimated": 140,
+  "decision": "按用户指定的项目技能，使用现有账户积分制作四国不同外貌和服饰的单个整装角色，分阶段验收。无代购，无额外充值。"
+}

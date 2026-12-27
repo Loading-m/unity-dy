@@ -1,0 +1,175 @@
+{
+  "recipe": "Pike_Qi_v01",
+  "concept_sha256": "f1ece976c2e6a27f01e23547578edea40486885af46639e385128886e91e0764",
+  "tasks": {
+    "views": {
+      "idempotency_key": "fenghuo-nations-Pike_Qi_v01-views-2e5e53f395608468f42a55f403866008",
+      "tool": "generate_multiview_images",
+      "params": {},
+      "status": "success",
+      "time": "2026-12-28T02:35:37.370570+08:00",
+      "create_time": "2026-12-27T18:35:39.064Z",
+      "image_ids": [
+        "01a2b8c9-f5c2-7cc4-8f9d-434eaaa4ec94",
+        "01a2b8c9-f5c3-78d4-b5da-ed7670973bea",
+        "01a2b8c9-f5c4-735c-9932-3df4837301e5",
+        "01a2b8c9-f5c4-7d95-8e6e-740cb87d0963"
+      ],
+      "task_id": "01a2b8c9-6be3-7481-94e5-c66c839c77ce",
+      "task_type": "generate_multiview_images",
+      "update_time": "2026-12-27T18:36:13.126Z",
+      "finish_time": "2026-12-27T18:36:13.126Z"
+    },
+    "generate": {
+      "idempotency_key": "fenghuo-nations-Pike_Qi_v01-generate-bbb88462712badf8b21dd18805229777",
+      "tool": "multiview_to_model",
+      "params": {
+        "family": "smart_mesh",
+        "model_version": "Nexus-v2.0-20260801",
+        "face_limit": 20000,
+        "quad": false,
+        "texture": true,
+        "texture_quality": "detailed",
+        "pbr": false
+      },
+      "status": "success",
+      "time": "2026-12-28T02:42:47.554459+08:00",
+      "create_time": "2026-12-27T18:42:49.228Z",
+      "model_family": "smart_mesh",
+      "model_ids": [
+        "01a2b8d1-1818-7688-95a3-d3c1b82b9a5c"
+      ],
+      "model_version": "Nexus-v2.0-20260801",
+      "task_id": "01a2b8cf-fc53-73bb-a3ba-ea57c11901ef",
+      "task_type": "multiview_to_model",
+      "update_time": "2026-12-27T18:44:00.664Z",
+      "finish_time": "2026-12-27T18:44:00.664Z"
+    },
+    "export-base": {
+      "idempotency_key": "fenghuo-nations-Pike_Qi_v01-export-base-dc6d7b4178216ebf8087a57db834f759",
+      "tool": "export_model",
+      "params": {
+        "source_model_id": "01a2b8d1-1818-7688-95a3-d3c1b82b9a5c",
+        "format": "glb",
+        "texture_size": 4096,
+        "name": "Fenghuo_Pike_Qi_v01_PBR"
+      },
+      "status": "success",
+      "time": "2026-12-28T02:44:05.896073+08:00",
+      "create_time": "2026-12-27T18:44:06.368Z",
+      "model_family": "smart_mesh",
+      "model_ids": [],
+      "model_version": "default",
+      "task_id": "01a2b8d1-2e17-7be1-bcd6-01be2958da98",
+      "task_type": "export_model",
+      "update_time": "2026-12-27T18:44:23.894Z",
+      "export_id": "01a2b8d1-72d6-7367-89cf-500d63e96a45",
+      "finish_time": "2026-12-27T18:44:23.894Z"
+    },
+    "rig": {
+      "idempotency_key": "fenghuo-nations-Pike_Qi_v01-rig-847dd4c3836fc02d5fb5cc1ca742f757",
+      "tool": "rig_model",
+      "params": {
+        "source_model_id": "01a2b8d1-1818-7688-95a3-d3c1b82b9a5c",
+        "topology": "biped",
+        "spec": "mixamo"
+      },
+      "status": "success",
+      "time": "2026-12-28T02:46:01.994051+08:00",
+      "create_time": "2026-12-27T18:46:02.475Z",
+      "model_family": "smart_mesh",
+      "model_ids": [
+        "01a2b8d3-26f6-7e79-844b-c98718e4f734"
+      ],
+      "model_version": "v3.0-20260909",
+      "task_id": "01a2b8d2-f39f-7b81-8802-9768563ac859",
+      "task_type": "rig_model",
+      "update_time": "2026-12-27T18:46:15.542Z",
+      "finish_time": "2026-12-27T18:46:15.542Z"
+    },
+    "export": {
+      "idempotency_key": "fenghuo-nations-Pike_Qi_v01-export-9c30ca318c91d0d5b477acb0b84fbad9",
+      "tool": "export_model",
+      "params": {
+        "source_model_id": "01a2b8d3-26f6-7e79-844b-c98718e4f734",
+        "format": "glb",
+        "texture_size": 4096,
+        "name": "Fenghuo_Pike_Qi_v01_Body"
+      },
+      "status": "success",
+      "time": "2026-12-28T02:46:28.773262+08:00",
+      "create_time": "2026-12-27T18:46:29.253Z",
+      "model_family": "smart_mesh",
+      "model_ids": [],
+      "model_version": "default",
+      "task_id": "01a2b8d3-5c46-77d4-a029-60af8c2d2b7a",
+      "task_type": "export_model",
+      "update_time": "2026-12-27T18:46:41.625Z",
+      "export_id": "01a2b8d3-8cd9-7848-a629-25daf6928abc",
+      "finish_time": "2026-12-27T18:46:41.625Z"
+    }
+  },
+  "unregistered_views": {
+    "front": {
+      "file": "front.jpg",
+      "image_id": "01a2b8c9-f5c2-7cc4-8f9d-434eaaa4ec94",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "af487c950438a1ddb3d81be168c856ec43da91013f2d9912fc804022dc425a14"
+    },
+    "left": {
+      "file": "left.jpg",
+      "image_id": "01a2b8c9-f5c3-78d4-b5da-ed7670973bea",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "21358e047d17bad205daa43317803dc0cafbed643a5a04e7eae9ce97974b0f78"
+    },
+    "back": {
+      "file": "back.jpg",
+      "image_id": "01a2b8c9-f5c4-735c-9932-3df4837301e5",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "22e983764a03d32f4945628763f20b2c307be502452cb35af101645c9033a19e"
+    },
+    "right": {
+      "file": "right.jpg",
+      "image_id": "01a2b8c9-f5c4-7d95-8e6e-740cb87d0963",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "93ec800f5cbc1d420ea9e046007a5d8f380b9600be2775245cc32765937a75ee"
+    }
+  },
+  "views": {
+    "front": {
+      "file": "front.png",
+      "sha256": "659c0ede41e6b6c51bb16a98c208dead4e1922058d8db125f5e0df345c335d0e",
+      "width": 1296,
+      "height": 1104,
+      "design": "Studio"
+    },
+    "left": {
+      "file": "left.png",
+      "sha256": "14d3d31f47c6774f14d93d5afa238ed3771fe2ccf7e69cebce6c10cf87472b12",
+      "width": 1296,
+      "height": 1104,
+      "design": "Studio"
+    },
+    "back": {
+      "file": "back.png",
+      "sha256": "57f18bddfbdb550be5315d56147ad19998460844f3b76068a2815c1a4c127479",
+      "width": 1296,
+      "height": 1104,
+      "design": "Studio"
+    },
+    "right": {
+      "file": "right.png",
+      "sha256": "6858c992a0bd4278219f5b5062f74e7e1c4e8712ff5907135301ea3051a64776",
+      "width": 1296,
+      "height": 1104,
+      "design": "ImageGen"
+    }
+  },
+  "Pike_Base.glb_sha256": "e1213c8bc00b5e1c6dff851ae44661c3df75dc52c68d3878243bb4ca88f2d550",
+  "Pike_Source.glb_sha256": "5c6b6e03f7c428fb1abf45fc5dff065399220db61bdcf6146b13695e428104a5",
+  "source_sha256": "5c6b6e03f7c428fb1abf45fc5dff065399220db61bdcf6146b13695e428104a5"
+}

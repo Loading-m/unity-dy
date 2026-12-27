@@ -1,0 +1,170 @@
+{
+  "tag": "Marshal_Yan_v01",
+  "source": "f1a4bb5a1788738154ede7f6eab12a88fbfed90aaaaae216fee78208438fd8bd",
+  "stage3": "642d047024b611b0dfdcb0ec6ad55d7676d5eff845b97f3b75aebdc02d546ad8",
+  "after": "dd2a805e20fe02c0eb87ff330ef2ba0d2e645964a8a005fa4b61d4804cc1e2b8",
+  "reviewedPanels": {
+    "right trouser": {
+      "triangles": 4298,
+      "vertices": 58,
+      "corrected": 58,
+      "beforeMax": 0.042415,
+      "afterMax": 0
+    },
+    "left trouser": {
+      "triangles": 4298,
+      "vertices": 68,
+      "corrected": 68,
+      "beforeMax": 0.065525,
+      "afterMax": 0
+    },
+    "right blue hem": {
+      "triangles": 133,
+      "vertices": 97,
+      "corrected": 67,
+      "beforeMax": 0.027546,
+      "afterMax": 0
+    },
+    "right lower mail": {
+      "triangles": 11570,
+      "vertices": 297,
+      "corrected": 297,
+      "beforeMax": 0.058723,
+      "afterMax": 0
+    },
+    "left lower mail": {
+      "triangles": 11570,
+      "vertices": 245,
+      "corrected": 245,
+      "beforeMax": 0.077202,
+      "afterMax": 0
+    },
+    "right lap plate": {
+      "triangles": 70,
+      "vertices": 60,
+      "corrected": 60,
+      "beforeMax": 0.17237,
+      "afterMax": 0
+    },
+    "right hip plate": {
+      "triangles": 78,
+      "vertices": 73,
+      "corrected": 73,
+      "beforeMax": 0.166866,
+      "afterMax": 0
+    },
+    "left blue hem": {
+      "triangles": 133,
+      "vertices": 97,
+      "corrected": 69,
+      "beforeMax": 0.037034,
+      "afterMax": 0
+    },
+    "left lap plate": {
+      "triangles": 70,
+      "vertices": 60,
+      "corrected": 60,
+      "beforeMax": 0.164452,
+      "afterMax": 0
+    },
+    "left hip plate": {
+      "triangles": 78,
+      "vertices": 82,
+      "corrected": 82,
+      "beforeMax": 0.210016,
+      "afterMax": 0
+    }
+  },
+  "beforeReview": [
+    {
+      "triangles": 11570,
+      "vertices": 7341,
+      "mixed": 8,
+      "maximum": 0.66667,
+      "bounds": [
+        [
+          -0.2502443492412567,
+          0.3715817332267761,
+          -0.12084968388080597
+        ],
+        [
+          0.25024402141571045,
+          0.8432618379592896,
+          0.12084971368312836
+        ]
+      ]
+    },
+    {
+      "triangles": 70,
+      "vertices": 60,
+      "mixed": 50,
+      "maximum": 0.17237,
+      "bounds": [
+        [
+          -0.09448271244764328,
+          0.4462892413139343,
+          0.080810546875
+        ],
+        [
+          -0.05151351913809776,
+          0.53955078125,
+          0.11157231777906418
+        ]
+      ]
+    },
+    {
+      "triangles": 78,
+      "vertices": 73,
+      "mixed": 43,
+      "maximum": 0.16687,
+      "bounds": [
+        [
+          -0.13452249765396118,
+          0.45263683795928955,
+          -0.02856460213661194
+        ],
+        [
+          -0.08960024267435074,
+          0.5390625,
+          0.0031737354584038258
+        ]
+      ]
+    },
+    {
+      "triangles": 70,
+      "vertices": 60,
+      "mixed": 46,
+      "maximum": 0.16445,
+      "bounds": [
+        [
+          0.05151379480957985,
+          0.4462890326976776,
+          0.0808105543255806
+        ],
+        [
+          0.0944821909070015,
+          0.5395506620407104,
+          0.111572265625
+        ]
+      ]
+    },
+    {
+      "triangles": 78,
+      "vertices": 82,
+      "mixed": 57,
+      "maximum": 0.21002,
+      "bounds": [
+        [
+          0.08959908038377762,
+          0.4526365101337433,
+          -0.02856437675654888
+        ],
+        [
+          0.13452059030532837,
+          0.5390622615814209,
+          0.0031738870311528444
+        ]
+      ]
+    }
+  ]
+}

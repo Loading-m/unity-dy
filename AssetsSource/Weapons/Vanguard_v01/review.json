@@ -1,0 +1,118 @@
+{
+  "item": "Vanguard_v01",
+  "stage": "weapon",
+  "reason": "独立刀盾兵雁翎刀、兽面圆盾和长枪兵红缨长枪，校对双手、刃根、刃尖与盾面",
+  "captured": "2026-12-27T08:20:31.659836+00:00",
+  "sha256": {
+    "AssetsSource/TripoReady/05_Weapon_Saber.png": "16cac8dfc8fed5898edcf6bef16b3b151f1aa01e883150f7cd43b03fd84c3715",
+    "AssetsSource/TripoReady/06_Weapon_Shield.png": "e909cc4e06bf31d8bc85de0fbd9ca430b28299eb346acfd5037e32e834b4f31e",
+    "AssetsSource/TripoReady/07_Weapon_DragonPike.png": "cae7d0ff117ceacd90e77623c2279e550746e645d4a1a8de7f4cdaf6ad302841",
+    "AssetsSource/Weapons/Vanguard_v01/Albedo.png": "19519c61929488955eed317bbb96aa7a5e4c678975f876ca90bc8288f6b760b9",
+    "AssetsSource/Weapons/Vanguard_v01/Back.png": "eed26dd1e59431089f309714f375350bb48df37a6daa61012fb552d358662636",
+    "AssetsSource/Weapons/Vanguard_v01/Hilt.png": "8030f8e7cbcf7c812bfc1855eed76edadbd3d4e9bb85545b76680d908c4b4612",
+    "AssetsSource/Weapons/Vanguard_v01/Metallic.png": "f000f386ede57cd9351e37ad8e493f6497bc718c27946644d59a533547ba1b68",
+    "AssetsSource/Weapons/Vanguard_v01/Pike.blend": "39088015883f30fabdcae6904a9a42d19b877678808ff8117b7343e533298e66",
+    "AssetsSource/Weapons/Vanguard_v01/Pike.fbx": "05dae2fed0cfa1b581b76a7ebeb6c23c85047b357daf5b540d8ce0af5ac53d62",
+    "AssetsSource/Weapons/Vanguard_v01/Pike.png": "23dc620ccc523e6ba4ec635cc88414bce61d9a36431deec303373a75264be009",
+    "AssetsSource/Weapons/Vanguard_v01/Point.png": "f396d951c4c504bd1fdfff06bc5260a90cf6bbddcc1247cc742d0f9ddd2ce73a",
+    "AssetsSource/Weapons/Vanguard_v01/README.md": "a0219096743b9738d91d470ece52d0cd3fd3a07484e738228d0111e3fb02a60e",
+    "AssetsSource/Weapons/Vanguard_v01/Saber.blend": "4409ea513bd3fc8cdde0b4b9e59db9dd7c23fb4b84240608c1f88434b71f3cee",
+    "AssetsSource/Weapons/Vanguard_v01/Saber.fbx": "d7f49515c1b7f6eaf8df3a0dcac8d162c1085b0c7d36faa116fd52b0a3d70f42",
+    "AssetsSource/Weapons/Vanguard_v01/Saber.png": "9ea12a98923c5d5cacafe677082f04ca3e346cc11bf6e8eff9294b29aea56644",
+    "AssetsSource/Weapons/Vanguard_v01/Shield.blend": "092b12089426458b858f30ee4abad15a93d654e01ef44b90f7677164e5186baf",
+    "AssetsSource/Weapons/Vanguard_v01/Shield.fbx": "9259c76dc5a2c386826a01fcc3820f78060524c41feda9e33cb9a323494361dc",
+    "AssetsSource/Weapons/Vanguard_v01/Shield.png": "5ea5ff8d67d1a672b72e29c0c52cfd89cd7f5d2ec364640a2f8ad063261ba885",
+    "AssetsSource/Weapons/Vanguard_v01/Taotie.png": "7eb49c5a59783409bf2ef6bfc9809b687e3411aa960cfd438c3b401cbf5581d8",
+    "AssetsSource/Weapons/Vanguard_v01/Xuantie.png": "e41e0f33cc2cef2d94a997d086b1e49eaed8803d351c61acd04eb37ff1b7b8ad",
+    "AssetsSource/Weapons/Vanguard_v01/check.py": "5af1d7e74aa9f204cb80d2bba2d546a9a67a9566592c4884732ffa5b29bb8802",
+    "AssetsSource/Weapons/Vanguard_v01/checks.json": "c4fc953c778c7d784d649d6dac43a1d815c05ac300656c247ed0557e72e21135",
+    "AssetsSource/Weapons/Vanguard_v01/make.py": "16f281fb2c210d4b1c57a6bec2d9488f1d32208a3a869ca45289188718d2a80c",
+    "AssetsSource/Weapons/Vanguard_v01/render.py": "fc2f72c4e86dd34ee17b7ddc20d8aa0034e4af07f84110a00cf1dbc5ab6b7185"
+  },
+  "tools": {
+    "Blender": "5.3.1",
+    "build": "make.py",
+    "test": "check.py",
+    "preview": "render.py / Cycles 25 samples"
+  },
+  "parameters": {
+    "unit": "m",
+    "axes": "Blender Z up / -Y forward; target Unity Y up / +Z forward",
+    "saber": {
+      "edge": "-Y",
+      "base": 0.189,
+      "tip": 1.056
+    },
+    "shield": {
+      "radius": 0.364,
+      "frontBase": 0.1
+    },
+    "pike": {
+      "base": 1.713,
+      "tip": 2.23,
+      "rear": -0.95,
+      "secondHand": 0.446
+    },
+    "texture": "512 RGBA x 2"
+  },
+  "source_rights": [
+    "依据本项目独立设定稿，在本地原创建模、制作贴图，未用外部项目示例武器。"
+  ],
+  "tasks": [],
+  "cost": {
+    "estimate": 0,
+    "authorized_limit": 0,
+    "actual": 0
+  },
+  "technical": {
+    "status": "blender-roundtrip-passed",
+    "results": [
+      {
+        "tool": "Blender 5.3.1",
+        "units": "m",
+        "up": "+Y",
+        "forward": "+Z",
+        "objects": {
+          "Saber": {
+            "vertices": 1876,
+            "triangles": 3584,
+            "closed_shells": 43,
+            "contact_islands": 1,
+            "fbx": "d7f49515c1b7f6eaf8df3a0dcac8d162c1085b0c7d36faa116fd52b0a3d70f42"
+          },
+          "Shield": {
+            "vertices": 4048,
+            "triangles": 7600,
+            "closed_shells": 128,
+            "contact_islands": 1,
+            "fbx": "9259c76dc5a2c386826a01fcc3820f78060524c41feda9e33cb9a323494361dc"
+          },
+          "Pike": {
+            "vertices": 3044,
+            "triangles": 5700,
+            "closed_shells": 97,
+            "contact_islands": 1,
+            "fbx": "05dae2fed0cfa1b581b76a7ebeb6c23c85047b357daf5b540d8ce0af5ac53d62"
+          }
+        },
+        "textures": {
+          "Albedo": "19519c61929488955eed317bbb96aa7a5e4c678975f876ca90bc8288f6b760b9",
+          "Metallic": "f000f386ede57cd9351e37ad8e493f6497bc718c27946644d59a533547ba1b68"
+        }
+      }
+    ],
+    "failed_attempts": [
+      "全枪第一张渲染尾锥欠曝。渲染场景添加尾灯后重渲，无网格改动。"
+    ]
+  },
+  "decision": {
+    "status": "pending",
+    "alternatives": [],
+    "recommendation": "观察刀背方向、握持角、举盾时的手掌位置、长枪副手滑动与红缨动势。",
+    "owner": "项目用户",
+    "scope": "独立武器的美术与实机佩戴表现",
+    "basis": "用户要求冷箭、弓等装备使用独立模型，制作范围由主线程按兵种补齐。尚无最终美术验收。",
+    "date": ""
+  },
+  "next_step": "Unity 验证挂接、扫掠、格挡和批量绘制负载。"
+}

@@ -1,0 +1,33 @@
+{
+  "tool": "Blender 5.3.1",
+  "units": "m",
+  "up": "+Y",
+  "forward": "+Z",
+  "objects": {
+    "Bow": {
+      "vertices": 2524,
+      "triangles": 4840,
+      "closed_shells": 52,
+      "contact_islands": 1,
+      "fbx": "77ddf758da64872641efbf1ff845332a542c352bd5ba0c85402b02643a1191ed"
+    },
+    "Arrow": {
+      "vertices": 361,
+      "triangles": 678,
+      "closed_shells": 11,
+      "contact_islands": 1,
+      "fbx": "aaf34c619be18fdd753a231e88e08ee4d4e68fda3924406a9c6a8929e512d2c7"
+    },
+    "Quiver": {
+      "vertices": 3634,
+      "triangles": 6704,
+      "closed_shells": 151,
+      "contact_islands": 5,
+      "fbx": "e988c673aa50383dff7d2929e139328c4424b20e3699fbaa542ca89228339593"
+    }
+  },
+  "textures": {
+    "Albedo": "ce9bd606d60a82a53ff2729bb60519703381cf84d26323c6daa8bc3adbe01c93",
+    "Metallic": "e8df6441ca78e05e1dde447957b10071f3ccf98104d7733340b2582c625a00d9"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fenghuo.local/schemas/unified-event-v1.json",
+  "title": "Fenghuo Unified Live Event Protocol v1.0",
+  "type": "object",
+  "required": ["schemaVersion", "adapterId", "platform", "roomId", "eventId", "type", "timestamp"],
+  "properties": {
+    "schemaVersion": { "type": "string", "const": "1.0" },
+    "adapterId": { "type": "string", "description": "e.g. dyhub, livetap, douyinlive, dycast, replay, mock" },
+    "connectionEpoch": { "type": "integer", "minimum": 0 },
+    "sequence": { "type": "integer", "minimum": 0 },
+    "platform": { "type": "string", "enum": ["douyin", "kuaishou", "weixin_channels", "mock", "replay"] },
+    "roomId": { "type": "string" },
+    "eventId": { "type": "string" },
+    "type": { "type": "string", "enum": ["comment", "gift", "like", "member_join", "follow", "room_status", "heartbeat"] },
+    "timestamp": { "type": "integer", "description": "Unix timestamp in milliseconds" },
+    "user": {
+      "type": "object",
+      "required": ["id", "nickname"],
+      "properties": {
+        "id": { "type": "string" },
+        "secUid": { "type": "string" },
+        "nickname": { "type": "string" },
+        "avatar": { "type": "string" },
+        "payLevel": { "type": "integer" },
+        "fansClubLevel": { "type": "integer" },
+        "clientDevice": { "type": "string", "enum": ["mobile", "desktop", "unknown"] }
+      }
+    },
+    "content": { "type": "string" },
+    "likeCount": { "type": "integer", "minimum": 0 },
+    "gift": {
+      "type": "object",
+      "properties": {
+        "giftId": { "type": "string" },
+        "giftName": { "type": "string" },
+        "repeatCount": { "type": "integer", "minimum": 1 },
+        "comboCount": { "type": "integer", "minimum": 1 },
+        "groupId": { "type": "string" },
+        "repeatEnd": { "type": "boolean" },
+        "diamondValue": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "health": {
+      "type": "object",
+      "properties": {
+        "connected": { "type": "boolean" },
+        "loggedIn": { "type": "boolean" },
+        "commentChannelOk": { "type": "boolean" },
+        "likeChannelOk": { "type": "boolean" },
+        "giftChannelOk": { "type": "boolean" },
+        "lastFrameAtMs": { "type": "integer" },
+        "message": { "type": "string" }
+      }
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "approved_for": "本项目四国差异化角色",
+  "start": 2620,
+  "observed_before_next_debit": [
+    2495,
+    2430,
+    1905
+  ],
+  "end": 880,
+  "spent": 1740,
+  "units": [
+    {
+      "batch": "Blade_Qi_v01",
+      "triangles": 21472,
+      "credits": 140,
+      "mixamo_joints": 65,
+      "neutral_orphans": 0,
+      "uv": "QC Blade_Qi_v01 21472 tris 65.543% atlas ratio 0.79% physical area affected by >4x stretch, 0.00% by UV collapse. Median stretch 1.285. 0.0% triangles under 1px.",
+      "source_sha256": "ca123a9ae039ebcc7da9b638767630ee1161c830e8f0d13242ce8ce14377101a",
+      "inputs": {
+        "front": "6ca4c947fae0abb6fb76db629b6568b48111a5bd223a9bf28fb7ee6765058681",
+        "left": "1ba86def09bedc7fe59061f955cd5f1fa304dc81ad707af90314b5292fafbffb",
+        "back": "5ce96bcbc787dc21947c37aa7e6b868954836174499d7b78610468b4444e2cca",
+        "right": "6358b44cf78401487527e00fc5417b9b05d61d1d83f10b219507a8c8b261fc69"
+      }
+    },
+    {
+      "batch": "Blade_Yan_v01",
+      "triangles": 19943,
+      "credits": 140,
+      "mixamo_joints": 65,
+      "neutral_orphans": 0,
+      "uv": "QC Blade_Yan_v01 19943 tris 67.963% atlas ratio 0.41% physical area affected by >4x stretch, 0.00% by UV collapse. Median stretch 1.250. 0.0% triangles under 1px.",
+      "source_sha256": "35f7c875fa804f1cf4ac3d03d0c6917245de020f974d37650cdd2afcf14da45f",
+      "inputs": {
+        "front": "9f66b6577fabd61a4fc3e05de22b4b809cfe9e5c76b7dc8c887dea94b5291379",
+        "left": "53dd66738e9fc63e31d93f0b7ee92df022029c2cb31f13fd4f4fc251f3789b92",
+        "back": "152cbe2f96d47aca347093b128d90038d08c0f279f9eaed83274c8785eaff1e7",
+        "right": "2c28c280485bbfb66f1b49f79d320a395642762962cfdfe9727c8938a15e3598"
+      }
+    },
+    {
+      "batch": "Blade_Zhao_v01",
+      "triangles": 19360,
+      "credits": 140,
+      "mixamo_joints": 65,
+      "neutral_orphans": 2,
+      "uv": "QC Blade_Zhao_v01 19360 tris 35.417% atlas ratio 0.00% physical area affected by >4x stretch, 0.00% by UV collapse. Median stretch 1.098. 0.1% triangles under 1px.",
+      "source_sha256": "79966ef0b4e2106364dadbca8f3b2d49a774163c6fe00a7d19ee05b893f8291e",
+      "inputs": {
+        "front": "92ec8efac33ddb7d29f5cd6d33816c200222487ab559c22ba7435ad18af2170d",
+        "left": "53fee355fe2fb7cb66308fefe05ff4d0e41995f1c4483d31a591fc9b30e5e7e1",
+        "back": "2695bd4ccc4c606ce54929c5a9b0b55597b1e98d935b21b07a69e6df52c759f5",
+        "right": "19103c904630aeb8769d9c55499f5a58f1f042ec6bcc49aa08e1766afb4f3ad5"
+      }
+    },
+    {
+      "batch": "Bow_Chu_v01",
+      "triangles": 20760,
+      "credits": 140,
+      "mixamo_joints": 65,
+      "neutral_orphans": 0,
+      "uv": "QC Bow_Chu_v01 20760 tris 64.908% atlas ratio 0.25% physical area affected by >4x stretch, 0.00% by UV collapse. Median stretch 1.204. 0.0% triangles under 1px.",
+      "source_sha256": "ee2ea5f59356c7f445d2fe855429d7d770ec5df5e8c1f51f8d6ca7f987acab7c",
+      "inputs": {
+        "front": "46aecccfa614b974da33f6f0a37aa4fd6c8cc325c09487d39af4e4739b8cb24b",
+        "left": "c05b00a326438b4e8eed62cdc7dd3c28331891c001103ac8e2046da69ac07528",
+        "back": "07fcde3bd68d9d077905ce9cbb1c5e891fb9f81a43be2e2b4a629444591906a7",
+        "right": "6c8bd17f6baa4bff726bc07feb39308d70ef2bdc23a8cfb907565fae5dfa5b9f"
+      }
+    },
+    {
+      "batch": "Bow_Yan_v01",
+      "triangles": 20020,
+      "credits": 140,
+      "mixamo_joints": 65,
+      "neutral_orphans": 1,
+      "uv": "QC Bow_Yan_v01 20020 tris 66.609% atlas ratio 0.77% physical area affected by >4x stretch, 0.00% by UV collapse. Median stretch 1.279. 0.0% triangles under 1px.",
+      "source_sha256": "57f3b0fb638fae51021b131770d4b094705bb5fd0fd878c5cadda5651b4b2224",
+      "inputs": {
+        "front": "4edd10e04f49f538ac3b4b3c097021917a7f08ec84637d524f34870f1c861af1",
+        "left": "f19bc8762a690a1499ea07ca18072c48921478a51bd7d3872f6ad55e5ddbaba1",
+        "back": "fc015eb5fb9e17980cc1795519f905dd9a7be91ef4ba7aa8930b78f98b18868b",
+        "right": "12c81630678c42e1de3650c758d2973dad21e26b7127924e4235c724c2dcde6d"
+      }
+    },
+    {
+      "batch": "Bow_Zhao_v01",
+      "triangles": 20892,
+      "credits": 140,
+      "mixamo_joints": 65,
+      "neutral_orphans": 0,
+      "uv": "QC Bow_Zhao_v01 20892 tris 66.174% atlas ratio 0.45% physical area affected by >4x stretch, 0.00% by UV collapse. Median stretch 1.202. 0.0% triangles under 1px.",
+      "source_sha256": "30bb66d1101aed4ea5e3cfad342cdb8a04980acb3af4f01935d9026c05fa7cb3",
+      "inputs": {
+        "front": "151f267f17adb5db9ce81c83c360b3a5d26da868901a25086849790de8316a53",
+        "left": "f36297a3b2fb996b2c2c40dcc58c56317d73994a9a01cabd4c3c139958e91178",
+        "back": "fc261f04e34ba85d9da697dc784dfe9f504bb2571412d4d61592b9b764992b28",
+        "right": "d958e817f28266bf345ffbcce5c14beb91273c01db39c20f8dff0d64be69d5af"
+      }
+    },
+    {
+      "batch": "Marshal_Chu_v01",
+      "triangles": 21038,
+      "credits": 145,
+      "mixamo_joints": 65,
+      "neutral_orphans": 0,
+      "uv": "QC Marshal_Chu_v01 21038 tris 64.186% atlas ratio 0.44% physical area affected by >4x stretch, 0.00% by UV collapse. Median stretch 1.233. 0.0% triangles under 1px.",
+      "source_sha256": "c5b485ee31bf24259541d94451a4253eec29f181f633f926992c7ddb8a288254",
+      "inputs": {
+        "front": "9faad6b7de58e9dc70cc3ea9f0e390dce375545cac7edaa50c448048434b3c11",
+        "left": "ac53f0a15084bed416a53639c3210752428cc78a8042bae0bb6cd183148c3be1",
+        "back": "faf4b04e2974db9e24f818f3a41e00c0d12114c7765f99158d997b9f1a2f0cbd",
+        "right": "1ba69a283b8268bb25267bb3d64e3cc991207a08a24cf54a307f79be8d27581a"
+      }
+    },
+    {
+      "batch": "Marshal_Qi_v01",
+      "triangles": 19928,
+      "credits": 190,
+      "mixamo_joints": 65,
+      "neutral_orphans": 0,
+      "uv": "QC Marshal_Qi_v01 19928 tris 76.494% atlas ratio 0.04% physical area affected by >4x stretch, 0.00% by UV collapse. Median stretch 1.091. 0.2% triangles under 1px.",
+      "source_sha256": "392aacb219c7c0760ec1e5322dbe9ae9f17ac0c39395631000deac6dcd951d0e",
+      "inputs": {
+        "front": "7bd850c5747417503f05cde777e16d2947dbf48d460651cc80de3507796bb114",
+        "left": "2d15f7f335a14889e063514e95e13265b28356744d57a927fce2c583a30ad1c4",
+        "back": "a4dd021fa33bf42775bd8c4436a341dabeb469db8e2c3ce5294968d722b0cd1d",
+        "right": "9d6027a6956def1aa0232cb1f359cb3ed467a8e2475480de28bedcf86aaa2dfd"
+      }
+    },
+    {
+      "batch": "Marshal_Yan_v01",
+      "triangles": 20981,
+      "credits": 145,
+      "mixamo_joints": 65,
+      "neutral_orphans": 0,
+      "uv": "QC Marshal_Yan_v01 20981 tris 67.941% atlas ratio 0.63% physical area affected by >4x stretch, 0.02% by UV collapse. Median stretch 1.282. 0.0% triangles under 1px.",
+      "source_sha256": "f1a4bb5a1788738154ede7f6eab12a88fbfed90aaaaae216fee78208438fd8bd",
+      "inputs": {
+        "front": "63da55169840171093ba2e3055dbdefc4b5d893a3ebb9504e2702037467e9a88",
+        "left": "0f5bb976ae5eccb177cf3c348e77c34943b25d421ce93d0ac500a8f1b8156eae",
+        "back": "cc1e43fc7e763a626bed3fb0dac4c55828497f97f401ac718ff06b466dccdc2a",
+        "right": "b656ecd0b248a190a8e8041671d2f6075ffbaa15b6e23b54c15db125d43be805"
+      }
+    },
+    {
+      "batch": "Pike_Chu_v01",
+      "triangles": 19324,
+      "credits": 140,
+      "mixamo_joints": 65,
+      "neutral_orphans": 0,
+      "uv": "QC Pike_Chu_v01 19324 tris 40.500% atlas ratio 0.00% physical area affected by >4x stretch, 0.00% by UV collapse. Median stretch 1.099. 0.0% triangles under 1px.",
+      "source_sha256": "b110b08aa6a408c7c6244e8a4784c7a493840a35908cbd62de75289cbe1386a0",
+      "inputs": {
+        "front": "57541428eacf2734c131b8a5b0324e7b2548dd5e420aa152c654db2430f00de0",
+        "left": "8c2d6747211f1251e3d42325a8bc6b170868abfe945be96980b2e46aa7cba9fb",
+        "back": "0a05b7f1248355de63144daf5a900eca2ea732dd4acfeab96309d67f2ec89df6",
+        "right": "83cbf9117e2447136478d5e46877a7a5f23da7b287bef2076ade6e523357a978"
+      }
+    },
+    {
+      "batch": "Pike_Qi_v01",
+      "triangles": 18104,
+      "credits": 140,
+      "mixamo_joints": 65,
+      "neutral_orphans": 0,
+      "uv": "QC Pike_Qi_v01 18104 tris 62.436% atlas ratio 1.45% physical area affected by >4x stretch, 0.01% by UV collapse. Median stretch 1.251. 0.0% triangles under 1px.",
+      "source_sha256": "5c6b6e03f7c428fb1abf45fc5dff065399220db61bdcf6146b13695e428104a5",
+      "inputs": {
+        "front": "659c0ede41e6b6c51bb16a98c208dead4e1922058d8db125f5e0df345c335d0e",
+        "left": "14d3d31f47c6774f14d93d5afa238ed3771fe2ccf7e69cebce6c10cf87472b12",
+        "back": "57f18bddfbdb550be5315d56147ad19998460844f3b76068a2815c1a4c127479",
+        "right": "6858c992a0bd4278219f5b5062f74e7e1c4e8712ff5907135301ea3051a64776"
+      }
+    },
+    {
+      "batch": "Pike_Zhao_v01",
+      "triangles": 21038,
+      "credits": 140,
+      "mixamo_joints": 65,
+      "neutral_orphans": 0,
+      "uv": "QC Pike_Zhao_v01 21038 tris 64.211% atlas ratio 0.53% physical area affected by >4x stretch, 0.00% by UV collapse. Median stretch 1.247. 0.0% triangles under 1px.",
+      "source_sha256": "7f8e0ad1313181604e90172f5db24c8601d5b3df3c31774935abe366e8fe28b4",
+      "inputs": {
+        "front": "b0947292c02b491459d1431ddae65c75950eb2350edef72e8c14c428a2678ae8",
+        "left": "c364cd4e9f80834a19a6ddc0c894600901cbf9b8dfd2f6aa5924094f9146a21f",
+        "back": "c821c6c710d06a99da06f27d1e395b8aba4901eec9ece2952ad17d026a4d5143",
+        "right": "d80dfac8e32476a6ece9a5db940dbb4fe8b8010de1fcd50bf2b497b6046fe2b3"
+      }
+    }
+  ]
+}

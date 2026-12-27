@@ -1,0 +1,145 @@
+{
+  "recipe": "Blade_Yan_v01",
+  "concept_sha256": "0c6f65655c39a344226e3be21fdae83a975c5e044cffe13cdd01215971bacf52",
+  "tasks": {
+    "views": {
+      "idempotency_key": "fenghuo-nations-Blade_Yan_v01-views-eeee3d563d2cfea82b08d2b01d94aafc",
+      "tool": "generate_multiview_images",
+      "params": {},
+      "status": "success",
+      "time": "2026-12-28T02:43:12.313780+08:00",
+      "create_time": "2026-12-27T18:43:13.188Z",
+      "image_ids": [
+        "01a2b8d0-bcb5-75dd-8834-dfc86762796b",
+        "01a2b8d0-bcb6-7153-866f-5a7c96f380cc",
+        "01a2b8d0-bcb6-7a60-9a08-ffddae881cea",
+        "01a2b8d0-bcb7-7447-94b1-c3460b7fcf0b"
+      ],
+      "task_id": "01a2b8d0-5ce0-77c9-81c9-d74fa6c2dab2",
+      "task_type": "generate_multiview_images",
+      "update_time": "2026-12-27T18:43:37.272Z",
+      "finish_time": "2026-12-27T18:43:37.272Z"
+    },
+    "generate": {
+      "idempotency_key": "fenghuo-nations-Blade_Yan_v01-generate-4c224e5963930a832e0d4d0212e2687b",
+      "tool": "multiview_to_model",
+      "params": {
+        "family": "smart_mesh",
+        "model_version": "Nexus-v2.0-20260801",
+        "face_limit": 20000,
+        "quad": false,
+        "texture": true,
+        "texture_quality": "detailed",
+        "pbr": false
+      },
+      "status": "success",
+      "time": "2026-12-28T02:45:51.255486+08:00",
+      "create_time": "2026-12-27T18:45:52.718Z",
+      "model_family": "smart_mesh",
+      "model_ids": [
+        "01a2b8d3-be92-710c-a4a1-fbd2f426d589"
+      ],
+      "model_version": "Nexus-v2.0-20260801",
+      "task_id": "01a2b8d2-c9d5-747f-a668-6268cf923d56",
+      "task_type": "multiview_to_model",
+      "update_time": "2026-12-27T18:46:54.354Z",
+      "finish_time": "2026-12-27T18:46:54.354Z"
+    },
+    "export-base": {
+      "idempotency_key": "fenghuo-nations-Blade_Yan_v01-export-base-9a98d8779ea56dfe6bb6b92ed90378c7",
+      "tool": "export_model",
+      "params": {
+        "source_model_id": "01a2b8d3-be92-710c-a4a1-fbd2f426d589",
+        "format": "glb",
+        "texture_size": 4096,
+        "name": "Fenghuo_Blade_Yan_v01_PBR"
+      },
+      "status": "success",
+      "time": "2026-12-28T02:47:02.172169+08:00",
+      "create_time": "2026-12-27T18:47:02.658Z",
+      "model_family": "smart_mesh",
+      "model_ids": [],
+      "model_version": "default",
+      "task_id": "01a2b8d3-debb-7124-8210-8f78dbb53852",
+      "task_type": "export_model",
+      "update_time": "2026-12-27T18:47:11.571Z",
+      "export_id": "01a2b8d4-01d3-7d31-8821-75df765fa6eb",
+      "finish_time": "2026-12-27T18:47:11.571Z"
+    },
+    "rig": {
+      "idempotency_key": "fenghuo-nations-Blade_Yan_v01-rig-d5ecad78cea538751d67fe2970f5f71b",
+      "tool": "rig_model",
+      "params": {
+        "source_model_id": "01a2b8d3-be92-710c-a4a1-fbd2f426d589",
+        "topology": "biped",
+        "spec": "mixamo"
+      },
+      "status": "success",
+      "time": "2026-12-28T02:48:08.422230+08:00",
+      "create_time": "2026-12-27T18:48:08.908Z",
+      "model_family": "smart_mesh",
+      "model_ids": [
+        "01a2b8d5-33bd-70ab-af73-5edd7c89c28c"
+      ],
+      "model_version": "v3.0-20260909",
+      "task_id": "01a2b8d4-e180-7304-badd-8c0e30a0f806",
+      "task_type": "rig_model",
+      "update_time": "2026-12-27T18:48:29.884Z",
+      "finish_time": "2026-12-27T18:48:29.884Z"
+    },
+    "export": {
+      "idempotency_key": "fenghuo-nations-Blade_Yan_v01-export-942852cdb3f3eec9f72f5b1a9c6193d7",
+      "tool": "export_model",
+      "params": {
+        "source_model_id": "01a2b8d5-33bd-70ab-af73-5edd7c89c28c",
+        "format": "glb",
+        "texture_size": 4096,
+        "name": "Fenghuo_Blade_Yan_v01_Body"
+      },
+      "status": "success",
+      "time": "2026-12-28T02:48:34.888719+08:00",
+      "create_time": "2026-12-27T18:48:35.375Z",
+      "model_family": "smart_mesh",
+      "model_ids": [],
+      "model_version": "default",
+      "task_id": "01a2b8d5-48ec-73e2-8348-cc2d61901383",
+      "task_type": "export_model",
+      "update_time": "2026-12-27T18:48:42.046Z",
+      "export_id": "01a2b8d5-633f-711a-a2a7-ea0e038cbc67",
+      "finish_time": "2026-12-27T18:48:42.046Z"
+    }
+  },
+  "views": {
+    "front": {
+      "file": "front.jpg",
+      "image_id": "01a2b8d0-bcb5-75dd-8834-dfc86762796b",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "9f66b6577fabd61a4fc3e05de22b4b809cfe9e5c76b7dc8c887dea94b5291379"
+    },
+    "left": {
+      "file": "left.jpg",
+      "image_id": "01a2b8d0-bcb6-7153-866f-5a7c96f380cc",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "53dd66738e9fc63e31d93f0b7ee92df022029c2cb31f13fd4f4fc251f3789b92"
+    },
+    "back": {
+      "file": "back.jpg",
+      "image_id": "01a2b8d0-bcb6-7a60-9a08-ffddae881cea",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "152cbe2f96d47aca347093b128d90038d08c0f279f9eaed83274c8785eaff1e7"
+    },
+    "right": {
+      "file": "right.jpg",
+      "image_id": "01a2b8d0-bcb7-7447-94b1-c3460b7fcf0b",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "2c28c280485bbfb66f1b49f79d320a395642762962cfdfe9727c8938a15e3598"
+    }
+  },
+  "Blade_Base.glb_sha256": "ae5492826a5b8a148213dc936905931da96d2e6a94b6d873dd71411e6e3be328",
+  "Blade_Source.glb_sha256": "35f7c875fa804f1cf4ac3d03d0c6917245de020f974d37650cdd2afcf14da45f",
+  "source_sha256": "35f7c875fa804f1cf4ac3d03d0c6917245de020f974d37650cdd2afcf14da45f"
+}

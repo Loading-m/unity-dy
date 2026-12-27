@@ -1,0 +1,15 @@
+{
+  "file": "Blade_Source.glb",
+  "sha256": "35f7c875fa804f1cf4ac3d03d0c6917245de020f974d37650cdd2afcf14da45f",
+  "meshes": 1,
+  "bones": 65,
+  "mixamorig_prefix": true,
+  "main_bones_missing": [],
+  "triangles": 19943,
+  "max_triangles": 22000,
+  "baseColorTexture": true,
+  "normalTexture": false,
+  "animations": 0,
+  "images": 1,
+  "pass": true
+}

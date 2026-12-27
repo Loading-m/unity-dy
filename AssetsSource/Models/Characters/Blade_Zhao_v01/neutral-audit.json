@@ -1,0 +1,50 @@
+{
+  "source_sha256": "79966ef0b4e2106364dadbca8f3b2d49a774163c6fe00a7d19ee05b893f8291e",
+  "skin_sha256": "ce5f0210b71731e0578339dd0d5ccf6b2ea29846699d1b90b43d3514b666acab",
+  "normalizer_sha256": "dcd76f3a3852f4a43acc80f6ba9490146b95a5ef70cd053676a35eab1f85d8fa",
+  "neutral_vertices": 2,
+  "changed_vertices": [
+    912,
+    914
+  ],
+  "influence_proof": [
+    {
+      "vertex": 912,
+      "neighbour": 913,
+      "distance": 0.0004883110523223877,
+      "joints": [
+        6,
+        1,
+        0,
+        36
+      ],
+      "weights_u8": [
+        112,
+        110,
+        30,
+        3
+      ]
+    },
+    {
+      "vertex": 914,
+      "neighbour": 913,
+      "distance": 0.00048826634883880615,
+      "joints": [
+        6,
+        1,
+        0,
+        36
+      ],
+      "weights_u8": [
+        112,
+        110,
+        30,
+        3
+      ]
+    }
+  ],
+  "triangles": 19360,
+  "joints_before": 66,
+  "joints_after": 65,
+  "albedo_sha256": "667cce5b7c6be779f23704540829eaca6d8052f36bcae624be41d7c81571b971"
+}
